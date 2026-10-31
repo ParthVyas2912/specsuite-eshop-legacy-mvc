@@ -154,4 +154,5 @@ public class CatalogController(ICatalogService service) : Controller
         ViewBag.CatalogBrandId = new SelectList(service.GetCatalogBrands(), "Id", "Brand", selectedBrandId);
         ViewBag.CatalogTypeId = new SelectList(service.GetCatalogTypes(), "Id", "Type", selectedTypeId);
     }
+
 }

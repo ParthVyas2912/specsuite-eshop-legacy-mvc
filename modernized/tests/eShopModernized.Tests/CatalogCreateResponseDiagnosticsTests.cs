@@ -5,11 +5,11 @@ using Xunit;
 
 namespace eShopModernized.Tests;
 
-public class CatalogCreateResponseDiagnosticsTests : IClassFixture<WebApplicationFactory<Program>>
+public class CatalogCreateResponseDiagnosticsTests : IClassFixture<CatalogFlowDebugFactory>
 {
-    private readonly WebApplicationFactory<Program> _factory;
+    private readonly CatalogFlowDebugFactory _factory;
 
-    public CatalogCreateResponseDiagnosticsTests(WebApplicationFactory<Program> factory)
+    public CatalogCreateResponseDiagnosticsTests(CatalogFlowDebugFactory factory)
     {
         _factory = factory;
     }
@@ -36,7 +36,8 @@ public class CatalogCreateResponseDiagnosticsTests : IClassFixture<WebApplicatio
         }));
 
         var body = await response.Content.ReadAsStringAsync();
-        Assert.True(response.StatusCode == HttpStatusCode.Found || body.Length > 0, $"Status={(int)response.StatusCode} {response.StatusCode}\nBody:\n{body}");
+        var validationSummary = Regex.Match(body, "<div class=\"validation-summary-errors\"[^>]*>(.*?)</div>", RegexOptions.Singleline);
+        throw new Xunit.Sdk.XunitException($"Status={(int)response.StatusCode} {response.StatusCode}\nSummaryMatch={validationSummary.Success}\nSummary={validationSummary.Groups[1].Value}\nBody:\n{body}");
     }
 
     private static async Task<string> GetRequestVerificationToken(HttpClient client, string path)

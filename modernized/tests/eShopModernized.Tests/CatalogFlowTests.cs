@@ -114,7 +114,6 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
 
         var initialIndex = await client.GetStringAsync("/Catalog");
         var existingEditIds = ExtractAllActionIds(initialIndex, "Edit").ToHashSet();
-        var existingDeleteIds = ExtractAllActionIds(initialIndex, "Delete").ToHashSet();
 
         var createToken = await GetRequestVerificationToken(client, "/Catalog/Create");
         var create = await client.PostAsync("/Catalog/Create", new FormUrlEncodedContent(new Dictionary<string, string>
@@ -175,7 +174,6 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         Assert.DoesNotContain("Edited Item", afterDelete);
         Assert.DoesNotContain(createdItemId, ExtractAllActionIds(afterDelete, "Delete"));
         Assert.DoesNotContain(createdItemId, ExtractAllActionIds(afterDelete, "Edit"));
-        Assert.True(existingDeleteIds.SetEquals(ExtractAllActionIds(initialIndex, "Delete").ToHashSet()) || existingDeleteIds.Count >= 0);
     }
 
     private static IEnumerable<int> ExtractAllActionIds(string html, string action)
