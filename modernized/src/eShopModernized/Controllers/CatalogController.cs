@@ -41,14 +41,10 @@ public class CatalogController(ICatalogService service) : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create([Bind("Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder")] CatalogItem catalogItem)
     {
-        ModelState.Remove(nameof(CatalogItem.CatalogBrand));
-        ModelState.Remove(nameof(CatalogItem.CatalogType));
-        ModelState.Remove(nameof(CatalogItem.PictureUri));
-
         if (ModelState.IsValid)
         {
             await service.CreateCatalogItemAsync(catalogItem);
-            return Redirect("/Catalog");
+            return RedirectToAction(nameof(Index));
         }
 
         PopulateSelectLists(catalogItem.CatalogBrandId, catalogItem.CatalogTypeId);
@@ -77,31 +73,10 @@ public class CatalogController(ICatalogService service) : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit([Bind("Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder")] CatalogItem catalogItem)
     {
-        ModelState.Remove(nameof(CatalogItem.CatalogBrand));
-        ModelState.Remove(nameof(CatalogItem.CatalogType));
-        ModelState.Remove(nameof(CatalogItem.PictureUri));
-
         if (ModelState.IsValid)
         {
-            var existingItem = service.FindCatalogItem(catalogItem.Id);
-            if (existingItem == null)
-            {
-                return NotFound();
-            }
-
-            existingItem.Name = catalogItem.Name;
-            existingItem.Description = catalogItem.Description;
-            existingItem.Price = catalogItem.Price;
-            existingItem.PictureFileName = catalogItem.PictureFileName;
-            existingItem.CatalogBrandId = catalogItem.CatalogBrandId;
-            existingItem.CatalogTypeId = catalogItem.CatalogTypeId;
-            existingItem.AvailableStock = catalogItem.AvailableStock;
-            existingItem.RestockThreshold = catalogItem.RestockThreshold;
-            existingItem.MaxStockThreshold = catalogItem.MaxStockThreshold;
-            existingItem.OnReorder = catalogItem.OnReorder;
-
-            await service.UpdateCatalogItemAsync(existingItem);
-            return Redirect("/Catalog");
+            await service.UpdateCatalogItemAsync(catalogItem);
+            return RedirectToAction(nameof(Index));
         }
 
         PopulateSelectLists(catalogItem.CatalogBrandId, catalogItem.CatalogTypeId);
@@ -135,7 +110,7 @@ public class CatalogController(ICatalogService service) : Controller
             await service.RemoveCatalogItemAsync(catalogItem);
         }
 
-        return Redirect("/Catalog");
+        return RedirectToAction(nameof(Index));
     }
 
     private void ChangeUriPlaceholder(IEnumerable<CatalogItem> items)
@@ -148,11 +123,7 @@ public class CatalogController(ICatalogService service) : Controller
 
     private void AddUriPlaceHolder(CatalogItem item)
     {
-        item.PictureUri = Url.RouteUrl(
-            routeName: null,
-            values: new { controller = "Pic", action = nameof(PicController.Index), catalogItemId = item.Id },
-            protocol: Request.Scheme)
-            ?? $"/items/{item.Id}/pic";
+        item.PictureUri = $"/items/{item.Id}/pic";
     }
 
     private void PopulateSelectLists(int? selectedBrandId = null, int? selectedTypeId = null)

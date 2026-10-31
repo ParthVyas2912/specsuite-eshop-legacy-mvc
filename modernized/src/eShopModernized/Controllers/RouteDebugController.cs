@@ -10,20 +10,7 @@ public class RouteDebugController(ICatalogService service) : ControllerBase
     public IActionResult GetCatalogItemIds()
     {
         var ids = new[] { 1, 2, 3, 4, 5, 10, 9999 }
-            .Select(id => new
-            {
-                id,
-                exists = service.FindCatalogItem(id) != null,
-                item = service.FindCatalogItem(id) == null
-                    ? null
-                    : new
-                    {
-                        service.FindCatalogItem(id)!.Id,
-                        service.FindCatalogItem(id)!.Name,
-                        Brand = service.FindCatalogItem(id)!.CatalogBrand.Brand,
-                        Type = service.FindCatalogItem(id)!.CatalogType.Type
-                    }
-            })
+            .Select(id => new { id, exists = service.FindCatalogItem(id) != null })
             .ToList();
         return Ok(ids);
     }
@@ -42,9 +29,6 @@ public class RouteDebugController(ICatalogService service) : ControllerBase
             route = "probe",
             catalogItemId,
             item.Id,
-            item.Name,
-            Brand = item.CatalogBrand.Brand,
-            Type = item.CatalogType.Type,
             item.PictureFileName
         });
     }

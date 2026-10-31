@@ -4,14 +4,9 @@
 <body>
 <h1>Details</h1>
 <div>Name: @Model.Name</div>
-<div>Description: @Model.Description</div>
-<div>Price: @Model.Price</div>
 <div>Brand: @Model.CatalogBrand.Brand</div>
 <div>Type: @Model.CatalogType.Type</div>
 <div>Picture: @Model.PictureUri</div>
-<div>
-    <a href="/Catalog/Edit/@Model.Id">Edit</a>
-    <a href="/Catalog">Back</a>
-</div>
+<div><a asp-action="Index">Back</a></div>
 </body>
 </html>
