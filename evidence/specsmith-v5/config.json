@@ -13,7 +13,7 @@
   "implementationIntent": "source-faithful",
   "credentialedVerification": "include",
   "constructionPolicyVersion": 5,
-  "constructionPlanVersion": 2,
+  "constructionPlanVersion": 1,
   "workContextVersion": 2,
   "llmProvider": "azure-openai",
   "llmModel": "gpt-5.4",

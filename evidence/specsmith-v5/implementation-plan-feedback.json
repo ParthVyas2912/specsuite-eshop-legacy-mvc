@@ -3,9 +3,16 @@
   "authority": "plan-validation-feedback-not-approval-or-implementation",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "baseRevision": null,
-  "candidateHash": "74e0472f9c8bb956bbbb4c23847180444ed3e30164fbd2b85c396dace0a3d906",
-  "detail": "unit.flows contains empty, duplicate or unknown identities",
+  "candidateHash": "de54178017f80db5238910b7bde6dc6157dea5545f4216a73e7c600d814c7b39",
+  "detail": "Unit unit-catalog-foundation needs 57018 tokens of source contracts for 254 obligations, beyond the configured 48000-token working set. Split it at coherent capability/state/interface boundaries and reuse shared capsules; do not drop source facts or add a giant constraint catch-all.",
   "issues": [
-    "unit.flows contains empty, duplicate or unknown identities"
+    "Scope anchors are retained but whole aggregate arrays are NOT expanded into this context. Keep their canonical requirement/entity IDs.",
+    "Local source boundaries: 29; interface/schema contracts: 72; complete dependency index: 72.",
+    "Source declarations: 26641 tokens; scoped conditions: 22082; exact local implementation: 5841.",
+    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem: 2641 tokens",
+    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: 1659 tokens",
+    "local models/catalogdbcontext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem: 1189 tokens",
+    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders: 1170 tokens",
+    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile: 1116 tokens"
   ]
 }
