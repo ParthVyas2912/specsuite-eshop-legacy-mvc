@@ -1,7 +1,7 @@
 {
   "version": 1,
   "pipeline": "v5",
-  "runId": "v5-6023fc2b-8ccb-44c7-bb5e-d1ea3b904ee3",
+  "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "input": {
     "version": 1,
     "originalSpecDir": "/data/specsuite/eshop-legacy-mvc-run/spec",
@@ -394,6 +394,6 @@
   "provider": "azure-openai",
   "node": "v22.23.4",
   "platform": "linux",
-  "startedAt": "2026-10-31T10:40:51.278Z",
+  "startedAt": "2026-10-31T10:59:10.140Z",
   "reference": null
 }

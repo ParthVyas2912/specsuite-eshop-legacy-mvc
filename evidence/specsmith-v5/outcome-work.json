@@ -915,9 +915,12 @@
       "reference": "PaginatedItemsViewModel<CatalogItem>"
     }
   ],
-  "nextAction": "Search and inspect the specification; establish components, shared contracts, target dependencies and finite end-to-end outcomes before application writes",
+  "nextAction": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
   "completionConditions": [
-    "Account for every required behavior and variant in a source-grounded target design"
+    "The app boots with ASPNETCORE_URLS/--urls and GET /health returns 200.",
+    "Catalog index shows paginated items from SQLite with brand/type loaded and picture URIs generated from the item id route.",
+    "Create/Edit invalid submissions re-render with populated brand/type selections; valid submissions persist and redirect to Index.",
+    "Details/Delete pages return bad request/not found behaviors matching source-facing outcomes and delete confirmation removes the item then redirects."
   ],
   "policy": "Keep parent outcomes and acceptance obligations while implementing bounded causal subgoals. Fix prerequisite failures before downstream blocked steps. No new mandatory mission update, writer, requirement or acceptance exemption is introduced.",
   "globalLaunchPrerequisites": {
