@@ -1,7 +1,7 @@
 {
   "version": 1,
   "policyVersion": 4,
-  "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
   "implementation": {
     "total": 15,
     "assessedFunctional": 0,
@@ -22,10 +22,5 @@
     "state": "unmeasured",
     "checks": []
   },
-  "nextWork": [
-    "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
-    "Running MVC catalog skeleton with list/details/create/edit/delete UI flow wired through the catalog service and persisted data.",
-    "Picture delivery and API endpoints match source semantics for hello JSON, brands retrieval/detail/demo delete, and binary brand export.",
-    "Application startup preserves legacy externally visible hosting behavior while translating route/filter/bundle/build-view/module obligations into ASP.NET Core equivalents."
-  ]
+  "nextWork": []
 }

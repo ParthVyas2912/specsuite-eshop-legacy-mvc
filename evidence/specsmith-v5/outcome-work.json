@@ -2,7 +2,7 @@
   "version": 1,
   "authority": "advisory-outcome-work-not-scope-or-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "acceptedApplicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "acceptedApplicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
   "activeRequirements": [
     "req-0bdb0d8c24d5ca25b886f404",
     "req-136299d3794e630bfd6ea8d7",
@@ -20,7 +20,7 @@
     "req-de783aa39ab0746cba749774",
     "req-f185e2769d59ac2e5980f89e"
   ],
-  "measurementApplicationHash": "749ff665ff521e7d7f42617f4877ea7375b440258e6983569ed8107c35809234",
+  "measurementApplicationHash": null,
   "outcomes": [
     {
       "id": "req-0bdb0d8c24d5ca25b886f404",
@@ -558,97 +558,7 @@
       "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated/sideEffects/1"
     }
   ],
-  "targetBindings": [
-    {
-      "requirementId": "req-0bdb0d8c24d5ca25b886f404",
-      "files": [
-        "src/eShopModernized/Data/CatalogSeedData.cs",
-        "src/eShopModernized/Pics/1.png",
-        "src/eShopModernized/Pics/10.png",
-        "src/eShopModernized/Pics/11.png",
-        "src/eShopModernized/Pics/12.png",
-        "src/eShopModernized/Pics/2.png",
-        "src/eShopModernized/Pics/3.png",
-        "src/eShopModernized/Pics/4.png",
-        "src/eShopModernized/Pics/5.png",
-        "src/eShopModernized/Pics/6.png",
-        "src/eShopModernized/Pics/7.png",
-        "src/eShopModernized/Pics/8.png",
-        "src/eShopModernized/Pics/9.png",
-        "src/eShopModernized/Pics/dummy.png",
-        "src/eShopModernized/Program.cs",
-        "src/eShopModernized/SeedVerification.cs",
-        "src/eShopModernized/SeedVerification.csproj"
-      ]
-    },
-    {
-      "requirementId": "req-618d062a78776e490469d44a",
-      "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
-      ]
-    },
-    {
-      "requirementId": "req-78a31f9f11dae81dff7ce131",
-      "files": [
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Data/CatalogSeedData.cs",
-        "src/eShopModernized/Pics/1.png",
-        "src/eShopModernized/Pics/10.png",
-        "src/eShopModernized/Pics/11.png",
-        "src/eShopModernized/Pics/12.png",
-        "src/eShopModernized/Pics/2.png",
-        "src/eShopModernized/Pics/3.png",
-        "src/eShopModernized/Pics/4.png",
-        "src/eShopModernized/Pics/5.png",
-        "src/eShopModernized/Pics/6.png",
-        "src/eShopModernized/Pics/7.png",
-        "src/eShopModernized/Pics/8.png",
-        "src/eShopModernized/Pics/9.png",
-        "src/eShopModernized/Pics/dummy.png",
-        "src/eShopModernized/Program.cs",
-        "src/eShopModernized/SeedVerification.cs",
-        "src/eShopModernized/SeedVerification.csproj"
-      ]
-    },
-    {
-      "requirementId": "req-8fd2eced042610d464379185",
-      "files": [
-        "src/eShopModernized/Data/CatalogSeedData.cs",
-        "src/eShopModernized/Program.cs",
-        "src/eShopModernized/SeedVerification.cs",
-        "src/eShopModernized/SeedVerification.csproj"
-      ]
-    },
-    {
-      "requirementId": "req-c21987b0ee71b89ef88757be",
-      "files": [
-        "src/eShopModernized/Data/CatalogSeedData.cs",
-        "src/eShopModernized/Program.cs",
-        "src/eShopModernized/SeedVerification.cs",
-        "src/eShopModernized/SeedVerification.csproj"
-      ]
-    },
-    {
-      "requirementId": "req-f185e2769d59ac2e5980f89e",
-      "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
-      ]
-    }
-  ],
+  "targetBindings": [],
   "sourceScenarios": [],
   "causalFailures": [],
   "unresolved": [
@@ -1005,18 +915,16 @@
       "reference": "PaginatedItemsViewModel<CatalogItem>"
     }
   ],
-  "nextAction": "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
+  "nextAction": "Search and inspect the specification; establish components, shared contracts, target dependencies and finite end-to-end outcomes before application writes",
   "completionConditions": [
-    "Startup seeding creates usable initial catalog brands, types, and items.",
-    "Picture asset placeholders/materialization exist for seeded items under the local Pics root.",
-    "Seed paths are idempotent for repeated local startup."
+    "Account for every required behavior and variant in a source-grounded target design"
   ],
   "policy": "Keep parent outcomes and acceptance obligations while implementing bounded causal subgoals. Fix prerequisite failures before downstream blocked steps. No new mandatory mission update, writer, requirement or acceptance exemption is introduced.",
   "globalLaunchPrerequisites": {
     "version": 1,
     "authority": "execution-prerequisites-not-behavior-proof",
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "applicationHash": "749ff665ff521e7d7f42617f4877ea7375b440258e6983569ed8107c35809234",
+    "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
     "runtimeHash": "f0266fc57c12e8a3b3fc8300eb0fc702fe2eb5ed36f95fef63d5a4e66f6bccfe",
     "policyHash": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
     "items": [

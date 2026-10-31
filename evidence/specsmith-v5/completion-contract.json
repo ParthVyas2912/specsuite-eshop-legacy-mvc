@@ -6,7 +6,8 @@
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
   "goal": "working",
   "policyPins": {
-    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761-verificationProfile.json": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761"
+    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761-verificationProfile.json": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
+    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/98913cd5edca7dcfc2694416f53ea300822cf6b5289d2f82b7f6b0dcac2e0f8d-generationProfile.json": "98913cd5edca7dcfc2694416f53ea300822cf6b5289d2f82b7f6b0dcac2e0f8d"
   },
   "sourceReferenceHash": null,
   "stagnationPolicy": "review",
@@ -181,5 +182,5 @@
     "profiles": [],
     "budgets": null
   },
-  "hash": "41d1e0fb6ba7cf87bfda816930f76383b8d93bc47242f9d41dfe4c5f758a3acc"
+  "hash": "d86d9f0685e38494b73ecc3075a293381edffdc387a1245f7d2edcf445c8ee49"
 }
