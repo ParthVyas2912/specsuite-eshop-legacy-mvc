@@ -2,8 +2,8 @@
   "version": 1,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "startedAt": "2026-10-31T10:58:40.467Z",
-  "updatedAt": "2026-10-31T20:25:40.196Z",
-  "elapsedMs": 34019729,
+  "updatedAt": "2026-10-31T20:31:04.649Z",
+  "elapsedMs": 34344182,
   "stages": {
     "source-characterization": {
       "calls": 60,
@@ -11,19 +11,19 @@
       "failed": 0
     },
     "target-context": {
-      "calls": 58,
+      "calls": 59,
       "elapsedMs": 3,
       "failed": 0
     },
     "context-assembly": {
-      "calls": 58,
-      "elapsedMs": 431323,
+      "calls": 59,
+      "elapsedMs": 439437,
       "failed": 0
     },
     "construction-owner": {
-      "calls": 66,
-      "elapsedMs": 26317251,
-      "failed": 0
+      "calls": 67,
+      "elapsedMs": 26460719,
+      "failed": 1
     },
     "scoped-verification": {
       "calls": 32,
@@ -34,9 +34,24 @@
       "calls": 3,
       "elapsedMs": 398301,
       "failed": 0
+    },
+    "owner-shutdown": {
+      "calls": 2,
+      "elapsedMs": 2270,
+      "failed": 0
+    },
+    "capability-shutdown": {
+      "calls": 1,
+      "elapsedMs": 2329,
+      "failed": 0
+    },
+    "full-qualification": {
+      "calls": 1,
+      "elapsedMs": 97753,
+      "failed": 0
     }
   },
-  "otherPipelineMs": 2598195,
+  "otherPipelineMs": 2668714,
   "owner": {
     "modelRequests": 1307,
     "unreportedModelRequestSpans": 0,

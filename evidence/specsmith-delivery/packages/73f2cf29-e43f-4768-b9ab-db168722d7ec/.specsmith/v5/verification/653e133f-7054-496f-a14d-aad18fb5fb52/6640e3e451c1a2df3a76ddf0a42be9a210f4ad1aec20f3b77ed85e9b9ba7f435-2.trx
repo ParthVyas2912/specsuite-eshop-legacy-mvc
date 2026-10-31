@@ -1,0 +1,598 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="2206f154-627b-480a-939e-6439353c925a" name="@specsuite-eshop-mvc-ladkr2d-8dqwb 2026-10-31 20:30:09" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-10-31T20:30:09.0420473+00:00" queuing="2026-10-31T20:30:09.0420474+00:00" start="2026-10-31T20:30:05.2637133+00:00" finish="2026-10-31T20:30:09.9004255+00:00" />
+  <TestSettings name="default" id="4b43db16-19c9-4afd-956a-e529b8cf60ec">
+    <Deployment runDeploymentRoot="_specsuite-eshop-mvc-ladkr2d-8dqwb_2026-10-31_20_30_09" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="b1276531-3932-4acc-8592-fb0fc0091252" testId="6bb03963-f208-4d0e-70b7-c819231d4957" testName="eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.0061842" startTime="2026-10-31T20:30:09.3473666+00:00" endTime="2026-10-31T20:30:09.3473667+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b1276531-3932-4acc-8592-fb0fc0091252" />
+    <UnitTestResult executionId="fcd52b0f-881e-49bd-8a0a-8c7fb9d3f50e" testId="51ec31ea-9984-fbf6-0426-d97e8c7d3368" testName="eShopModernized.Tests.PictureAndApiFlowTests.Files_Export_ReturnsBinarySerializedBrands" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.0286810" startTime="2026-10-31T20:30:09.1979224+00:00" endTime="2026-10-31T20:30:09.1979225+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fcd52b0f-881e-49bd-8a0a-8c7fb9d3f50e" />
+    <UnitTestResult executionId="9f11db92-a9cc-47c0-bdc2-38036a740108" testId="8055234b-43ff-2b51-b933-5bd9a2b9bd7a" testName="eShopModernized.Tests.RouteDebugTests.Debug_Pic_Probe_Shows_Item_And_Filename" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:02.4465602" startTime="2026-10-31T20:30:08.9729476+00:00" endTime="2026-10-31T20:30:08.9729477+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9f11db92-a9cc-47c0-bdc2-38036a740108" />
+    <UnitTestResult executionId="c91daf6e-2b0e-4225-9660-dda2897e2ec4" testId="78a58f4f-9b0e-bea7-41ef-cc816923133d" testName="eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.3906607" startTime="2026-10-31T20:30:09.7386049+00:00" endTime="2026-10-31T20:30:09.7386051+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c91daf6e-2b0e-4225-9660-dda2897e2ec4" />
+    <UnitTestResult executionId="a2f002e0-8e51-40cf-9b92-157f82524959" testId="25d55285-fd5b-ede8-7fcd-1bb5769baac0" testName="eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:02.4472565" startTime="2026-10-31T20:30:08.9677367+00:00" endTime="2026-10-31T20:30:08.9677690+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a2f002e0-8e51-40cf-9b92-157f82524959" />
+    <UnitTestResult executionId="082e0c21-e189-4b08-87f8-3223dafb82f7" testId="d1125c7c-950f-12ff-0d61-2e5ed346f39d" testName="eShopModernized.Tests.RouteDebugTests.Debug_Catalog_Item_Ids_Shows_Seeded_State" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.1170410" startTime="2026-10-31T20:30:09.0870924+00:00" endTime="2026-10-31T20:30:09.0870925+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="082e0c21-e189-4b08-87f8-3223dafb82f7" />
+    <UnitTestResult executionId="db2b4de6-d651-49bf-a21b-d0b5e1a465ce" testId="c236267a-57f6-127f-eb03-f1ca4b2a1cab" testName="eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.1049486" startTime="2026-10-31T20:30:09.3404435+00:00" endTime="2026-10-31T20:30:09.3404436+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="db2b4de6-d651-49bf-a21b-d0b5e1a465ce" />
+    <UnitTestResult executionId="d3d89545-b54a-4626-921e-016d5eec158d" testId="a6ba142f-1dc6-1644-a488-fdee81e90810" testName="eShopModernized.Tests.PictureAndApiFlowTests.Brand_Delete_Demo_ReturnsNotFoundOrOk_WithoutDeletingData" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.0838029" startTime="2026-10-31T20:30:09.1685784+00:00" endTime="2026-10-31T20:30:09.1685785+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d3d89545-b54a-4626-921e-016d5eec158d" />
+    <UnitTestResult executionId="b58ed651-ebba-4f2b-adab-97f31dd4bde0" testId="b33ae0fe-f88f-2d47-eaff-54e397e51ba1" testName="eShopModernized.Tests.PictureAndApiFlowTests.Picture_Endpoint_ReturnsExpectedStatusCodes_And_FileBytes" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:02.5700192" startTime="2026-10-31T20:30:09.0844521+00:00" endTime="2026-10-31T20:30:09.0844523+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b58ed651-ebba-4f2b-adab-97f31dd4bde0" />
+    <UnitTestResult executionId="c837d465-2f93-4104-924e-38cda8713832" testId="cd9e080e-91c6-4943-b5e7-28f8ce92a519" testName="eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.2648841" startTime="2026-10-31T20:30:09.2348623+00:00" endTime="2026-10-31T20:30:09.2348625+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c837d465-2f93-4104-924e-38cda8713832" />
+    <UnitTestResult executionId="17be8558-a0f7-48cd-835f-a23add591dff" testId="9a937c2d-cd62-a85e-14f7-585dd09893c4" testName="eShopModernized.Tests.PictureAndApiFlowTests.Api_ReturnsHelloWorldJson" computerName="specsuite-eshop-mvc-ladkr2d-8dqwb" duration="00:00:00.0086707" startTime="2026-10-31T20:30:09.2088424+00:00" endTime="2026-10-31T20:30:09.2088426+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="17be8558-a0f7-48cd-835f-a23add591dff" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="78a58f4f-9b0e-bea7-41ef-cc816923133d">
+      <Execution id="c91daf6e-2b0e-4225-9660-dda2897e2ec4" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.CatalogFlowTests" name="ValidCreateEditDelete_PathsReturnSuccessfulResponses" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.RouteDebugTests.Debug_Catalog_Item_Ids_Shows_Seeded_State" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="d1125c7c-950f-12ff-0d61-2e5ed346f39d">
+      <Execution id="082e0c21-e189-4b08-87f8-3223dafb82f7" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.RouteDebugTests" name="Debug_Catalog_Item_Ids_Shows_Seeded_State" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="6bb03963-f208-4d0e-70b7-c819231d4957">
+      <Execution id="b1276531-3932-4acc-8592-fb0fc0091252" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.CatalogFlowTests" name="Health_ReturnsOk" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.PictureAndApiFlowTests.Api_ReturnsHelloWorldJson" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="9a937c2d-cd62-a85e-14f7-585dd09893c4">
+      <Execution id="17be8558-a0f7-48cd-835f-a23add591dff" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.PictureAndApiFlowTests" name="Api_ReturnsHelloWorldJson" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="cd9e080e-91c6-4943-b5e7-28f8ce92a519">
+      <Execution id="c837d465-2f93-4104-924e-38cda8713832" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.CatalogFlowTests" name="InvalidCreate_ReRendersWithSelectLists" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.PictureAndApiFlowTests.Files_Export_ReturnsBinarySerializedBrands" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="51ec31ea-9984-fbf6-0426-d97e8c7d3368">
+      <Execution id="fcd52b0f-881e-49bd-8a0a-8c7fb9d3f50e" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.PictureAndApiFlowTests" name="Files_Export_ReturnsBinarySerializedBrands" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="25d55285-fd5b-ede8-7fcd-1bb5769baac0">
+      <Execution id="a2f002e0-8e51-40cf-9b92-157f82524959" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.CatalogFlowTests" name="Details_And_Delete_HandleBadRequestAndNotFound" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="c236267a-57f6-127f-eb03-f1ca4b2a1cab">
+      <Execution id="db2b4de6-d651-49bf-a21b-d0b5e1a465ce" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.CatalogFlowTests" name="Index_RendersCatalogPageWithPictureRoute" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.PictureAndApiFlowTests.Picture_Endpoint_ReturnsExpectedStatusCodes_And_FileBytes" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="b33ae0fe-f88f-2d47-eaff-54e397e51ba1">
+      <Execution id="b58ed651-ebba-4f2b-adab-97f31dd4bde0" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.PictureAndApiFlowTests" name="Picture_Endpoint_ReturnsExpectedStatusCodes_And_FileBytes" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.PictureAndApiFlowTests.Brand_Delete_Demo_ReturnsNotFoundOrOk_WithoutDeletingData" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="a6ba142f-1dc6-1644-a488-fdee81e90810">
+      <Execution id="d3d89545-b54a-4626-921e-016d5eec158d" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.PictureAndApiFlowTests" name="Brand_Delete_Demo_ReturnsNotFoundOrOk_WithoutDeletingData" />
+    </UnitTest>
+    <UnitTest name="eShopModernized.Tests.RouteDebugTests.Debug_Pic_Probe_Shows_Item_And_Filename" storage="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eshopmodernized.tests/bin/debug/net8.0/eshopmodernized.tests.dll" id="8055234b-43ff-2b51-b933-5bd9a2b9bd7a">
+      <Execution id="9f11db92-a9cc-47c0-bdc2-38036a740108" />
+      <TestMethod codeBase="/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="eShopModernized.Tests.RouteDebugTests" name="Debug_Pic_Probe_Shows_Item_And_Filename" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="6bb03963-f208-4d0e-70b7-c819231d4957" executionId="b1276531-3932-4acc-8592-fb0fc0091252" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51ec31ea-9984-fbf6-0426-d97e8c7d3368" executionId="fcd52b0f-881e-49bd-8a0a-8c7fb9d3f50e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8055234b-43ff-2b51-b933-5bd9a2b9bd7a" executionId="9f11db92-a9cc-47c0-bdc2-38036a740108" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="78a58f4f-9b0e-bea7-41ef-cc816923133d" executionId="c91daf6e-2b0e-4225-9660-dda2897e2ec4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="25d55285-fd5b-ede8-7fcd-1bb5769baac0" executionId="a2f002e0-8e51-40cf-9b92-157f82524959" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d1125c7c-950f-12ff-0d61-2e5ed346f39d" executionId="082e0c21-e189-4b08-87f8-3223dafb82f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c236267a-57f6-127f-eb03-f1ca4b2a1cab" executionId="db2b4de6-d651-49bf-a21b-d0b5e1a465ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a6ba142f-1dc6-1644-a488-fdee81e90810" executionId="d3d89545-b54a-4626-921e-016d5eec158d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b33ae0fe-f88f-2d47-eaff-54e397e51ba1" executionId="b58ed651-ebba-4f2b-adab-97f31dd4bde0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd9e080e-91c6-4943-b5e7-28f8ce92a519" executionId="c837d465-2f93-4104-924e-38cda8713832" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a937c2d-cd62-a85e-14f7-585dd09893c4" executionId="17be8558-a0f7-48cd-835f-a23add591dff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="11" executed="11" passed="11" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.33)
+[xUnit.net 00:00:00.28]   Discovering: eShopModernized.Tests
+[xUnit.net 00:00:00.32]   Discovered:  eShopModernized.Tests
+[xUnit.net 00:00:00.33]   Starting:    eShopModernized.Tests
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (103ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      PRAGMA journal_mode = 'wal';
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (97ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      PRAGMA journal_mode = 'wal';
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (94ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      PRAGMA journal_mode = 'wal';
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogBrand" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogBrand" PRIMARY KEY AUTOINCREMENT,
+          "Brand" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogType" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogType" PRIMARY KEY AUTOINCREMENT,
+          "Type" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Catalog" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_Catalog" PRIMARY KEY,
+          "Name" TEXT NOT NULL,
+          "Description" TEXT NOT NULL,
+          "Price" TEXT NOT NULL,
+          "PictureFileName" TEXT NOT NULL,
+          "CatalogTypeId" INTEGER NOT NULL,
+          "CatalogBrandId" INTEGER NOT NULL,
+          "AvailableStock" INTEGER NOT NULL,
+          "RestockThreshold" INTEGER NOT NULL,
+          "MaxStockThreshold" INTEGER NOT NULL,
+          "OnReorder" INTEGER NOT NULL,
+          CONSTRAINT "FK_Catalog_CatalogBrand_CatalogBrandId" FOREIGN KEY ("CatalogBrandId") REFERENCES "CatalogBrand" ("Id") ON DELETE CASCADE,
+          CONSTRAINT "FK_Catalog_CatalogType_CatalogTypeId" FOREIGN KEY ("CatalogTypeId") REFERENCES "CatalogType" ("Id") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogBrandId" ON "Catalog" ("CatalogBrandId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogTypeId" ON "Catalog" ("CatalogTypeId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogBrand" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogBrand" PRIMARY KEY AUTOINCREMENT,
+          "Brand" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogType" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogType" PRIMARY KEY AUTOINCREMENT,
+          "Type" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Catalog" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_Catalog" PRIMARY KEY,
+          "Name" TEXT NOT NULL,
+          "Description" TEXT NOT NULL,
+          "Price" TEXT NOT NULL,
+          "PictureFileName" TEXT NOT NULL,
+          "CatalogTypeId" INTEGER NOT NULL,
+          "CatalogBrandId" INTEGER NOT NULL,
+          "AvailableStock" INTEGER NOT NULL,
+          "RestockThreshold" INTEGER NOT NULL,
+          "MaxStockThreshold" INTEGER NOT NULL,
+          "OnReorder" INTEGER NOT NULL,
+          CONSTRAINT "FK_Catalog_CatalogBrand_CatalogBrandId" FOREIGN KEY ("CatalogBrandId") REFERENCES "CatalogBrand" ("Id") ON DELETE CASCADE,
+          CONSTRAINT "FK_Catalog_CatalogType_CatalogTypeId" FOREIGN KEY ("CatalogTypeId") REFERENCES "CatalogType" ("Id") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogBrandId" ON "Catalog" ("CatalogBrandId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogTypeId" ON "Catalog" ("CatalogTypeId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogBrand" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogBrand" PRIMARY KEY AUTOINCREMENT,
+          "Brand" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "CatalogType" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_CatalogType" PRIMARY KEY AUTOINCREMENT,
+          "Type" TEXT NOT NULL
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE "Catalog" (
+          "Id" INTEGER NOT NULL CONSTRAINT "PK_Catalog" PRIMARY KEY,
+          "Name" TEXT NOT NULL,
+          "Description" TEXT NOT NULL,
+          "Price" TEXT NOT NULL,
+          "PictureFileName" TEXT NOT NULL,
+          "CatalogTypeId" INTEGER NOT NULL,
+          "CatalogBrandId" INTEGER NOT NULL,
+          "AvailableStock" INTEGER NOT NULL,
+          "RestockThreshold" INTEGER NOT NULL,
+          "MaxStockThreshold" INTEGER NOT NULL,
+          "OnReorder" INTEGER NOT NULL,
+          CONSTRAINT "FK_Catalog_CatalogBrand_CatalogBrandId" FOREIGN KEY ("CatalogBrandId") REFERENCES "CatalogBrand" ("Id") ON DELETE CASCADE,
+          CONSTRAINT "FK_Catalog_CatalogType_CatalogTypeId" FOREIGN KEY ("CatalogTypeId") REFERENCES "CatalogType" ("Id") ON DELETE CASCADE
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogBrandId" ON "Catalog" ("CatalogBrandId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE INDEX "IX_Catalog_CatalogTypeId" ON "Catalog" ("CatalogTypeId");
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (28ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "CatalogBrand" AS "c")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (33ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "CatalogBrand" AS "c")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (33ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM "CatalogBrand" AS "c")
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogBrand" ("Id", "Brand")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "CatalogType" ("Id", "Type")
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO "Catalog" ("Id", "AvailableStock", "CatalogBrandId", "CatalogTypeId", "Description", "MaxStockThreshold", "Name", "OnReorder", "PictureFileName", "Price", "RestockThreshold")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (29ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (32ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (33ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (18ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (16ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (16ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (18ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (16ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*)
+      FROM "Catalog" AS "c"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "t"."Id", "t"."AvailableStock", "t"."CatalogBrandId", "t"."CatalogTypeId", "t"."Description", "t"."MaxStockThreshold", "t"."Name", "t"."OnReorder", "t"."PictureFileName", "t"."Price", "t"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM (
+          SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold"
+          FROM "Catalog" AS "c"
+          ORDER BY "c"."Id"
+          LIMIT @__p_1 OFFSET @__p_0
+      ) AS "t"
+      INNER JOIN "CatalogBrand" AS "c0" ON "t"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "t"."CatalogTypeId" = "c1"."Id"
+      ORDER BY "t"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (17ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Brand"
+      FROM "CatalogBrand" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."Type"
+      FROM "CatalogType" AS "c"
+      ORDER BY "c"."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT "c"."Id", "c"."AvailableStock", "c"."CatalogBrandId", "c"."CatalogTypeId", "c"."Description", "c"."MaxStockThreshold", "c"."Name", "c"."OnReorder", "c"."PictureFileName", "c"."Price", "c"."RestockThreshold", "c0"."Id", "c0"."Brand", "c1"."Id", "c1"."Type"
+      FROM "Catalog" AS "c"
+      INNER JOIN "CatalogBrand" AS "c0" ON "c"."CatalogBrandId" = "c0"."Id"
+      INNER JOIN "CatalogType" AS "c1" ON "c"."CatalogTypeId" = "c1"."Id"
+      WHERE "c"."Id" = @__id_0
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      DELETE FROM "Catalog"
+      WHERE "Id" = @p0
+      RETURNING 1;
+[xUnit.net 00:00:03.61]   Finished:    eShopModernized.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

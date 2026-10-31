@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "authority": "generation-guidance-mechanical-checks-not-whole-application-proof",
+  "profileHash": "957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658",
+  "profile": "contoso-dotnet-standards",
+  "revision": "2026-10-31.2",
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "rules": [
+    {
+      "id": "layout-solution",
+      "key": "dotnet.layout.solution",
+      "strength": "required",
+      "scope": "all",
+      "origin": "contoso-dotnet-standards@2026-10-31.2",
+      "status": "verified",
+      "detail": "Declared application file exists; semantic compliance is not inferred",
+      "file": "eShopModernized.sln",
+      "sha256": "b79958b70766d6eda7860743af9bed1995b9573f2f20afb76cf7592eee13c442"
+    },
+    {
+      "id": "layout-one-project-per-folder",
+      "key": "dotnet.layout.one-project-per-folder",
+      "strength": "preferred",
+      "scope": "all",
+      "origin": "contoso-dotnet-standards@2026-10-31.2",
+      "status": "unverified",
+      "detail": "No mechanical check was supplied; model compliance is not independent evidence"
+    },
+    {
+      "id": "tests-xunit",
+      "key": "dotnet.tests.framework",
+      "strength": "required",
+      "scope": "all",
+      "origin": "contoso-dotnet-standards@2026-10-31.2",
+      "status": "verified",
+      "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+      "file": "tests/eShopModernized.Tests/eShopModernized.Tests.csproj",
+      "sha256": "a430bb0f613254a91beb30c20c1295f34f3817608f9ebf1cf37ec0b0a0753393"
+    },
+    {
+      "id": "web-health",
+      "key": "dotnet.web.health",
+      "strength": "required",
+      "scope": "all",
+      "origin": "contoso-dotnet-standards@2026-10-31.2",
+      "status": "verified",
+      "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+      "file": "src/eShopModernized/Program.cs",
+      "sha256": "f528ca4dcaf13f916c52c6898e212bb8da2903e0e3e819e06fc4f586ddeb0e5e"
+    }
+  ]
+}

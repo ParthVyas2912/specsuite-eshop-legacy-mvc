@@ -4184,3 +4184,353 @@
 [v5:event] {"type":"v5-owner","message":"Primary owner send measured; time outside tools includes model, retry and orchestration overhead, not pure model latency","timestamp":"2026-10-31T20:22:34.758Z","data":{"turn":58,"execution":{"version":1,"completed":true,"elapsedMs":419447,"toolWallMs":296389,"outsideToolsMs":123058,"modelRequests":14,"tools":[{"name":"bind_implementation_check","calls":1,"failures":1,"durationMs":2706},{"name":"check_current_work","calls":4,"failures":3,"durationMs":207086},{"name":"implementation_plan","calls":1,"failures":0,"durationMs":3162},{"name":"read_file","calls":6,"failures":0,"durationMs":289},{"name":"read_target_contract","calls":1,"failures":0,"durationMs":3809},{"name":"read_work_context","calls":1,"failures":0,"durationMs":2956},{"name":"run_command","calls":1,"failures":0,"durationMs":46502},{"name":"submit_owner_delta","calls":3,"failures":2,"durationMs":15690},{"name":"submit_owner_proposal","calls":1,"failures":0,"durationMs":14192}]}}}
 [v5:event] {"type":"v5-verification","message":"Measuring a functional feature checkpoint; clean packaging, exact source fidelity and live assurance remain separate","timestamp":"2026-10-31T20:22:46.092Z","data":{"scope":"feature","evaluationPlan":{"version":1,"kind":"unit","scope":"feature","source":{"kind":"requirements","ids":["req-0bdb0d8c24d5ca25b886f404","req-136299d3794e630bfd6ea8d7","req-6d6fac0a3243119213426832","req-84bf4dc8dcdbecff891c7546","req-8d8c7eb7bf662eeabb208d87","req-8fd2eced042610d464379185","req-a6d4ac51fae89d759c4231b5","req-c21987b0ee71b89ef88757be","req-de783aa39ab0746cba749774"]},"assurance":"deferred"},"interval":0,"bindingChanged":true}}
 [v5:event] {"type":"v5-accepted","message":"Saved a measured functional feature; packaging, exact fidelity and live integration are not implied","timestamp":"2026-10-31T20:25:37.078Z","data":{"revision":"719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a","files":[],"implemented":0,"verified":0,"partial":15,"total":15,"advancement":"none","reviewedRequirements":[],"completionReviews":[]}}
+[v5:event] {"type":"v5-owner","message":"No new outcome closure: investigate the exact observed cause and implement a different repair. Policy5 edits remain enabled; unchanged metadata is not progress. Existing hard limits remain unchanged.","timestamp":"2026-10-31T20:25:43.034Z","data":{"version":1,"runId":"v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00","specHash":"714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff","applicationHash":"719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a","attemptCount":58,"inheritedAttempts":0,"nonAdvancingAttempts":55,"limit":12,"reviewAfter":6,"coordinationAttempts":0,"cancelledAttempts":0,"blockedAttempts":0,"verificationAttempts":0,"nonAdvancingTokens":82713923,"reviewRequired":true,"exhausted":false,"advisory":false,"stagnationPolicy":"review","recoveryRequired":true,"knownMilestones":0,"knownFunctionalOutcomes":0,"knownConstructionDemonstrations":11,"knownUnitRequirements":0,"knownConstructionUnits":0,"missingHistory":[],"behavioralProgress":{"sinceAttempt":3,"acceptedSteps":0,"distinctCases":0,"authority":"historical-accepted-improvements-not-current-coverage-or-budget-credit"}}}
+[v5:event] {"type":"v5-owner","message":"Continuing the retained owner target plan; implementation and independent proof remain separate","timestamp":"2026-10-31T20:25:49.709Z","data":{"implementationPlan":{"revision":"befb5a2e21225c4a56600e8cbc516253da21b14c441c465f2075a1796fc2b4ba","summary":"Build an ASP.NET Core MVC + SQLite catalog application that preserves the legacy app’s core browsing/admin CRUD, picture delivery, simple API surfaces, brand export serialization, strict catalog seed/import behavior, and startup/routing infrastructure using EF Core, Razor views, and a target-idiomatic runtime model.","activeUnit":"unit-skeleton-catalog-flow","sourceCoverage":{"total":514,"mapped":514,"unmapped":0},"units":[{"id":"unit-skeleton-catalog-flow","outcome":"A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.","requirements":["req-365fdd71e56af32b239f575f","req-2f1b83edce0cab5f38185c6f","req-9ec1015bfcbe109261de58ed","req-78a31f9f11dae81dff7ce131","req-618d062a78776e490469d44a","req-f185e2769d59ac2e5980f89e","req-c21987b0ee71b89ef88757be","req-0bdb0d8c24d5ca25b886f404","req-8fd2eced042610d464379185"],"dependsOn":[],"checks":["dotnet test eShopModernized.sln","/health returns 200","catalog index/detail/create/edit/delete flow via MVC integration tests"],"state":"implemented"},{"id":"unit-picture-and-api","outcome":"Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.","requirements":["req-136299d3794e630bfd6ea8d7","req-84bf4dc8dcdbecff891c7546","req-a6d4ac51fae89d759c4231b5","req-6d6fac0a3243119213426832","req-de783aa39ab0746cba749774","req-8d8c7eb7bf662eeabb208d87","req-0bdb0d8c24d5ca25b886f404","req-8fd2eced042610d464379185","req-c21987b0ee71b89ef88757be"],"dependsOn":["unit-skeleton-catalog-flow"],"checks":["dotnet test eShopModernized.sln","picture endpoint integration tests","API/export integration tests"],"state":"planned"},{"id":"unit-runtime-and-seed-infrastructure","outcome":"Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.","requirements":["req-78a31f9f11dae81dff7ce131","req-618d062a78776e490469d44a","req-f185e2769d59ac2e5980f89e","req-c21987b0ee71b89ef88757be","req-0bdb0d8c24d5ca25b886f404","req-8fd2eced042610d464379185"],"dependsOn":[],"checks":["dotnet test eShopModernized.sln","launch health/readiness checks"],"state":"planned"},{"id":"unit-strict-seed-import","outcome":"Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target.","requirements":["req-0bdb0d8c24d5ca25b886f404","req-8fd2eced042610d464379185","req-c21987b0ee71b89ef88757be"],"dependsOn":["unit-runtime-and-seed-infrastructure","unit-skeleton-catalog-flow"],"checks":["dotnet test eShopModernized.sln","seed/import unit+integration tests"],"state":"planned"}]}}}
+[v5:event] {"type":"v5-owner","message":"Execution stage: construction; 12 implementation obligations remain","timestamp":"2026-10-31T20:25:51.102Z","data":{"strategy":"functional-first","stage":"construction","remainingImplementation":12,"deferredDiscrepancies":0,"authority":"work-order-not-implementation-or-release-proof","rule":"Build complete capabilities first; retain all discrepancies. Working code/claims do not waive required workflow evidence, protected tests or final parity."}}
+[v5:event] {"type":"v5-owner","message":"Owner implement: mission-78a905bec9de7c93633e","timestamp":"2026-10-31T20:25:53.372Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e","capability":null}}
+[v5:event] {"type":"v5-owner","message":"Selected active owner attention inside the unchanged full parent; reserved workers remain unadmitted","timestamp":"2026-10-31T20:25:55.715Z","data":{"ownerAttention":{"identity":"eb70a7e10d22a4c2c511193aee2157a7d3803556afbc2be7e3ba990813cd507b","activeRequirements":9,"parentRequirements":15,"delegatedJobs":[],"completeData":".specsmith/v5/owner-attention.json"}}}
+[v5:event] {"type":"v5-owner","message":"Published source-bound outstanding closeout while a counted owner send is still available","timestamp":"2026-10-31T20:25:59.586Z","data":{"version":1,"authority":"outstanding-closeout-not-implementation-or-independent-proof","runId":"v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00","specHash":"714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff","bundleHash":"02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470","targetHash":"e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d","applicationHash":"719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a","acceptedRevision":"719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a","requirements":[{"requirementId":"req-0bdb0d8c24d5ca25b886f404","title":"postconditions","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-136299d3794e630bfd6ea8d7","title":"Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-2f1b83edce0cab5f38185c6f","title":"POST /","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-365fdd71e56af32b239f575f","title":"Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-618d062a78776e490469d44a","title":"CatalogBrand","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-6d6fac0a3243119213426832","title":"DELETE /","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-78a31f9f11dae81dff7ce131","title":"CatalogItem","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-84bf4dc8dcdbecff891c7546","title":"GET /","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-8d8c7eb7bf662eeabb208d87","title":"BrandDTO","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-8fd2eced042610d464379185","title":"invariants","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-9ec1015bfcbe109261de58ed","title":"POST /","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-a6d4ac51fae89d759c4231b5","title":"Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-c21987b0ee71b89ef88757be","title":"preconditions","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-de783aa39ab0746cba749774","title":"GET /api","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false},{"requirementId":"req-f185e2769d59ac2e5980f89e","title":"CatalogType","claim":"partial","assessment":"missing","remainingImplementation":null,"evidenceGaps":null,"requiredReview":false}],"requestedRequirements":[],"missingReviews":[],"envelope":{"ownerSendAllowed":true,"candidateRemaining":2,"remainingMs":1960850,"reviewOnly":false},"identity":"2f65af4e7a8e12180f31ea3250a0c8316cf4da0cd377c9dc92b14a61618b6cfb"}}
+[v5:event] {"type":"v5-owner","message":"Published current native recovery observations; diagnoses and planned alternatives remain proposals","timestamp":"2026-10-31T20:26:01.046Z","data":{"recoveryContext":{"path":"recovery-contexts/82c162b7a9559fe823576cdd52d5a498e5b25663e1e3a0f0f37c62488016c96a.json","sha256":"82c162b7a9559fe823576cdd52d5a498e5b25663e1e3a0f0f37c62488016c96a","contextHash":"1b15d90c1e2fc5aada19e1c1fefc4d651e8c056fc29deb8a91c1d1cd33c397fb"},"policyVersion":2}}
+[v5:event] {"type":"v5-owner","message":"Implementation tools active; initial input 50921 tokens, 0 source segments deferred.","timestamp":"2026-10-31T20:26:24.178Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"compacting","timestamp":"2026-10-31T20:26:24.574Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"compacting","timestamp":"2026-10-31T20:26:28.798Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"compacting","timestamp":"2026-10-31T20:27:05.738Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T20:27:35.123Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: implementation_plan","timestamp":"2026-10-31T20:27:38.714Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"implementation_plan","timestamp":"2026-10-31T20:27:40.235Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T20:27:42.321Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"measuring: check_current_work","timestamp":"2026-10-31T20:27:44.492Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"check_current_work","timestamp":"2026-10-31T20:27:45.699Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T20:27:49.903Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"measuring: check_current_work","timestamp":"2026-10-31T20:27:52.052Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"check_current_work","timestamp":"2026-10-31T20:27:53.193Z","data":{"turn":59,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-verification","message":"Stopped unfinished work at the delivery reserve; retained the draft and finalizing only admitted source","timestamp":"2026-10-31T20:28:54.884Z","data":{"remainingMs":1785514,"finalizationReserveMs":1800000,"recentWorkAllowanceMs":639217,"worstObservedWorkMs":3206511,"workSampleCount":58,"forecastWindowSize":6,"reviewAllowanceMs":639217,"reviewSampleCount":0,"authority":"work-admission-budget-not-a-delivery-guarantee"}}
+[v5:event] {"type":"v5-verification","message":"Finalizing the latest admitted source through clean qualification; any older qualified package remains a fallback and unfinished drafts remain separate.","timestamp":"2026-10-31T20:29:00.637Z","data":{}}
+[v5:event] {"type":"v5-verification","message":"Retained a clean runnable best-effort package; incomplete behavior and fidelity remain documented, not certified","timestamp":"2026-10-31T20:30:55.901Z","data":{"usable":true,"reportPath":"/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/best-effort.json","applicationHash":"719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a","packageRoot":"/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec","packageHash":"b81646ad08460803af04dd80a003e07ef25768e18b274ed30340bc75b2e36fa9","certificatePath":"/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/certificates/73f2cf29-e43f-4768-b9ab-db168722d7ec.json","deficiencies":["Independent source replay/parity evidence remains unavailable in the retained native receipts, so this checkpoint does not claim full source-parity qualification.","The broader req-365fdd71e56af32b239f575f requirement still includes later picture/API/export/runtime/import surfaces already mapped to subsequent implementation units and not claimed complete in this handoff.","Not certified complete: postconditions (req-0bdb0d8c24d5ca25b886f404)","Not certified complete: Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder. (req-136299d3794e630bfd6ea8d7)","Not certified complete: POST / (req-2f1b83edce0cab5f38185c6f)","Not certified complete: Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows. (req-365fdd71e56af32b239f575f)","Not certified complete: CatalogBrand (req-618d062a78776e490469d44a)","Not certified complete: DELETE / (req-6d6fac0a3243119213426832)","Not certified complete: CatalogItem (req-78a31f9f11dae81dff7ce131)","Not certified complete: GET / (req-84bf4dc8dcdbecff891c7546)","Not certified complete: BrandDTO (req-8d8c7eb7bf662eeabb208d87)","Not certified complete: invariants (req-8fd2eced042610d464379185)","Not certified complete: POST / (req-9ec1015bfcbe109261de58ed)","Not certified complete: Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data. (req-a6d4ac51fae89d759c4231b5)","Not certified complete: preconditions (req-c21987b0ee71b89ef88757be)","Not certified complete: GET /api (req-de783aa39ab0746cba749774)","Not certified complete: CatalogType (req-f185e2769d59ac2e5980f89e)","source-reference: No independently recorded source reference is bundled or configured","clean-delivery: A runnable clean checkpoint was delivered, but implementation/source-parity obligations remain unverified.","backend-tests-0: native report/case population remains independently measured","Source parity cannot be established from implementation claims or tests derived only from the target.","Parity evidence is scoped to the declared source-validated requirements and recorded observations, not all possible inputs or unavailable external services."]}}
+[v5:event] {"type":"v5-finished","message":"V5 working-unverified","timestamp":"2026-10-31T20:31:02.073Z","data":{"status":"working-unverified","success":false,"requirements":{"total":15,"implemented":0,"verified":0,"partial":15},"statePath":"/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/state.json"}}
+{
+  "implementationVerification": {
+    "implementationIntent": "source-faithful",
+    "implementationAuthority": "selected-specification-and-approved-planned-changes",
+    "credentialedVerification": "include",
+    "implementationStatus": "not-certified-by-policy-selection",
+    "excludedChecks": [],
+    "liveVerification": "requires-execution-evidence",
+    "testDoublesDoNotReplaceImplementation": true
+  },
+  "deliveryProgress": {
+    "version": 1,
+    "policyVersion": 4,
+    "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "implementation": {
+      "total": 15,
+      "assessedFunctional": 3,
+      "remaining": 12
+    },
+    "functionality": {
+      "state": "unverified",
+      "outcomes": []
+    },
+    "compatibility": {
+      "state": "unmeasured",
+      "workflows": {
+        "passed": 0,
+        "total": 0
+      }
+    },
+    "assurance": {
+      "state": "qualified",
+      "checks": [
+        {
+          "id": "generation-guidance",
+          "state": "passed",
+          "detail": "3/3 required guidance checks verified. Profile contoso-dotnet-standards@2026-10-31.2 (957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658). dotnet.layout.one-project-per-folder: unverified: No mechanical check was supplied; model compliance is not independent evidence",
+          "excluded": false
+        }
+      ]
+    },
+    "nextWork": [
+      "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+      "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
+      "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target."
+    ]
+  },
+  "generationGuidance": {
+    "version": 1,
+    "authority": "generation-guidance-mechanical-checks-not-whole-application-proof",
+    "profileHash": "957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658",
+    "profile": "contoso-dotnet-standards",
+    "revision": "2026-10-31.2",
+    "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "rules": [
+      {
+        "id": "layout-solution",
+        "key": "dotnet.layout.solution",
+        "strength": "required",
+        "scope": "all",
+        "origin": "contoso-dotnet-standards@2026-10-31.2",
+        "status": "verified",
+        "detail": "Declared application file exists; semantic compliance is not inferred",
+        "file": "eShopModernized.sln",
+        "sha256": "b79958b70766d6eda7860743af9bed1995b9573f2f20afb76cf7592eee13c442"
+      },
+      {
+        "id": "layout-one-project-per-folder",
+        "key": "dotnet.layout.one-project-per-folder",
+        "strength": "preferred",
+        "scope": "all",
+        "origin": "contoso-dotnet-standards@2026-10-31.2",
+        "status": "unverified",
+        "detail": "No mechanical check was supplied; model compliance is not independent evidence"
+      },
+      {
+        "id": "tests-xunit",
+        "key": "dotnet.tests.framework",
+        "strength": "required",
+        "scope": "all",
+        "origin": "contoso-dotnet-standards@2026-10-31.2",
+        "status": "verified",
+        "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+        "file": "tests/eShopModernized.Tests/eShopModernized.Tests.csproj",
+        "sha256": "a430bb0f613254a91beb30c20c1295f34f3817608f9ebf1cf37ec0b0a0753393"
+      },
+      {
+        "id": "web-health",
+        "key": "dotnet.web.health",
+        "strength": "required",
+        "scope": "all",
+        "origin": "contoso-dotnet-standards@2026-10-31.2",
+        "status": "verified",
+        "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+        "file": "src/eShopModernized/Program.cs",
+        "sha256": "f528ca4dcaf13f916c52c6898e212bb8da2903e0e3e819e06fc4f586ddeb0e5e"
+      }
+    ]
+  },
+  "features": {
+    "checkpoints": 21,
+    "latestRevision": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "requirements": [
+      "req-0bdb0d8c24d5ca25b886f404",
+      "req-136299d3794e630bfd6ea8d7",
+      "req-2f1b83edce0cab5f38185c6f",
+      "req-365fdd71e56af32b239f575f",
+      "req-618d062a78776e490469d44a",
+      "req-6d6fac0a3243119213426832",
+      "req-78a31f9f11dae81dff7ce131",
+      "req-84bf4dc8dcdbecff891c7546",
+      "req-8d8c7eb7bf662eeabb208d87",
+      "req-8fd2eced042610d464379185",
+      "req-9ec1015bfcbe109261de58ed",
+      "req-a6d4ac51fae89d759c4231b5",
+      "req-c21987b0ee71b89ef88757be",
+      "req-de783aa39ab0746cba749774",
+      "req-f185e2769d59ac2e5980f89e"
+    ],
+    "deliveryRevision": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "artifactStatus": "runnable",
+    "releaseStatus": "unqualified",
+    "packaging": "qualified"
+  },
+  "implementationPlan": {
+    "revision": "befb5a2e21225c4a56600e8cbc516253da21b14c441c465f2075a1796fc2b4ba",
+    "summary": "Build an ASP.NET Core MVC + SQLite catalog application that preserves the legacy app’s core browsing/admin CRUD, picture delivery, simple API surfaces, brand export serialization, strict catalog seed/import behavior, and startup/routing infrastructure using EF Core, Razor views, and a target-idiomatic runtime model.",
+    "activeUnit": "unit-skeleton-catalog-flow",
+    "sourceCoverage": {
+      "total": 514,
+      "mapped": 514,
+      "unmapped": 0
+    },
+    "units": [
+      {
+        "id": "unit-skeleton-catalog-flow",
+        "outcome": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+        "requirements": [
+          "req-365fdd71e56af32b239f575f",
+          "req-2f1b83edce0cab5f38185c6f",
+          "req-9ec1015bfcbe109261de58ed",
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-c21987b0ee71b89ef88757be",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185"
+        ],
+        "dependsOn": [],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "/health returns 200",
+          "catalog index/detail/create/edit/delete flow via MVC integration tests"
+        ],
+        "state": "implemented"
+      },
+      {
+        "id": "unit-picture-and-api",
+        "outcome": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+        "requirements": [
+          "req-136299d3794e630bfd6ea8d7",
+          "req-84bf4dc8dcdbecff891c7546",
+          "req-a6d4ac51fae89d759c4231b5",
+          "req-6d6fac0a3243119213426832",
+          "req-de783aa39ab0746cba749774",
+          "req-8d8c7eb7bf662eeabb208d87",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-skeleton-catalog-flow"
+        ],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "picture endpoint integration tests",
+          "API/export integration tests"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-runtime-and-seed-infrastructure",
+        "outcome": "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
+        "requirements": [
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-c21987b0ee71b89ef88757be",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185"
+        ],
+        "dependsOn": [],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "launch health/readiness checks"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-strict-seed-import",
+        "outcome": "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target.",
+        "requirements": [
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-runtime-and-seed-infrastructure",
+          "unit-skeleton-catalog-flow"
+        ],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "seed/import unit+integration tests"
+        ],
+        "state": "planned"
+      }
+    ]
+  },
+  "recovery": {
+    "policyVersion": 2,
+    "context": {
+      "path": "recovery-contexts/c3c6bc733ee699d2d197870f9d3fd6b27dedf89217cd0fde4ac8404a5c3b8223.json",
+      "sha256": "c3c6bc733ee699d2d197870f9d3fd6b27dedf89217cd0fde4ac8404a5c3b8223",
+      "contextHash": "9f603ae84e8ac6eb130716cb6d6ab75dcb1ec05796991d76998e9dd223e57fd7"
+    }
+  },
+  "testProvenance": {
+    "path": "test-provenance/49088db35e33f65637b4d147072b10968734cc9c766ebae2228501c1393aac4e.json",
+    "sha256": "d4ebe38fda6489699f0838bb4d04a0f02469b032314ea3fe9b1eee788d451e44",
+    "authority": "test-origin-and-grounding-not-assertion-semantic-proof",
+    "files": 14,
+    "provisionalFiles": 14,
+    "legacyProtectedFiles": 0,
+    "sourceGroundedSpans": 0,
+    "operatorApprovedSpans": 0
+  },
+  "pipeline": "v5",
+  "goal": "working",
+  "success": false,
+  "status": "working-unverified",
+  "outputDir": "/data/specsuite/eshop-legacy-mvc-run/out",
+  "statePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/state.json",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "certificatePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/certificates/73f2cf29-e43f-4768-b9ab-db168722d7ec.json",
+  "requirements": {
+    "total": 15,
+    "implemented": 0,
+    "verified": 0,
+    "partial": 15
+  },
+  "reproduction": {
+    "reportPath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/reproduction-report.json",
+    "behavioralProgress": {
+      "sinceAttempt": 3,
+      "acceptedSteps": 0,
+      "distinctCases": 0,
+      "authority": "historical-accepted-improvements-not-current-coverage-or-budget-credit"
+    },
+    "assurance": {
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "unavailable": 0,
+      "releaseBlocked": false,
+      "checks": [
+        {
+          "id": "generation-guidance",
+          "state": "passed",
+          "requiredForRelease": true,
+          "detail": "3/3 required guidance checks verified. Profile contoso-dotnet-standards@2026-10-31.2 (957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658). dotnet.layout.one-project-per-folder: unverified: No mechanical check was supplied; model compliance is not independent evidence"
+        }
+      ]
+    },
+    "verificationActions": [
+      {
+        "id": "source-reference",
+        "kind": "unavailable-evidence",
+        "nextAction": "Supply the missing evidence or execution prerequisite; distinguish aggregate verification budget from application request deadlines. Unavailable evidence does not establish a production defect."
+      },
+      {
+        "id": "clean-delivery",
+        "kind": "unavailable-evidence",
+        "nextAction": "Supply the missing evidence or execution prerequisite; distinguish aggregate verification budget from application request deadlines. Unavailable evidence does not establish a production defect."
+      }
+    ]
+  },
+  "errors": [],
+  "limitations": [
+    "backend-tests-0: native report/case population remains independently measured",
+    "Source parity cannot be established from implementation claims or tests derived only from the target.",
+    "Parity evidence is scoped to the declared source-validated requirements and recorded observations, not all possible inputs or unavailable external services."
+  ],
+  "bestEffort": {
+    "usable": true,
+    "reportPath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/best-effort.json",
+    "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "packageRoot": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec",
+    "packageHash": "b81646ad08460803af04dd80a003e07ef25768e18b274ed30340bc75b2e36fa9",
+    "certificatePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/certificates/73f2cf29-e43f-4768-b9ab-db168722d7ec.json",
+    "deficiencies": [
+      "Independent source replay/parity evidence remains unavailable in the retained native receipts, so this checkpoint does not claim full source-parity qualification.",
+      "The broader req-365fdd71e56af32b239f575f requirement still includes later picture/API/export/runtime/import surfaces already mapped to subsequent implementation units and not claimed complete in this handoff.",
+      "Not certified complete: postconditions (req-0bdb0d8c24d5ca25b886f404)",
+      "Not certified complete: Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder. (req-136299d3794e630bfd6ea8d7)",
+      "Not certified complete: POST / (req-2f1b83edce0cab5f38185c6f)",
+      "Not certified complete: Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows. (req-365fdd71e56af32b239f575f)",
+      "Not certified complete: CatalogBrand (req-618d062a78776e490469d44a)",
+      "Not certified complete: DELETE / (req-6d6fac0a3243119213426832)",
+      "Not certified complete: CatalogItem (req-78a31f9f11dae81dff7ce131)",
+      "Not certified complete: GET / (req-84bf4dc8dcdbecff891c7546)",
+      "Not certified complete: BrandDTO (req-8d8c7eb7bf662eeabb208d87)",
+      "Not certified complete: invariants (req-8fd2eced042610d464379185)",
+      "Not certified complete: POST / (req-9ec1015bfcbe109261de58ed)",
+      "Not certified complete: Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data. (req-a6d4ac51fae89d759c4231b5)",
+      "Not certified complete: preconditions (req-c21987b0ee71b89ef88757be)",
+      "Not certified complete: GET /api (req-de783aa39ab0746cba749774)",
+      "Not certified complete: CatalogType (req-f185e2769d59ac2e5980f89e)",
+      "source-reference: No independently recorded source reference is bundled or configured",
+      "clean-delivery: A runnable clean checkpoint was delivered, but implementation/source-parity obligations remain unverified.",
+      "backend-tests-0: native report/case population remains independently measured",
+      "Source parity cannot be established from implementation claims or tests derived only from the target.",
+      "Parity evidence is scoped to the declared source-validated requirements and recorded observations, not all possible inputs or unavailable external services."
+    ]
+  }
+}

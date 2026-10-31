@@ -1,0 +1,46 @@
+{
+  "modality": "http",
+  "capsule": {
+    "version": 1,
+    "isolation": "synthetic-process",
+    "executable": "dotnet",
+    "entry": "src/eShopModernized/eShopModernized.csproj",
+    "args": [
+      "run",
+      "--project",
+      "{entry}",
+      "--no-build",
+      "--no-restore",
+      "--no-launch-profile",
+      "--urls",
+      "http://127.0.0.1:{port}"
+    ],
+    "cwd": "application",
+    "env": {
+      "ASPNETCORE_ENVIRONMENT": "Development",
+      "DOTNET_CLI_TELEMETRY_OPTOUT": "1"
+    },
+    "secretEnv": {},
+    "ready": {
+      "path": "/health",
+      "status": 200
+    },
+    "startupTimeoutMs": 60000,
+    "requestTimeoutMs": 10000,
+    "shutdownTimeoutMs": 5000,
+    "scenarioTimeoutMs": 90000,
+    "maxResponseBytes": 2097152,
+    "applicationCopy": {
+      "maxBytes": 1073741824,
+      "excludePaths": [
+        "node_modules"
+      ],
+      "allowInternalSymlinks": true
+    }
+  },
+  "paths": [
+    "/health",
+    "/"
+  ],
+  "appRoot": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec"
+}

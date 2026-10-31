@@ -1,0 +1,14 @@
+{
+  "id": "target-build-0",
+  "executable": "dotnet",
+  "args": [
+    "test",
+    "eShopModernized.sln"
+  ],
+  "cwd": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "output": "  Determining projects to restore...\n  All projects are up-to-date for restore.\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/src/eShopModernized/bin/Debug/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nVSTest version 17.14.1 (x64)\n\nStarting test execution, please wait...\nA total of 1 test files matched the specified pattern.\n\nPassed!  - Failed:     0, Passed:    11, Skipped:     0, Total:    11, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n",
+  "durationMs": 33130
+}

@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "turnId": "1a7da0f2-7640-4837-9f26-b32a425d3a2d",
+  "turnId": "e73009c4-4806-4a61-8072-1bc58418da16",
   "sessionId": "bb8f718c-7596-4ef0-9ce8-bded93175307",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "authority": "native-owner-activity-not-application-proof",
-  "phase": "handoff",
-  "startedAt": "2026-10-31T20:22:34.304Z",
-  "modelRequests": 104,
+  "phase": "measuring",
+  "startedAt": "2026-10-31T20:27:51.936Z",
+  "modelRequests": 109,
   "providerWaitMs": 0,
-  "contextGeneration": 9
+  "contextGeneration": 10,
+  "tool": "check_current_work"
 }

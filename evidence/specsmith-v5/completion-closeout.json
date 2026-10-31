@@ -147,10 +147,10 @@
   "requestedRequirements": [],
   "missingReviews": [],
   "envelope": {
-    "ownerSendAllowed": true,
-    "candidateRemaining": 2,
-    "remainingMs": 1980209,
+    "ownerSendAllowed": false,
+    "candidateRemaining": 1,
+    "remainingMs": 1658450,
     "reviewOnly": false
   },
-  "identity": "8775555ec2e27b24ba5cdebc7555fd09a562320a72c2c230d282c81d0da9cfbf"
+  "identity": "648e7c059ee7dec9d014b4b798e3f4b2ff40bf0753df5741c5ebec1586b2f3d5"
 }

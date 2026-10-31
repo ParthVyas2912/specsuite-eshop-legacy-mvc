@@ -1,4 +1,14 @@
 ## dotnet build (inside SpecSuite image, after SpecSmith finished)
 An issue was encountered verifying workloads. For more information, run "dotnet workload update".
-MSBUILD : error MSB1003: Specify a project or solution file. The current working directory does not contain a project or solution file.
-exit=1
+  Determining projects to restore...
+  Restored /data/specsuite/eshop-legacy-mvc-run/out/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 655 ms).
+  Restored /data/specsuite/eshop-legacy-mvc-run/out/src/eShopModernized/eShopModernized.csproj (in 655 ms).
+  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out/src/eShopModernized/bin/Debug/eShopModernized.dll
+  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:26.78
+exit=0

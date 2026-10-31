@@ -1,0 +1,14 @@
+{
+  "id": "restore-backend-0",
+  "executable": "dotnet",
+  "args": [
+    "restore",
+    "eShopModernized.sln"
+  ],
+  "cwd": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "output": "An issue was encountered verifying workloads. For more information, run \"dotnet workload update\".\n  Determining projects to restore...\n  Restored /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/src/eShopModernized/eShopModernized.csproj (in 1.05 sec).\n  Restored /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 1.05 sec).\n",
+  "durationMs": 3944
+}
