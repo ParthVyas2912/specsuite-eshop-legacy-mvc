@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "component": "specforge",
-  "run_id": "run-f41d1b63-e1e7-46eb-b67d-c79d3cf69390",
-  "attempt_id": "attempt-619a740c-4493-4e30-85a2-0525370cb92b",
+  "run_id": "run-c30b7bb2-14e6-42a2-b37a-094ff468a422",
+  "attempt_id": "attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b",
   "command": "analyze",
   "requested_mode": "standard",
-  "started_at": "2026-10-31T04:22:50.571Z",
+  "started_at": "2026-10-31T04:54:29.779Z",
   "input_status": "not-fingerprinted",
   "acceptance": "not-assessed"
 }

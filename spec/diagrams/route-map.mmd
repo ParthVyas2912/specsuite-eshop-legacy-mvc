@@ -1,0 +1,18 @@
+graph LR
+  API["API Gateway"]
+
+  subgraph "root"
+    G0_R0["GET /api"]
+    G0_R1["POST /"]
+    G0_R2["POST /"]
+    G0_R3["GET /"]
+    G0_R4["DELETE /"]
+  end
+  API --> G0_R0
+
+
+  style G0_R0 fill:#61affe,color:#000
+  style G0_R1 fill:#49cc90,color:#000
+  style G0_R2 fill:#49cc90,color:#000
+  style G0_R3 fill:#61affe,color:#000
+  style G0_R4 fill:#f93e3e,color:#000
