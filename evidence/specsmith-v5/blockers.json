@@ -32,6 +32,46 @@
         "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/95e9da8423372783b0e68d27000dac735f853642aaf696918c780335c6e34c75.json",
         "evidenceHash": "95e9da8423372783b0e68d27000dac735f853642aaf696918c780335c6e34c75"
       },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "de3fc2523c25d68074ba38c97449a6629c96e8022ec846c87a576e34f0b900d1",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "0a5d9bb62605349f26b3cbd0d0ef727f7b056e54cf5f346ba594ee517efee02a",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Native measurement still cannot execute the planned seeding behavior check because no managed runtime binding or verification profile is registered for it. Evidence: .specsmith/v5/candidate-evidence/a1ad5d74-ea1d-4dd4-a728-12c04b92dc25.json reports runtime check state 'unavailable' with detail 'No unambiguous runtime entry. Propose a managed runtime binding or supply a verification profile.' The current inner verification receipt .specsmith/v5/current-work-checks/09b65d02-b01e-4f91-bb22-7087ee5fc630/verification.json only runs build checks and defers runtime execution. Please provide the external managed runtime/test binding or verification profile that registers planned check 'check:startup creates seeded sqlite catalog data' to the owned command 'dotnet run --project src/eShopModernized/SeedVerification.csproj -- <output-dir>' so controller measurement can exercise the seeding unit.",
+      "observed": {
+        "applicationHash": "b78456b6b7b85f6a207808fdef89737fd3e0d47db5600b66ce697c5c08bfcb2e",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/aaa8260877b6c868e7694b594096e50f4d0dfd12fda71ef4c4a9dbcd0f8154d6.json",
+        "evidenceHash": "aaa8260877b6c868e7694b594096e50f4d0dfd12fda71ef4c4a9dbcd0f8154d6"
+      },
       "status": "waiting",
       "resolver": "operator",
       "disposition": "request-input",

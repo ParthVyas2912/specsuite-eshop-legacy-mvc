@@ -1,5 +1,5 @@
 {
-  "type": "v5-verification",
-  "message": "Measuring a functional feature checkpoint; clean packaging, exact source fidelity and live assurance remain separate",
-  "timestamp": "2026-10-31T07:55:24.013Z"
+  "type": "v5-owner",
+  "message": "Primary owner send measured; time outside tools includes model, retry and orchestration overhead, not pure model latency",
+  "timestamp": "2026-10-31T08:12:51.602Z"
 }

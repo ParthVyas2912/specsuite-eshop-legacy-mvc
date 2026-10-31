@@ -20,7 +20,7 @@
     "req-de783aa39ab0746cba749774",
     "req-f185e2769d59ac2e5980f89e"
   ],
-  "measurementApplicationHash": "4ea5c168965cd831455212d59e7b4b42271948285bc067b45c4322428e7349da",
+  "measurementApplicationHash": "b78456b6b7b85f6a207808fdef89737fd3e0d47db5600b66ce697c5c08bfcb2e",
   "outcomes": [
     {
       "id": "req-0bdb0d8c24d5ca25b886f404",
@@ -562,14 +562,23 @@
     {
       "requirementId": "req-0bdb0d8c24d5ca25b886f404",
       "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Pics/1.png",
+        "src/eShopModernized/Pics/10.png",
+        "src/eShopModernized/Pics/11.png",
+        "src/eShopModernized/Pics/12.png",
+        "src/eShopModernized/Pics/2.png",
+        "src/eShopModernized/Pics/3.png",
+        "src/eShopModernized/Pics/4.png",
+        "src/eShopModernized/Pics/5.png",
+        "src/eShopModernized/Pics/6.png",
+        "src/eShopModernized/Pics/7.png",
+        "src/eShopModernized/Pics/8.png",
+        "src/eShopModernized/Pics/9.png",
+        "src/eShopModernized/Pics/dummy.png",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/SeedVerification.cs",
+        "src/eShopModernized/SeedVerification.csproj"
       ]
     },
     {
@@ -588,40 +597,42 @@
     {
       "requirementId": "req-78a31f9f11dae81dff7ce131",
       "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
         "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Pics/1.png",
+        "src/eShopModernized/Pics/10.png",
+        "src/eShopModernized/Pics/11.png",
+        "src/eShopModernized/Pics/12.png",
+        "src/eShopModernized/Pics/2.png",
+        "src/eShopModernized/Pics/3.png",
+        "src/eShopModernized/Pics/4.png",
+        "src/eShopModernized/Pics/5.png",
+        "src/eShopModernized/Pics/6.png",
+        "src/eShopModernized/Pics/7.png",
+        "src/eShopModernized/Pics/8.png",
+        "src/eShopModernized/Pics/9.png",
+        "src/eShopModernized/Pics/dummy.png",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/SeedVerification.cs",
+        "src/eShopModernized/SeedVerification.csproj"
       ]
     },
     {
       "requirementId": "req-8fd2eced042610d464379185",
       "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/SeedVerification.cs",
+        "src/eShopModernized/SeedVerification.csproj"
       ]
     },
     {
       "requirementId": "req-c21987b0ee71b89ef88757be",
       "files": [
-        "src/eShopModernized/Data/CatalogDbContext.cs",
-        "src/eShopModernized/Data/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Models/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/SchemaVerification.cs",
-        "src/eShopModernized/SchemaVerification.csproj"
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/SeedVerification.cs",
+        "src/eShopModernized/SeedVerification.csproj"
       ]
     },
     {
@@ -1005,7 +1016,7 @@
     "version": 1,
     "authority": "execution-prerequisites-not-behavior-proof",
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "applicationHash": "4ea5c168965cd831455212d59e7b4b42271948285bc067b45c4322428e7349da",
+    "applicationHash": "b78456b6b7b85f6a207808fdef89737fd3e0d47db5600b66ce697c5c08bfcb2e",
     "runtimeHash": "7fa1cbd92e32d7a0b822400d6812da6cab17436c57958e99421a9cc9802a0acc",
     "policyHash": null,
     "items": [
