@@ -93,7 +93,8 @@ $r = Invoke-Probe GET '/api/brands/2'
 Add-Case 'api-brand-delete-noop' 'Brand 2 still exists after DELETE' ($r.StatusCode -eq 200 -and $r.Content -match '\.NET') "status=$($r.StatusCode)"
 
 $r = Invoke-Probe GET '/api'
-Add-Case 'api-hello' 'GET /api returns {"Message":"Hello World!"}' ($r.StatusCode -eq 200 -and $r.Content -match 'Hello World!') "status=$($r.StatusCode)"
+# Legacy quirk: CatalogController2 has [Route("api")] but MVC attribute routes are never mapped, so /api is a 404.
+Add-Case 'api-unrouted' 'GET /api is not routed in the legacy app (404) - dead "Hello World" controller' ($r.StatusCode -eq 404) "status=$($r.StatusCode)"
 
 $r = Invoke-Probe GET '/api/files'
 Add-Case 'api-files' 'GET /api/files returns a brand export payload' ($r.StatusCode -eq 200) "status=$($r.StatusCode) type=$(Header $r 'Content-Type')"
