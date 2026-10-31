@@ -10,14 +10,14 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddHealthChecks();
 builder.Services.AddSingleton<DbConnection>(_ =>
 {
-    var connection = new SqliteConnection("Data Source=:memory:;Cache=Shared");
+    var connection = new SqliteConnection("Data Source=:memory:");
     connection.Open();
     return connection;
 });
 builder.Services.AddDbContext<CatalogContext>((serviceProvider, options) =>
     options.UseSqlite(serviceProvider.GetRequiredService<DbConnection>()));
 builder.Services.AddScoped<ICatalogService, CatalogService>();
-builder.Services.AddSingleton<CatalogItemIdGenerator>();
+builder.Services.AddScoped<CatalogItemIdGenerator>();
 
 var app = builder.Build();
 

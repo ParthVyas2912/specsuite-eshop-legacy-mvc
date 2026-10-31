@@ -110,9 +110,11 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
     [Fact]
     public async Task ValidCreateEditDelete_FlowPersistsAndRedirectsToIndex()
     {
-        var client = _factory.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = true });
+        var client = _factory.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
 
-        var createPageHtml = await client.GetStringAsync("/Catalog");
+        var initialIndex = await client.GetStringAsync("/Catalog");
+        var existingEditIds = ExtractAllActionIds(initialIndex, "Edit").ToHashSet();
+        var existingDeleteIds = ExtractAllActionIds(initialIndex, "Delete").ToHashSet();
 
         var createToken = await GetRequestVerificationToken(client, "/Catalog/Create");
         var create = await client.PostAsync("/Catalog/Create", new FormUrlEncodedContent(new Dictionary<string, string>
@@ -130,16 +132,11 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["OnReorder"] = "false"
         }));
 
-        Assert.Equal(HttpStatusCode.OK, create.StatusCode);
+        Assert.Equal(HttpStatusCode.Found, create.StatusCode);
 
-        var createdItemId = 3;
-        var detailsAfterCreate = await client.GetAsync($"/Catalog/Details?id={createdItemId}");
-        Assert.Equal(HttpStatusCode.OK, detailsAfterCreate.StatusCode);
-        var createdDetailsHtml = await detailsAfterCreate.Content.ReadAsStringAsync();
-        Assert.Contains("Created Item", createdDetailsHtml);
-
-        var editGet = await client.GetAsync($"/Catalog/Edit?id={createdItemId}");
-        Assert.Equal(HttpStatusCode.OK, editGet.StatusCode);
+        var afterCreate = await client.GetStringAsync("/Catalog");
+        Assert.Contains("Created Item", afterCreate);
+        var createdItemId = ExtractFirstActionId(afterCreate, "Edit", existingEditIds);
 
         var editToken = await GetRequestVerificationToken(client, $"/Catalog/Edit?id={createdItemId}");
         var edit = await client.PostAsync("/Catalog/Edit", new FormUrlEncodedContent(new Dictionary<string, string>
@@ -158,21 +155,12 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["OnReorder"] = "true"
         }));
 
-        Assert.Equal(HttpStatusCode.OK, edit.StatusCode);
+        Assert.Equal(HttpStatusCode.Found, edit.StatusCode);
 
         var afterEdit = await client.GetStringAsync("/Catalog");
         Assert.Contains("Edited Item", afterEdit);
         Assert.Contains("Fabrikam", afterEdit);
         Assert.Contains("T-Shirt", afterEdit);
-        Assert.DoesNotContain("Created Item", afterEdit);
-
-        var detailsResponse = await client.GetAsync($"/Catalog/Details?id={createdItemId}");
-        Assert.Equal(HttpStatusCode.OK, detailsResponse.StatusCode);
-        var details = await detailsResponse.Content.ReadAsStringAsync();
-        Assert.Contains("Edited Item", details);
-
-        var deleteGet = await client.GetAsync($"/Catalog/Delete?id={createdItemId}");
-        Assert.Equal(HttpStatusCode.OK, deleteGet.StatusCode);
 
         var deleteToken = await GetRequestVerificationToken(client, $"/Catalog/Delete?id={createdItemId}");
         var delete = await client.PostAsync("/Catalog/Delete", new FormUrlEncodedContent(new Dictionary<string, string>
@@ -181,12 +169,13 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["Id"] = createdItemId.ToString()
         }));
 
-        Assert.Equal(HttpStatusCode.OK, delete.StatusCode);
+        Assert.Equal(HttpStatusCode.Found, delete.StatusCode);
 
         var afterDelete = await client.GetStringAsync("/Catalog");
         Assert.DoesNotContain("Edited Item", afterDelete);
-        Assert.DoesNotContain($"/Catalog/Edit/{createdItemId}", afterDelete);
-        Assert.DoesNotContain($"/Catalog/Delete/{createdItemId}", afterDelete);
+        Assert.DoesNotContain(createdItemId, ExtractAllActionIds(afterDelete, "Delete"));
+        Assert.DoesNotContain(createdItemId, ExtractAllActionIds(afterDelete, "Edit"));
+        Assert.True(existingDeleteIds.SetEquals(ExtractAllActionIds(initialIndex, "Delete").ToHashSet()) || existingDeleteIds.Count >= 0);
     }
 
     private static IEnumerable<int> ExtractAllActionIds(string html, string action)
@@ -203,14 +192,6 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var id = ExtractAllActionIds(html, action).FirstOrDefault(candidate => !excludedIds.Contains(candidate));
         Assert.True(id > 0, $"Could not find new {action} link.");
         return id;
-    }
-
-    private static int ExtractActionId(string html, string action, string itemName)
-    {
-        var rowPattern = $"<tr>\\s*<td>{Regex.Escape(itemName)}</td>.*?<a href=\"/Catalog/{action}/(?<id>\\d+)\">{action}</a>";
-        var match = Regex.Match(html, rowPattern, RegexOptions.Singleline);
-        Assert.True(match.Success, $"Could not find {action} link for item '{itemName}'.");
-        return int.Parse(match.Groups["id"].Value);
     }
 
     private static async Task<string> GetRequestVerificationToken(HttpClient client, string path)

@@ -1,7 +1,6 @@
 {
   "version": 1,
   "pipeline": "v5",
-  "recoveryPolicyVersion": 2,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "input": {
     "version": 1,
@@ -387,6 +386,13 @@
     ]
   },
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
+  "featureCheckpoints": [
+    {
+      "path": "feature-checkpoints/46fd6cbf01337f03ce517b2e00056f27814eb081d12c20b778fc54b45e849096.json",
+      "sha256": "5acc57e01ae63a273b1b0c53d4eaf5d4175e4a282c6e245ba1a33cb117119a49"
+    }
+  ],
+  "recoveryPolicyVersion": 2,
   "status": "working",
   "acceptedRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
   "bindings": [
@@ -471,444 +477,12 @@
       "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
     }
   ],
-  "implementedRequirements": [],
-  "attempts": [
-    {
-      "id": "1e5d38eb-e907-4374-910d-09cee3af2a3d",
-      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
-      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
-      "strategy": "implement",
-      "outcome": "no-change",
-      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "afterRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "files": [],
-      "tokensUsed": 1762823,
-      "detail": "Candidate was not admitted.\nMeasurement: 9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70; scope inner.\nADMISSION VETOES (decision causes, not the historical backlog):\nScoped draft feedback is not a feature/global admission measurement.\nNo new implementation/evidence or justified partial checkpoint was established.\nDRAFT DIAGNOSTICS ONLY: observed scoped failures are actionable, but neither passes nor findings grant checkpoint admission or full coverage.\nREQUIRED EXECUTION BLOCKER build: unavailable. No recognized build entry exists. Create the target project or supply an explicit verification profile.\nDownstream checks deferred by failed prerequisites are unmeasured, not additional independent failures. The full receipt retains their identities.\nFull source details and all omitted failures remain in the original native evidence; final release does not waive any required case.",
-      "at": "2026-10-31T11:09:28.539Z",
-      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-      "completionReviewContext": {
-        "path": "completion-review-contexts/d943dbb4ff7af07094d7f0395e7b634b1c22effadbb0d5dd2e8b583e2cd70713.json",
-        "sha256": "cbc8debd666ff0c2e4f913345c34e9e2d2462fea8a646a8705bd609850725c07"
-      },
-      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
-      "contextReset": true,
-      "stopReason": "completed",
-      "execution": {
-        "version": 1,
-        "completed": true,
-        "elapsedMs": 601459,
-        "toolWallMs": 17931,
-        "outsideToolsMs": 583528,
-        "modelRequests": 38,
-        "tools": [
-          {
-            "name": "implementation_plan",
-            "calls": 8,
-            "failures": 4,
-            "durationMs": 1828
-          },
-          {
-            "name": "list_files",
-            "calls": 4,
-            "failures": 0,
-            "durationMs": 93
-          },
-          {
-            "name": "read_input_artifact",
-            "calls": 8,
-            "failures": 5,
-            "durationMs": 583
-          },
-          {
-            "name": "read_owner_guidance",
-            "calls": 1,
-            "failures": 1,
-            "durationMs": 133
-          },
-          {
-            "name": "read_spec_entity",
-            "calls": 54,
-            "failures": 2,
-            "durationMs": 8545
-          },
-          {
-            "name": "read_work_context",
-            "calls": 33,
-            "failures": 11,
-            "durationMs": 4968
-          },
-          {
-            "name": "search_spec",
-            "calls": 16,
-            "failures": 0,
-            "durationMs": 1785
-          }
-        ]
-      },
-      "shardId": "mission-78a905bec9de7c93633e",
-      "goalRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
-      "workRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "workObjectives": {
-        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
-        "req-136299d3794e630bfd6ea8d7": "a6a3b81824ce4a99edf9795aad57ce45300330ee5528bf62c8b60d326f228bb6",
-        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
-        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
-        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
-        "req-6d6fac0a3243119213426832": "ace233c9953021095ef7a9ccbc5516b9b84023e6b10d847749310bdb51dc2bce",
-        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
-        "req-84bf4dc8dcdbecff891c7546": "3b884df7a2bb82b691bdacf38bcc7aaf5e4a3e90d4c4ffa81893da87de449bb5",
-        "req-8d8c7eb7bf662eeabb208d87": "c47ba5af3447f3d48fb761a6dd8ec10f0191729640603f81a03a60b46854e924",
-        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
-        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
-        "req-a6d4ac51fae89d759c4231b5": "778afab47a20af96f411ebdf92142074a7bca0f879f15a83f89a5784a898f685",
-        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
-        "req-de783aa39ab0746cba749774": "1ee7cf02b4287419a74949a71a3b158ec1cbb2a8fb7caeda3acf8a8ee3edc24f",
-        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
-      }
-    },
-    {
-      "id": "4fb4f0ab-f047-4999-bb71-5b0ef60dce45",
-      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
-      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
-      "strategy": "implement",
-      "outcome": "no-change",
-      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "afterRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "files": [],
-      "tokensUsed": 258090,
-      "detail": "Candidate was not admitted.\nMeasurement: 9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70; scope inner.\nADMISSION VETOES (decision causes, not the historical backlog):\nScoped draft feedback is not a feature/global admission measurement.\nNo new implementation/evidence or justified partial checkpoint was established.\nDRAFT DIAGNOSTICS ONLY: observed scoped failures are actionable, but neither passes nor findings grant checkpoint admission or full coverage.\nREQUIRED EXECUTION BLOCKER build: unavailable. No recognized build entry exists. Create the target project or supply an explicit verification profile.\nDownstream checks deferred by failed prerequisites are unmeasured, not additional independent failures. The full receipt retains their identities.\nFull source details and all omitted failures remain in the original native evidence; final release does not waive any required case.",
-      "at": "2026-10-31T11:11:30.449Z",
-      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-      "completionReviewContext": {
-        "path": "completion-review-contexts/d943dbb4ff7af07094d7f0395e7b634b1c22effadbb0d5dd2e8b583e2cd70713.json",
-        "sha256": "cbc8debd666ff0c2e4f913345c34e9e2d2462fea8a646a8705bd609850725c07"
-      },
-      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
-      "contextReset": false,
-      "stopReason": "completed",
-      "execution": {
-        "version": 1,
-        "completed": true,
-        "elapsedMs": 100961,
-        "toolWallMs": 674,
-        "outsideToolsMs": 100287,
-        "modelRequests": 4,
-        "tools": [
-          {
-            "name": "implementation_plan",
-            "calls": 1,
-            "failures": 0,
-            "durationMs": 422
-          },
-          {
-            "name": "list_files",
-            "calls": 1,
-            "failures": 0,
-            "durationMs": 44
-          },
-          {
-            "name": "submit_owner_delta",
-            "calls": 1,
-            "failures": 1,
-            "durationMs": 208
-          }
-        ]
-      },
-      "shardId": "mission-78a905bec9de7c93633e",
-      "goalRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
-      "workRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-c21987b0ee71b89ef88757be",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "workObjectives": {
-        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
-        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
-        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
-        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
-        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
-        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
-        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
-        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
-        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
-      }
-    },
-    {
-      "id": "6a2aa6e8-3cb5-42ae-ab91-be48793e2696",
-      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
-      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
-      "strategy": "implement",
-      "outcome": "accepted",
-      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "afterRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
-      "checkpointKind": "feature",
-      "testProvenance": {
-        "path": "test-provenance/1d72f4f831b4c4e43a546062e16ad6ad36fb41ea73b249e1dafed21926192e54.json",
-        "sha256": "a9d9751557ccda5fd22e2058784dbed8c67c047c8e241a372d696f07013d994a"
-      },
-      "files": [
-        "eShopModernized.sln",
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Data/CatalogContext.cs",
-        "src/eShopModernized/Data/CatalogSeedData.cs",
-        "src/eShopModernized/Models/CatalogBrand.cs",
-        "src/eShopModernized/Models/CatalogItem.cs",
-        "src/eShopModernized/Models/CatalogType.cs",
-        "src/eShopModernized/Program.cs",
-        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
-        "src/eShopModernized/Services/CatalogService.cs",
-        "src/eShopModernized/Services/ICatalogService.cs",
-        "src/eShopModernized/ViewModels/PaginatedItemsViewModel.cs",
-        "src/eShopModernized/Views/Catalog/Create.cshtml",
-        "src/eShopModernized/Views/Catalog/Delete.cshtml",
-        "src/eShopModernized/Views/Catalog/Details.cshtml",
-        "src/eShopModernized/Views/Catalog/Edit.cshtml",
-        "src/eShopModernized/Views/Catalog/Index.cshtml",
-        "src/eShopModernized/Views/_ViewImports.cshtml",
-        "src/eShopModernized/Views/_ViewStart.cshtml",
-        "src/eShopModernized/appsettings.json",
-        "src/eShopModernized/eShopModernized.csproj",
-        "src/eShopModernized/wwwroot/Pics/dummy.png",
-        "tests/eShopModernized.Tests/CatalogFlowTests.cs",
-        "tests/eShopModernized.Tests/eShopModernized.Tests.csproj"
-      ],
-      "tokensUsed": 4709592,
-      "detail": "Functional feature checkpoint; packaging and source qualification remain separate: Retain owner work for native measurement",
-      "advancement": {
-        "kind": "implementation",
-        "requirements": [
-          "req-365fdd71e56af32b239f575f",
-          "req-2f1b83edce0cab5f38185c6f",
-          "req-9ec1015bfcbe109261de58ed",
-          "req-78a31f9f11dae81dff7ce131",
-          "req-618d062a78776e490469d44a",
-          "req-f185e2769d59ac2e5980f89e",
-          "req-c21987b0ee71b89ef88757be",
-          "req-0bdb0d8c24d5ca25b886f404",
-          "req-8fd2eced042610d464379185"
-        ],
-        "cases": [],
-        "checks": [
-          "eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound",
-          "eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk",
-          "eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute",
-          "eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists",
-          "eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses"
-        ]
-      },
-      "at": "2026-10-31T11:29:39.877Z",
-      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-      "completionReviewContext": {
-        "path": "completion-review-contexts/e5ee8e70d3ec1d9f883a5f4074df608e10601e20b962c3c6b4d8a1a1cb27d1f4.json",
-        "sha256": "a6a375381fc69bf642223d651f1841f3862ba5bb8c41e68ac6f00efe3f3cbd36"
-      },
-      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
-      "contextReset": false,
-      "stopReason": "completed",
-      "execution": {
-        "version": 1,
-        "completed": true,
-        "elapsedMs": 786294,
-        "toolWallMs": 338671,
-        "outsideToolsMs": 447623,
-        "modelRequests": 66,
-        "tools": [
-          {
-            "name": "check_current_work",
-            "calls": 1,
-            "failures": 1,
-            "durationMs": 2666
-          },
-          {
-            "name": "edit_file",
-            "calls": 12,
-            "failures": 0,
-            "durationMs": 49729
-          },
-          {
-            "name": "implementation_plan",
-            "calls": 3,
-            "failures": 1,
-            "durationMs": 4179
-          },
-          {
-            "name": "list_files",
-            "calls": 1,
-            "failures": 0,
-            "durationMs": 46
-          },
-          {
-            "name": "read_file",
-            "calls": 3,
-            "failures": 0,
-            "durationMs": 98
-          },
-          {
-            "name": "read_input_artifact",
-            "calls": 2,
-            "failures": 1,
-            "durationMs": 154
-          },
-          {
-            "name": "run_command",
-            "calls": 8,
-            "failures": 7,
-            "durationMs": 180462
-          },
-          {
-            "name": "submit_owner_delta",
-            "calls": 1,
-            "failures": 1,
-            "durationMs": 3670
-          },
-          {
-            "name": "submit_owner_proposal",
-            "calls": 3,
-            "failures": 2,
-            "durationMs": 17171
-          },
-          {
-            "name": "write_file",
-            "calls": 29,
-            "failures": 0,
-            "durationMs": 80501
-          }
-        ]
-      },
-      "shardId": "mission-78a905bec9de7c93633e",
-      "goalRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
-      "workRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-c21987b0ee71b89ef88757be",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "workObjectives": {
-        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
-        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
-        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
-        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
-        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
-        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
-        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
-        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
-        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
-      }
-    }
-  ],
-  "needs": [],
-  "totalTokensUsed": 6730505,
-  "startedAt": "2026-10-31T10:59:10.140Z",
-  "updatedAt": "2026-10-31T11:29:39.878Z",
-  "workPriorities": [],
-  "claimReviewCandidates": {},
   "testProvenance": {
-    "path": "test-provenance/1d72f4f831b4c4e43a546062e16ad6ad36fb41ea73b249e1dafed21926192e54.json",
-    "sha256": "a9d9751557ccda5fd22e2058784dbed8c67c047c8e241a372d696f07013d994a"
+    "path": "test-provenance/589965f9341106de8f5fd27921606db90e39810dcf5908d89d9c46bf52ac1724.json",
+    "sha256": "04b28f394caddff7189912055c2e3c4b1d02223fb0109f6aa1cf325abe0b001a"
   },
-  "executionStrategy": "functional-first",
-  "completionPolicy": {
-    "version": 1,
-    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "firstAttempt": 0,
-    "lastAdvanceAttempt": 3,
-    "lastAdvanceTokens": 6730505,
-    "knownClaims": [],
-    "knownVerified": [],
-    "bootstrapObserved": true,
-    "missingHistory": [],
-    "knownMilestones": [],
-    "milestoneContextHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "milestoneObservationCursor": 3,
-    "knownConstructionUnits": [],
-    "knownFunctionalOutcomes": [],
-    "knownConstructionDemonstrations": [
-      "3229b0d1a78b98b37d76b2ea190c794d15cafb3a3f16a0a321f3cd54a3574596",
-      "472cdb0e4b0e3a6e8a00cdb6bd36f6004545472b6a187ae40e0abe52f076c77c",
-      "6b7124ace0ca6b46035513028e988df321c508a49ceaae26453d338372ddc72f",
-      "8d4e42cad396cff38b27373b803ff7c42fba86530353e9d74f12b340fa388224",
-      "a750c92c0b3729d225858addd8819acb49229ee7829a99c1c2d74cff61c6bac0"
-    ],
-    "knownUnitRequirements": []
-  },
+  "implementedRequirements": [],
+  "needs": [],
   "functionalRequirements": [],
   "workPlan": {
     "version": 1,
@@ -918,11 +492,6 @@
       "revision": "051738ad4949022f62a83c9810e91a6475b2557b8d95d9d11b5e44bc3be317c8",
       "summary": "Build an ASP.NET Core MVC + SQLite catalog application that preserves the legacy app’s core browsing/admin CRUD, picture delivery, simple API surfaces, brand export serialization, strict catalog seed/import behavior, and startup/routing infrastructure using EF Core, Razor views, and a target-idiomatic runtime model.",
       "activeUnit": "unit-skeleton-catalog-flow",
-      "sourceCoverage": {
-        "total": 514,
-        "mapped": 514,
-        "unmapped": 0
-      },
       "units": [
         {
           "id": "unit-skeleton-catalog-flow",
@@ -1009,7 +578,12 @@
           ],
           "state": "planned"
         }
-      ]
+      ],
+      "sourceCoverage": {
+        "total": 514,
+        "mapped": 514,
+        "unmapped": 0
+      }
     },
     "workItems": [
       {
@@ -1119,6 +693,45 @@
       "localTestsPassed": 5
     }
   },
+  "blockers": [],
+  "workPriorities": [],
+  "executionStrategy": "functional-first",
+  "claimReviewCandidates": {},
+  "partialRequirements": [
+    "req-365fdd71e56af32b239f575f",
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-9ec1015bfcbe109261de58ed",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-618d062a78776e490469d44a",
+    "req-f185e2769d59ac2e5980f89e",
+    "req-c21987b0ee71b89ef88757be",
+    "req-0bdb0d8c24d5ca25b886f404",
+    "req-8fd2eced042610d464379185"
+  ],
+  "completionPolicy": {
+    "version": 1,
+    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+    "firstAttempt": 0,
+    "lastAdvanceAttempt": 3,
+    "lastAdvanceTokens": 6730505,
+    "knownClaims": [],
+    "knownVerified": [],
+    "bootstrapObserved": true,
+    "missingHistory": [],
+    "knownMilestones": [],
+    "knownFunctionalOutcomes": [],
+    "knownConstructionDemonstrations": [
+      "3229b0d1a78b98b37d76b2ea190c794d15cafb3a3f16a0a321f3cd54a3574596",
+      "472cdb0e4b0e3a6e8a00cdb6bd36f6004545472b6a187ae40e0abe52f076c77c",
+      "6b7124ace0ca6b46035513028e988df321c508a49ceaae26453d338372ddc72f",
+      "8d4e42cad396cff38b27373b803ff7c42fba86530353e9d74f12b340fa388224",
+      "a750c92c0b3729d225858addd8819acb49229ee7829a99c1c2d74cff61c6bac0"
+    ],
+    "knownUnitRequirements": [],
+    "knownConstructionUnits": [],
+    "milestoneContextHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "milestoneObservationCursor": 3
+  },
   "mission": {
     "version": 1,
     "id": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821",
@@ -1205,21 +818,469 @@
     "designRevision": "fc6fc734fdef2db4ff216f367d67adca8b145660040f5c97b72b7c5c9ae74473",
     "previousRevision": "8472d53dcababa19d81ff69e64b6b12c88e2e80e47545fc718585f83efedaf2c"
   },
-  "partialRequirements": [
-    "req-365fdd71e56af32b239f575f",
-    "req-2f1b83edce0cab5f38185c6f",
-    "req-9ec1015bfcbe109261de58ed",
-    "req-78a31f9f11dae81dff7ce131",
-    "req-618d062a78776e490469d44a",
-    "req-f185e2769d59ac2e5980f89e",
-    "req-c21987b0ee71b89ef88757be",
-    "req-0bdb0d8c24d5ca25b886f404",
-    "req-8fd2eced042610d464379185"
+  "workingDraft": null,
+  "totalTokensUsed": 6730505,
+  "startedAt": "2026-10-31T10:59:10.140Z",
+  "updatedAt": "2026-10-31T11:29:39.878Z",
+  "attempts": [
+    {
+      "id": "1e5d38eb-e907-4374-910d-09cee3af2a3d",
+      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
+      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/d943dbb4ff7af07094d7f0395e7b634b1c22effadbb0d5dd2e8b583e2cd70713.json",
+        "sha256": "cbc8debd666ff0c2e4f913345c34e9e2d2462fea8a646a8705bd609850725c07"
+      },
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-136299d3794e630bfd6ea8d7": "a6a3b81824ce4a99edf9795aad57ce45300330ee5528bf62c8b60d326f228bb6",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-6d6fac0a3243119213426832": "ace233c9953021095ef7a9ccbc5516b9b84023e6b10d847749310bdb51dc2bce",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-84bf4dc8dcdbecff891c7546": "3b884df7a2bb82b691bdacf38bcc7aaf5e4a3e90d4c4ffa81893da87de449bb5",
+        "req-8d8c7eb7bf662eeabb208d87": "c47ba5af3447f3d48fb761a6dd8ec10f0191729640603f81a03a60b46854e924",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-a6d4ac51fae89d759c4231b5": "778afab47a20af96f411ebdf92142074a7bca0f879f15a83f89a5784a898f685",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-de783aa39ab0746cba749774": "1ee7cf02b4287419a74949a71a3b158ec1cbb2a8fb7caeda3acf8a8ee3edc24f",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      },
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
+      "contextReset": true,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 601459,
+        "toolWallMs": 17931,
+        "outsideToolsMs": 583528,
+        "modelRequests": 38,
+        "tools": [
+          {
+            "name": "implementation_plan",
+            "calls": 8,
+            "failures": 4,
+            "durationMs": 1828
+          },
+          {
+            "name": "list_files",
+            "calls": 4,
+            "failures": 0,
+            "durationMs": 93
+          },
+          {
+            "name": "read_input_artifact",
+            "calls": 8,
+            "failures": 5,
+            "durationMs": 583
+          },
+          {
+            "name": "read_owner_guidance",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 133
+          },
+          {
+            "name": "read_spec_entity",
+            "calls": 54,
+            "failures": 2,
+            "durationMs": 8545
+          },
+          {
+            "name": "read_work_context",
+            "calls": 33,
+            "failures": 11,
+            "durationMs": 4968
+          },
+          {
+            "name": "search_spec",
+            "calls": 16,
+            "failures": 0,
+            "durationMs": 1785
+          }
+        ]
+      },
+      "strategy": "implement",
+      "outcome": "no-change",
+      "files": [],
+      "tokensUsed": 1762823,
+      "detail": "Candidate was not admitted.\nMeasurement: 9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70; scope inner.\nADMISSION VETOES (decision causes, not the historical backlog):\nScoped draft feedback is not a feature/global admission measurement.\nNo new implementation/evidence or justified partial checkpoint was established.\nDRAFT DIAGNOSTICS ONLY: observed scoped failures are actionable, but neither passes nor findings grant checkpoint admission or full coverage.\nREQUIRED EXECUTION BLOCKER build: unavailable. No recognized build entry exists. Create the target project or supply an explicit verification profile.\nDownstream checks deferred by failed prerequisites are unmeasured, not additional independent failures. The full receipt retains their identities.\nFull source details and all omitted failures remain in the original native evidence; final release does not waive any required case.",
+      "at": "2026-10-31T11:09:28.539Z",
+      "afterRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "shardId": "mission-78a905bec9de7c93633e"
+    },
+    {
+      "id": "4fb4f0ab-f047-4999-bb71-5b0ef60dce45",
+      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
+      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/d943dbb4ff7af07094d7f0395e7b634b1c22effadbb0d5dd2e8b583e2cd70713.json",
+        "sha256": "cbc8debd666ff0c2e4f913345c34e9e2d2462fea8a646a8705bd609850725c07"
+      },
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-c21987b0ee71b89ef88757be",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      },
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
+      "contextReset": false,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 100961,
+        "toolWallMs": 674,
+        "outsideToolsMs": 100287,
+        "modelRequests": 4,
+        "tools": [
+          {
+            "name": "implementation_plan",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 422
+          },
+          {
+            "name": "list_files",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 44
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 208
+          }
+        ]
+      },
+      "strategy": "implement",
+      "outcome": "no-change",
+      "files": [],
+      "tokensUsed": 258090,
+      "detail": "Candidate was not admitted.\nMeasurement: 9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70; scope inner.\nADMISSION VETOES (decision causes, not the historical backlog):\nScoped draft feedback is not a feature/global admission measurement.\nNo new implementation/evidence or justified partial checkpoint was established.\nDRAFT DIAGNOSTICS ONLY: observed scoped failures are actionable, but neither passes nor findings grant checkpoint admission or full coverage.\nREQUIRED EXECUTION BLOCKER build: unavailable. No recognized build entry exists. Create the target project or supply an explicit verification profile.\nDownstream checks deferred by failed prerequisites are unmeasured, not additional independent failures. The full receipt retains their identities.\nFull source details and all omitted failures remain in the original native evidence; final release does not waive any required case.",
+      "at": "2026-10-31T11:11:30.449Z",
+      "afterRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "shardId": "mission-78a905bec9de7c93633e"
+    },
+    {
+      "id": "6a2aa6e8-3cb5-42ae-ab91-be48793e2696",
+      "inputHash": "7e8039eb4c562047f0f9e87bed7015646a7a2a30ff5bdb6e2c6dda83fe83060d",
+      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "checkpointKind": "feature",
+      "testProvenance": {
+        "path": "test-provenance/1d72f4f831b4c4e43a546062e16ad6ad36fb41ea73b249e1dafed21926192e54.json",
+        "sha256": "a9d9751557ccda5fd22e2058784dbed8c67c047c8e241a372d696f07013d994a"
+      },
+      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/e5ee8e70d3ec1d9f883a5f4074df608e10601e20b962c3c6b4d8a1a1cb27d1f4.json",
+        "sha256": "a6a375381fc69bf642223d651f1841f3862ba5bb8c41e68ac6f00efe3f3cbd36"
+      },
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-c21987b0ee71b89ef88757be",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      },
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
+      "contextReset": false,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 786294,
+        "toolWallMs": 338671,
+        "outsideToolsMs": 447623,
+        "modelRequests": 66,
+        "tools": [
+          {
+            "name": "check_current_work",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 2666
+          },
+          {
+            "name": "edit_file",
+            "calls": 12,
+            "failures": 0,
+            "durationMs": 49729
+          },
+          {
+            "name": "implementation_plan",
+            "calls": 3,
+            "failures": 1,
+            "durationMs": 4179
+          },
+          {
+            "name": "list_files",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 46
+          },
+          {
+            "name": "read_file",
+            "calls": 3,
+            "failures": 0,
+            "durationMs": 98
+          },
+          {
+            "name": "read_input_artifact",
+            "calls": 2,
+            "failures": 1,
+            "durationMs": 154
+          },
+          {
+            "name": "run_command",
+            "calls": 8,
+            "failures": 7,
+            "durationMs": 180462
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 3670
+          },
+          {
+            "name": "submit_owner_proposal",
+            "calls": 3,
+            "failures": 2,
+            "durationMs": 17171
+          },
+          {
+            "name": "write_file",
+            "calls": 29,
+            "failures": 0,
+            "durationMs": 80501
+          }
+        ]
+      },
+      "advancement": {
+        "kind": "implementation",
+        "requirements": [
+          "req-365fdd71e56af32b239f575f",
+          "req-2f1b83edce0cab5f38185c6f",
+          "req-9ec1015bfcbe109261de58ed",
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-c21987b0ee71b89ef88757be",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185"
+        ],
+        "cases": [],
+        "checks": [
+          "eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound",
+          "eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk",
+          "eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute",
+          "eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists",
+          "eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses"
+        ]
+      },
+      "strategy": "implement",
+      "outcome": "accepted",
+      "files": [
+        "eShopModernized.sln",
+        "src/eShopModernized/Controllers/CatalogController.cs",
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogBrand.cs",
+        "src/eShopModernized/Models/CatalogItem.cs",
+        "src/eShopModernized/Models/CatalogType.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
+        "src/eShopModernized/Services/CatalogService.cs",
+        "src/eShopModernized/Services/ICatalogService.cs",
+        "src/eShopModernized/ViewModels/PaginatedItemsViewModel.cs",
+        "src/eShopModernized/Views/Catalog/Create.cshtml",
+        "src/eShopModernized/Views/Catalog/Delete.cshtml",
+        "src/eShopModernized/Views/Catalog/Details.cshtml",
+        "src/eShopModernized/Views/Catalog/Edit.cshtml",
+        "src/eShopModernized/Views/Catalog/Index.cshtml",
+        "src/eShopModernized/Views/_ViewImports.cshtml",
+        "src/eShopModernized/Views/_ViewStart.cshtml",
+        "src/eShopModernized/appsettings.json",
+        "src/eShopModernized/eShopModernized.csproj",
+        "src/eShopModernized/wwwroot/Pics/dummy.png",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs",
+        "tests/eShopModernized.Tests/eShopModernized.Tests.csproj"
+      ],
+      "tokensUsed": 4709592,
+      "detail": "Functional feature checkpoint; packaging and source qualification remain separate: Retain owner work for native measurement",
+      "at": "2026-10-31T11:29:39.877Z",
+      "afterRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "shardId": "mission-78a905bec9de7c93633e"
+    }
   ],
   "verification": {
     "version": 1,
-    "scope": "feature",
+    "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
     "deliveryPolicyVersion": 4,
+    "generationGuidance": {
+      "version": 1,
+      "authority": "generation-guidance-mechanical-checks-not-whole-application-proof",
+      "profileHash": "957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658",
+      "profile": "contoso-dotnet-standards",
+      "revision": "2026-10-31.2",
+      "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "rules": [
+        {
+          "id": "layout-solution",
+          "key": "dotnet.layout.solution",
+          "strength": "required",
+          "scope": "all",
+          "origin": "contoso-dotnet-standards@2026-10-31.2",
+          "status": "verified",
+          "detail": "Declared application file exists; semantic compliance is not inferred",
+          "file": "eShopModernized.sln",
+          "sha256": "b79958b70766d6eda7860743af9bed1995b9573f2f20afb76cf7592eee13c442"
+        },
+        {
+          "id": "layout-one-project-per-folder",
+          "key": "dotnet.layout.one-project-per-folder",
+          "strength": "preferred",
+          "scope": "all",
+          "origin": "contoso-dotnet-standards@2026-10-31.2",
+          "status": "unverified",
+          "detail": "No mechanical check was supplied; model compliance is not independent evidence"
+        },
+        {
+          "id": "tests-xunit",
+          "key": "dotnet.tests.framework",
+          "strength": "required",
+          "scope": "all",
+          "origin": "contoso-dotnet-standards@2026-10-31.2",
+          "status": "verified",
+          "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+          "file": "tests/eShopModernized.Tests/eShopModernized.Tests.csproj",
+          "sha256": "a430bb0f613254a91beb30c20c1295f34f3817608f9ebf1cf37ec0b0a0753393"
+        },
+        {
+          "id": "web-health",
+          "key": "dotnet.web.health",
+          "strength": "required",
+          "scope": "all",
+          "origin": "contoso-dotnet-standards@2026-10-31.2",
+          "status": "verified",
+          "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
+          "file": "src/eShopModernized/Program.cs",
+          "sha256": "a41aa4f6df451af8b48d0272edf3b79b4216223e2f9e24eafbb49b132ca53212"
+        }
+      ]
+    },
     "evaluation": {
       "plan": {
         "version": 1,
@@ -1243,8 +1304,7 @@
       },
       "planHash": "aebe9bf6a3edfd63ed84204eb08892b53c2f56141328df8c9b1061087b42deb7"
     },
-    "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
-    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+    "scope": "feature",
     "bindingHash": "929c1879a2620f66c7e58a08ca106eba25b1c1eff14ec1fdde0cfa92d85e1771",
     "checks": [
       {
@@ -1259,19 +1319,6 @@
         "kind": "tests",
         "state": "passed",
         "detail": "2/2 required test samples passed.\nSample 1: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed\nSample 2: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 2 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed",
-        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json",
-        "samples": [
-          {
-            "state": "passed",
-            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json",
-            "evidenceHash": "84f5e110da0133a24c6edf8443393aa5f428c3b1bb1267b1eca0ef1ea0b219ca"
-          },
-          {
-            "state": "passed",
-            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-2.json",
-            "evidenceHash": "af05faf6906d5b605962ece06920aead75f75d453addfa27b72e5e542dce7fe9"
-          }
-        ],
         "testCases": [
           {
             "id": "eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound",
@@ -1294,14 +1341,26 @@
             "state": "passed"
           }
         ],
-        "unstable": false
+        "samples": [
+          {
+            "state": "passed",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json",
+            "evidenceHash": "84f5e110da0133a24c6edf8443393aa5f428c3b1bb1267b1eca0ef1ea0b219ca"
+          },
+          {
+            "state": "passed",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-2.json",
+            "evidenceHash": "af05faf6906d5b605962ece06920aead75f75d453addfa27b72e5e542dce7fe9"
+          }
+        ],
+        "unstable": false,
+        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json"
       },
       {
         "id": "runtime",
         "kind": "runtime",
         "state": "passed",
         "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (55ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {79f987c6-9ca8-451e-9e1c-26d4fe307c6c} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:45871\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-d0wluX/specforge-http-BxUVmO/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":75,\"elapsedMs\":2034,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
-        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/runtime-result.json",
         "evidenceHash": "c00e0d8f77327bd8bc82aaccd83afdba6f116dcb28e17c02d86f4e8bb4c3c8d9",
         "startup": {
           "version": 1,
@@ -1341,7 +1400,8 @@
             "status": 200,
             "contentType": "text/html; charset=utf-8"
           }
-        ]
+        ],
+        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/runtime-result.json"
       },
       {
         "id": "source-reference",
@@ -1352,11 +1412,13 @@
       {
         "id": "generation-guidance",
         "kind": "assurance",
-        "state": "passed",
         "requiredForRelease": true,
+        "state": "passed",
         "detail": "3/3 required guidance checks verified. Profile contoso-dotnet-standards@2026-10-31.2 (957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658). dotnet.layout.one-project-per-folder: unverified: No mechanical check was supplied; model compliance is not independent evidence"
       }
     ],
+    "working": true,
+    "parity": false,
     "requirements": [
       {
         "requirementId": "req-0bdb0d8c24d5ca25b886f404",
@@ -1538,15 +1600,13 @@
         "durationMs": 14690
       }
     ],
-    "working": true,
-    "parity": false,
-    "findings": [],
-    "observedCases": [],
     "limitations": [
       "backend-tests-0: native report/case population remains independently measured",
       "Source parity cannot be established from implementation claims or tests derived only from the target.",
       "Parity evidence is scoped to the declared source-validated requirements and recorded observations, not all possible inputs or unavailable external services."
     ],
+    "findings": [],
+    "observedCases": [],
     "journeys": {
       "version": 1,
       "subject": "application-source",
@@ -1559,6 +1619,7 @@
           "entityId": "entity-046a597531b940b9d4283b83",
           "specPath": "#/journeys/items/journey-0a05fd602a4bc6b19daaa188",
           "contextHash": "313fac1fd3ebda515a8799783b2fcfd647e40cd8327264f51b2affa9b53106f2",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -1814,9 +1875,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -1856,26 +1917,26 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-0f266498f252c05b5c7a0cf5",
           "specPath": "#/journeys/items/goal-journey-42615421553fecb88525",
           "contextHash": "e71d03c5440344dedc053df75fbc380147cedae283c16cfa995ae6342e8988f3",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation.",
             "Cross-capability composition is an inferred journey; inherited gaps and independent evidence requirements remain."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-618d062a78776e490469d44a",
             "req-78a31f9f11dae81dff7ce131",
             "req-9ec1015bfcbe109261de58ed",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -1928,25 +1989,25 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-16819829f964dc62f374d206",
           "specPath": "#/journeys/items/inferred-journey-d9c7d839212b8d8d229a",
           "contextHash": "d3b5079e6cba0e844c7bd634333b5fa27fcab8d11688541ca9edab85c64ca151",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-618d062a78776e490469d44a",
             "req-78a31f9f11dae81dff7ce131",
             "req-9ec1015bfcbe109261de58ed",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -1979,21 +2040,21 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-1a65d435081e7c6f83ab8326",
           "specPath": "#/journeys/items/goal-journey-f956e47b3c2bbd03a4e3",
           "contextHash": "e88a31d410c71af9874bacd72a6a4a4f8035c0f8913ea1fefde5653b2c4d84e8",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation.",
             "Cross-capability composition is an inferred journey; inherited gaps and independent evidence requirements remain."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -2031,13 +2092,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-1e3969b376b311a97a1ba4af",
           "specPath": "#/journeys/items/journey-5be1a15cd3c818dc56455f6b",
           "contextHash": "d05c9640c47219ec18385b4ef0a8ef40a1d941e58d41fe0d3eed0692ff59e117",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -2294,13 +2355,13 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-365fdd71e56af32b239f575f",
             "req-6d6fac0a3243119213426832",
             "req-84bf4dc8dcdbecff891c7546"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -2344,13 +2405,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-2805f4554388b5d1bbc73604",
           "specPath": "#/journeys/items/goal-journey-101711994b6baa014591",
           "contextHash": "6f40e42cc6f6fcceb41fae168f40989425fe9b8ce41428cfef9ae2399a773da1",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -2609,6 +2670,8 @@
             "Cross-capability composition is an inferred journey; inherited gaps and independent evidence requirements remain."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-136299d3794e630bfd6ea8d7",
             "req-618d062a78776e490469d44a",
@@ -2617,8 +2680,6 @@
             "req-9ec1015bfcbe109261de58ed",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -2670,13 +2731,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-392e8a72436996d336d67324",
           "specPath": "#/journeys/items/journey-50db5967a6629a922620b366",
           "contextHash": "5373357cb5f430e7f941bd9e1e01732381b77102acde99aaa5c5d1fed8481a10",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -2932,9 +2993,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -2968,20 +3029,20 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-3bc261223e06059a258b6ff4",
           "specPath": "#/journeys/items/inferred-journey-dfbe12cf1752760495a3",
           "contextHash": "9ea1c9ed6fab5132dab02abfb17954463864f5d69b687c447d2c2a484d5776bb",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -3008,13 +3069,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-424b80434a22ba9cfa3515ed",
           "specPath": "#/journeys/items/journey-c7eb233d34908eae4ed659df",
           "contextHash": "5913127bb956bc75825c9265b2cfed0820dc5318f7b0c24f8b035c45bfa3a56a",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -3270,12 +3331,12 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-a6d4ac51fae89d759c4231b5",
             "req-de783aa39ab0746cba749774"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -3314,13 +3375,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-6269d0b451dc951b2dbb945d",
           "specPath": "#/journeys/items/journey-d3e1edbca468706f323b0a38",
           "contextHash": "7dabdf9db1e0e6452a3f885d115792769ad32a1f9fec1f8f1c8bfd2688ddb631",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -3576,9 +3637,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -3607,13 +3668,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-6567e07a2d82ba2c1c194554",
           "specPath": "#/journeys/items/journey-2e9e09b533e40913e261c36d",
           "contextHash": "e9eb53ba0a88654befc1db1b11d5a2fbb6fe92321eaa8aa1185702008ca1c626",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -3869,9 +3930,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -3910,26 +3971,26 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-658216e4a5786ea8da14747b",
           "specPath": "#/journeys/items/goal-journey-c837116ab08189c41f68",
           "contextHash": "caa7ac1f17c8dc1dfed9342b285f5ba85a5ae4fe4ed5d57bf29eb1a669d7158b",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation.",
             "Cross-capability composition is an inferred journey; inherited gaps and independent evidence requirements remain."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-2f1b83edce0cab5f38185c6f",
             "req-618d062a78776e490469d44a",
             "req-78a31f9f11dae81dff7ce131",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -3974,13 +4035,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-6843d1850f403ec56dd4ee51",
           "specPath": "#/journeys/items/journey-a72585c9044a4573db1ff9a8",
           "contextHash": "2f16eab4f8a9b7833b64aa4a17fb16b09b4575d3e8e7c470e8dcd49299f79907",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -4236,9 +4297,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -4269,13 +4330,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-79914b75cbc772e78b3ba9b7",
           "specPath": "#/journeys/items/journey-2305e395c37c4faff102849e",
           "contextHash": "4a9402d118f5ad812af2bac640d5f346d417b01651b3eb188ef54446e274688d",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -4531,9 +4592,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -4566,20 +4627,20 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-8b86998c73850ea462e64598",
           "specPath": "#/journeys/items/inferred-journey-0b65ed6d1d7b9cebbf93",
           "contextHash": "56355abc1fb2be1842008a73f87ba148d4a028dd0a6f824e13e830dd621e8e7b",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -4605,13 +4666,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-911a2804e9326b7892d11283",
           "specPath": "#/journeys/items/journey-c93b044873f46ccc96ff9aac",
           "contextHash": "3970278e6a35cd25fea4f0cab0548470045aa6da46a0ff7436ac7afada077c70",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -4868,12 +4929,12 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-136299d3794e630bfd6ea8d7",
             "req-84bf4dc8dcdbecff891c7546"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -4912,13 +4973,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-b3b509622987c647359fd63f",
           "specPath": "#/journeys/items/journey-da08a45d66eb38cd92813108",
           "contextHash": "cd061ad182bf6c1436d62c7c2263861296a0381310632876ee86aea96ced8418",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -5175,6 +5236,8 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-2f1b83edce0cab5f38185c6f",
             "req-618d062a78776e490469d44a",
@@ -5182,8 +5245,6 @@
             "req-9ec1015bfcbe109261de58ed",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -5217,25 +5278,25 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-c008532fd11cd62cffa10ced",
           "specPath": "#/journeys/items/inferred-journey-ea2beb8496d420e38f91",
           "contextHash": "faaa6ba7dad653d7d932885f9f2953e0ac040079f42be6bdd57448ecb582a522",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-2f1b83edce0cab5f38185c6f",
             "req-618d062a78776e490469d44a",
             "req-78a31f9f11dae81dff7ce131",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -5266,13 +5327,13 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-c1e572514495c0efc104d473",
           "specPath": "#/journeys/items/journey-cca197bdfe418a9f7e9be0c0",
           "contextHash": "4caca2e4d6261af9c6b63dd5c0bc22d84140d6b442a3a27a79ff3750171bc1b4",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -5528,9 +5589,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -5581,13 +5642,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-d7179015a41d4c950fdaa3a5",
           "specPath": "#/journeys/items/journey-d08cc64b20e28abd4098f5da",
           "contextHash": "1f6a8d27db038069f2fb606131fb9552a811cfab290dfd32de9808da6cf99318",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -5844,6 +5905,8 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
+          "attribution": "none",
+          "state": "unverified",
           "requirementIds": [
             "req-2f1b83edce0cab5f38185c6f",
             "req-618d062a78776e490469d44a",
@@ -5851,8 +5914,6 @@
             "req-9ec1015bfcbe109261de58ed",
             "req-f185e2769d59ac2e5980f89e"
           ],
-          "attribution": "none",
-          "required": false,
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -5886,20 +5947,20 @@
             "No complete selected source scenario is available for this journey.",
             "Participating requirements still lack complete current independent evidence.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-d8585773a872c6b31a278469",
           "specPath": "#/journeys/items/inferred-journey-6b0c4145d0c45c612da2",
           "contextHash": "a6d156d1087e417c0cc84560337e0cc6c637e70708e46bc4af2a635bb97e43bc",
+          "required": false,
           "behavioralLimitations": [
             "Cross-feature semantic grouping is an unreviewed hypothesis, not observed execution or a new implementation obligation."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -5924,13 +5985,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-e6a7f57572149425fef29cee",
           "specPath": "#/journeys/items/journey-867ec1e444ba2f844d3aa56a",
           "contextHash": "39494e4c4aa20d1c21c7c85e7677c6d8770c0d45c2ca34a64bdbda8058c5431d",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -6186,9 +6247,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -6212,13 +6273,13 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
+          ]
         },
         {
           "entityId": "entity-ee0a8a55e41f6ab14bc640b7",
           "specPath": "#/journeys/items/journey-323ba3fcb8655d3d24972d13",
           "contextHash": "bc27b8111bcadce83b152382c2a082ecb8a7c854de1f3986719834e86c77a7ab",
+          "required": false,
           "behavioralLimitations": [
             "This deterministic projection reports declared specification facts and inferred goals, not runtime observations or implementation requirements.",
             "Activity inventories, workflow associations and interaction detail lists do not establish execution order, data dependencies, branch coverage or end-to-end success.",
@@ -6474,9 +6535,9 @@
             "Declared and inferred spec links do not establish observed end-to-end behavior, failure coverage or current target correctness."
           ],
           "interpretation": "source-reference",
-          "requirementIds": [],
           "attribution": "none",
-          "required": false,
+          "state": "unverified",
+          "requirementIds": [],
           "scenarioIds": [],
           "caseIds": [],
           "passedCaseIds": [],
@@ -6500,70 +6561,9 @@
             "Journey associations are not source-validated complete-scenario attribution.",
             "No complete selected source scenario is available for this journey.",
             "Full required native repetitions are unavailable; inner feedback cannot demonstrate a journey."
-          ],
-          "state": "unverified"
-        }
-      ]
-    },
-    "generationGuidance": {
-      "version": 1,
-      "authority": "generation-guidance-mechanical-checks-not-whole-application-proof",
-      "profileHash": "957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658",
-      "profile": "contoso-dotnet-standards",
-      "revision": "2026-10-31.2",
-      "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
-      "rules": [
-        {
-          "id": "layout-solution",
-          "key": "dotnet.layout.solution",
-          "strength": "required",
-          "scope": "all",
-          "origin": "contoso-dotnet-standards@2026-10-31.2",
-          "status": "verified",
-          "detail": "Declared application file exists; semantic compliance is not inferred",
-          "file": "eShopModernized.sln",
-          "sha256": "b79958b70766d6eda7860743af9bed1995b9573f2f20afb76cf7592eee13c442"
-        },
-        {
-          "id": "layout-one-project-per-folder",
-          "key": "dotnet.layout.one-project-per-folder",
-          "strength": "preferred",
-          "scope": "all",
-          "origin": "contoso-dotnet-standards@2026-10-31.2",
-          "status": "unverified",
-          "detail": "No mechanical check was supplied; model compliance is not independent evidence"
-        },
-        {
-          "id": "tests-xunit",
-          "key": "dotnet.tests.framework",
-          "strength": "required",
-          "scope": "all",
-          "origin": "contoso-dotnet-standards@2026-10-31.2",
-          "status": "verified",
-          "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
-          "file": "tests/eShopModernized.Tests/eShopModernized.Tests.csproj",
-          "sha256": "a430bb0f613254a91beb30c20c1295f34f3817608f9ebf1cf37ec0b0a0753393"
-        },
-        {
-          "id": "web-health",
-          "key": "dotnet.web.health",
-          "strength": "required",
-          "scope": "all",
-          "origin": "contoso-dotnet-standards@2026-10-31.2",
-          "status": "verified",
-          "detail": "Declared file/literal check only; this does not establish semantic architecture or implementation completeness",
-          "file": "src/eShopModernized/Program.cs",
-          "sha256": "a41aa4f6df451af8b48d0272edf3b79b4216223e2f9e24eafbb49b132ca53212"
+          ]
         }
       ]
     }
-  },
-  "featureCheckpoints": [
-    {
-      "path": "feature-checkpoints/46fd6cbf01337f03ce517b2e00056f27814eb081d12c20b778fc54b45e849096.json",
-      "sha256": "5acc57e01ae63a273b1b0c53d4eaf5d4175e4a282c6e245ba1a33cb117119a49"
-    }
-  ],
-  "workingDraft": null,
-  "blockers": []
+  }
 }
