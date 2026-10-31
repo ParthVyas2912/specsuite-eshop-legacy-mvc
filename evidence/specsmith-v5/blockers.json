@@ -112,6 +112,46 @@
         "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/6071a1cb1498e6d589a23adcc6e51ac9f2c597448057dac94d8a1a56447a0f5b.json",
         "evidenceHash": "6071a1cb1498e6d589a23adcc6e51ac9f2c597448057dac94d8a1a56447a0f5b"
       },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "4fad8521dc1964909e2a078f517bb05abb99f95e92855767e52a827bfaea97d9",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "1c7961e8f7a9519edc7b02497ce072548296690b26c04f6fb8c181ad55584141",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "A native runtime binding/verification profile is still missing for planned check 'check:startup creates seeded sqlite catalog data'. This turn reread the exact recovery note (.specsmith/v5/context-inputs/a04e07d697cbfbba38fc78b5bd9f741d2411d1674697a0ba8d266c9a416a51d6.txt), listed .specsmith/v5/context-inputs, searched workspace .specsmith content for 'SeedVerification' and the planned check name, and reread recovery context; none exposed a repository-local declaration to edit. The current owned application already provides the verifier entrypoint at src/eShopModernized/SeedVerification.cs / SeedVerification.csproj, but controller measurement still cannot invoke it without operator/engine registration. Please provide or register a managed runtime binding / verification profile mapping planned check 'check:startup creates seeded sqlite catalog data' to 'dotnet run --project src/eShopModernized/SeedVerification.csproj -- <output-dir>'.",
+      "observed": {
+        "applicationHash": "6f29323c1c9bb49e68417a49df151a34c7929f12cf59d1064482de665d682740",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/26401cd6b3579642589cb4cdfb24ec47aa04439bb776630289eafc9eda58944c.json",
+        "evidenceHash": "26401cd6b3579642589cb4cdfb24ec47aa04439bb776630289eafc9eda58944c"
+      },
       "status": "waiting",
       "resolver": "operator",
       "disposition": "request-input",
