@@ -2,27 +2,27 @@
   "version": 1,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "startedAt": "2026-10-31T10:58:40.467Z",
-  "updatedAt": "2026-10-31T19:37:33.208Z",
-  "elapsedMs": 31132741,
+  "updatedAt": "2026-10-31T19:48:43.358Z",
+  "elapsedMs": 31802891,
   "stages": {
     "source-characterization": {
-      "calls": 51,
-      "elapsedMs": 173,
+      "calls": 54,
+      "elapsedMs": 182,
       "failed": 0
     },
     "target-context": {
-      "calls": 50,
+      "calls": 53,
       "elapsedMs": 3,
       "failed": 0
     },
     "context-assembly": {
-      "calls": 50,
-      "elapsedMs": 367100,
+      "calls": 53,
+      "elapsedMs": 391764,
       "failed": 0
     },
     "construction-owner": {
-      "calls": 57,
-      "elapsedMs": 24120254,
+      "calls": 60,
+      "elapsedMs": 24628384,
       "failed": 0
     },
     "scoped-verification": {
@@ -36,12 +36,12 @@
       "failed": 0
     }
   },
-  "otherPipelineMs": 2209595,
+  "otherPipelineMs": 2346942,
   "owner": {
-    "modelRequests": 1203,
+    "modelRequests": 1241,
     "unreportedModelRequestSpans": 0,
-    "toolWallMs": 13810706,
-    "outsideToolsMs": 10598516
+    "toolWallMs": 14021494,
+    "outsideToolsMs": 10888813
   },
   "authority": "invocation-wall-accounting-not-feature-generation-proof-or-provider-billing",
   "limitations": [
