@@ -41,6 +41,10 @@ public class CatalogController(ICatalogService service) : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Create([Bind("Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder")] CatalogItem catalogItem)
     {
+        ModelState.Remove(nameof(CatalogItem.CatalogBrand));
+        ModelState.Remove(nameof(CatalogItem.CatalogType));
+        ModelState.Remove(nameof(CatalogItem.PictureUri));
+
         if (ModelState.IsValid)
         {
             await service.CreateCatalogItemAsync(catalogItem);
@@ -73,6 +77,10 @@ public class CatalogController(ICatalogService service) : Controller
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Edit([Bind("Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder")] CatalogItem catalogItem)
     {
+        ModelState.Remove(nameof(CatalogItem.CatalogBrand));
+        ModelState.Remove(nameof(CatalogItem.CatalogType));
+        ModelState.Remove(nameof(CatalogItem.PictureUri));
+
         if (ModelState.IsValid)
         {
             await service.UpdateCatalogItemAsync(catalogItem);
@@ -123,7 +131,11 @@ public class CatalogController(ICatalogService service) : Controller
 
     private void AddUriPlaceHolder(CatalogItem item)
     {
-        item.PictureUri = $"/items/{item.Id}/pic";
+        item.PictureUri = Url.RouteUrl(
+            routeName: null,
+            values: new { controller = "Pic", action = nameof(PicController.Index), catalogItemId = item.Id },
+            protocol: Request.Scheme)
+            ?? $"/items/{item.Id}/pic";
     }
 
     private void PopulateSelectLists(int? selectedBrandId = null, int? selectedTypeId = null)

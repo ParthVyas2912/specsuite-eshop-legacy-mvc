@@ -28,8 +28,8 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var client = _factory.CreateClient();
         var html = await client.GetStringAsync("/Catalog");
         Assert.Contains("Catalog", html);
-        Assert.Contains("/items/", html);
-        Assert.Contains("/pic", html);
+        Assert.Contains("http://localhost/items/1/pic", html);
+        Assert.Contains("http://localhost/items/2/pic", html);
     }
 
     [Fact]
@@ -68,10 +68,42 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         Assert.Contains("select", html, StringComparison.OrdinalIgnoreCase);
         Assert.Contains("CatalogBrandId", html);
         Assert.Contains("CatalogTypeId", html);
+        Assert.Contains("<option selected=\"selected\" value=\"1\">Contoso</option>", html);
+        Assert.Contains("<option selected=\"selected\" value=\"1\">Mug</option>", html);
     }
 
     [Fact]
-    public async Task ValidCreateEditDelete_PathsReturnSuccessfulResponses()
+    public async Task InvalidEdit_ReRendersWithSelectLists()
+    {
+        var client = _factory.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
+        var token = await GetRequestVerificationToken(client, "/Catalog/Edit/1");
+
+        var response = await client.PostAsync("/Catalog/Edit", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            ["__RequestVerificationToken"] = token,
+            ["Id"] = "1",
+            ["Name"] = "",
+            ["Description"] = "updated",
+            ["Price"] = "8.5",
+            ["PictureFileName"] = "dummy.png",
+            ["CatalogBrandId"] = "2",
+            ["CatalogTypeId"] = "2",
+            ["AvailableStock"] = "4",
+            ["RestockThreshold"] = "1",
+            ["MaxStockThreshold"] = "7",
+            ["OnReorder"] = "true"
+        }));
+
+        var html = await response.Content.ReadAsStringAsync();
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Contains("CatalogBrandId", html);
+        Assert.Contains("CatalogTypeId", html);
+        Assert.Contains("<option selected=\"selected\" value=\"2\">Fabrikam</option>", html);
+        Assert.Contains("<option selected=\"selected\" value=\"2\">T-Shirt</option>", html);
+    }
+
+    [Fact]
+    public async Task ValidCreateEditDelete_PersistsAndRedirects()
     {
         var client = _factory.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
 
@@ -79,6 +111,7 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var create = await client.PostAsync("/Catalog/Create", new FormUrlEncodedContent(new Dictionary<string, string>
         {
             ["__RequestVerificationToken"] = createToken,
+            ["Id"] = "0",
             ["Name"] = "Created Item",
             ["Description"] = "desc",
             ["Price"] = "7.5",
@@ -88,47 +121,88 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["AvailableStock"] = "3",
             ["RestockThreshold"] = "1",
             ["MaxStockThreshold"] = "6",
-            ["OnReorder"] = "false"
+            ["OnReorder"] = "false",
+            ["__Invariant"] = "AvailableStock",
+            ["__Invariant"] = "RestockThreshold",
+            ["__Invariant"] = "MaxStockThreshold"
         }));
-        Assert.True(create.StatusCode == HttpStatusCode.Redirect || create.StatusCode == HttpStatusCode.OK);
+        var createBody = await create.Content.ReadAsStringAsync();
+        Assert.True(
+            create.StatusCode == HttpStatusCode.Redirect || create.StatusCode == HttpStatusCode.Found,
+            $"Expected redirect after create but got {(int)create.StatusCode} {create.StatusCode}. Body: {createBody}");
+        Assert.Equal("/", create.Headers.Location?.OriginalString);
 
-        var editGet = await client.GetAsync("/Catalog/Edit/1");
-        Assert.True(editGet.StatusCode == HttpStatusCode.OK || editGet.StatusCode == HttpStatusCode.NotFound);
+        var afterCreateHtml = await client.GetStringAsync("/Catalog");
+        Assert.Contains("Created Item", afterCreateHtml);
 
-        if (editGet.StatusCode == HttpStatusCode.OK)
+        var createdId = ExtractCatalogItemId(afterCreateHtml, "Created Item");
+
+        var details = await client.GetAsync($"/Catalog/Details/{createdId}");
+        Assert.Equal(HttpStatusCode.OK, details.StatusCode);
+        var detailsHtml = await details.Content.ReadAsStringAsync();
+        Assert.Contains("Created Item", detailsHtml);
+        Assert.Contains($"http://localhost/items/{createdId}/pic", detailsHtml);
+
+        var editGet = await client.GetAsync($"/Catalog/Edit/{createdId}");
+        Assert.Equal(HttpStatusCode.OK, editGet.StatusCode);
+
+        var editToken = await GetRequestVerificationToken(client, $"/Catalog/Edit/{createdId}");
+        var edit = await client.PostAsync("/Catalog/Edit", new FormUrlEncodedContent(new Dictionary<string, string>
         {
-            var editToken = await GetRequestVerificationToken(client, "/Catalog/Edit/1");
-            var edit = await client.PostAsync("/Catalog/Edit", new FormUrlEncodedContent(new Dictionary<string, string>
-            {
-                ["__RequestVerificationToken"] = editToken,
-                ["Id"] = "1",
-                ["Name"] = "Edited Item",
-                ["Description"] = "updated",
-                ["Price"] = "8.5",
-                ["PictureFileName"] = "dummy.png",
-                ["CatalogBrandId"] = "2",
-                ["CatalogTypeId"] = "2",
-                ["AvailableStock"] = "4",
-                ["RestockThreshold"] = "1",
-                ["MaxStockThreshold"] = "7",
-                ["OnReorder"] = "true"
-            }));
-            Assert.True(edit.StatusCode == HttpStatusCode.Redirect || edit.StatusCode == HttpStatusCode.OK);
-        }
+            ["__RequestVerificationToken"] = editToken,
+            ["Id"] = createdId.ToString(),
+            ["Name"] = "Edited Item",
+            ["Description"] = "updated",
+            ["Price"] = "8.5",
+            ["PictureFileName"] = "dummy.png",
+            ["CatalogBrandId"] = "2",
+            ["CatalogTypeId"] = "2",
+            ["AvailableStock"] = "4",
+            ["RestockThreshold"] = "1",
+            ["MaxStockThreshold"] = "7",
+            ["OnReorder"] = "true",
+            ["__Invariant"] = "AvailableStock",
+            ["__Invariant"] = "RestockThreshold",
+            ["__Invariant"] = "MaxStockThreshold"
+        }));
+        Assert.True(
+            edit.StatusCode == HttpStatusCode.Redirect || edit.StatusCode == HttpStatusCode.Found,
+            $"Expected redirect after edit but got {(int)edit.StatusCode} {edit.StatusCode}");
+        Assert.Equal("/", edit.Headers.Location?.OriginalString);
 
-        var deleteGet = await client.GetAsync("/Catalog/Delete/1");
-        Assert.True(deleteGet.StatusCode == HttpStatusCode.OK || deleteGet.StatusCode == HttpStatusCode.NotFound);
+        var afterEditHtml = await client.GetStringAsync("/Catalog");
+        Assert.Contains("Edited Item", afterEditHtml);
+        Assert.DoesNotContain("Created Item", afterEditHtml);
 
-        if (deleteGet.StatusCode == HttpStatusCode.OK)
+        var deleteGet = await client.GetAsync($"/Catalog/Delete/{createdId}");
+        Assert.Equal(HttpStatusCode.OK, deleteGet.StatusCode);
+
+        var deleteToken = await GetRequestVerificationToken(client, $"/Catalog/Delete/{createdId}");
+        var delete = await client.PostAsync("/Catalog/Delete", new FormUrlEncodedContent(new Dictionary<string, string>
         {
-            var deleteToken = await GetRequestVerificationToken(client, "/Catalog/Delete/1");
-            var delete = await client.PostAsync("/Catalog/Delete", new FormUrlEncodedContent(new Dictionary<string, string>
-            {
-                ["__RequestVerificationToken"] = deleteToken,
-                ["Id"] = "1"
-            }));
-            Assert.True(delete.StatusCode == HttpStatusCode.Redirect || delete.StatusCode == HttpStatusCode.OK);
-        }
+            ["__RequestVerificationToken"] = deleteToken,
+            ["Id"] = createdId.ToString()
+        }));
+        Assert.True(
+            delete.StatusCode == HttpStatusCode.Redirect || delete.StatusCode == HttpStatusCode.Found,
+            $"Expected redirect after delete but got {(int)delete.StatusCode} {delete.StatusCode}");
+        Assert.Equal("/Catalog", delete.Headers.Location?.OriginalString);
+
+        var afterDeleteHtml = await client.GetStringAsync("/Catalog");
+        Assert.DoesNotContain("Edited Item", afterDeleteHtml);
+        Assert.DoesNotContain($"/Catalog/Details/{createdId}", afterDeleteHtml);
+    }
+
+    private static int ExtractCatalogItemId(string html, string itemName)
+    {
+        var escapedName = Regex.Escape(itemName);
+        var match = Regex.Match(
+            html,
+            $"/Catalog/Details/(?<id>\\d+)[\\s\\S]*?{escapedName}",
+            RegexOptions.IgnoreCase);
+
+        Assert.True(match.Success, $"Could not find catalog item id for {itemName}");
+        return int.Parse(match.Groups["id"].Value);
     }
 
     private static async Task<string> GetRequestVerificationToken(HttpClient client, string path)
