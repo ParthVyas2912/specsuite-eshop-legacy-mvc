@@ -6,6 +6,7 @@
 # Results are pushed to the `specsuite-run` branch every few minutes and at the end.
 # Env: GH_TOKEN, REPO (owner/name), STAGES (forge,smith), WORK (persistent dir), RESUME_SMITH=1 to resume V5.
 set -uo pipefail
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 STAGES="${STAGES:-forge,smith}"
 WORK="${WORK:-/data/specsuite/eshop-legacy-mvc-run}"
 BRANCH="${BRANCH:-specsuite-run}"
@@ -118,9 +119,17 @@ JSON
     cp "$WORK/verification-profile.json" "$WORK/logs/verification-profile.json.log"
     VP_KEY="\"verificationProfile\": \"$WORK/verification-profile.json\","
   fi
+  # Optional operator generation guidance (organization coding standards), fresh runs only.
+  GP_KEY=""
+  if [ "${GUIDANCE:-0}" = "1" ]; then
+    cp "$SCRIPT_DIR/specsmith-guidance.json" "$WORK/generation-guidance.json"
+    cp "$WORK/generation-guidance.json" "$WORK/logs/generation-guidance.json.log"
+    GP_KEY="\"generationProfile\": \"$WORK/generation-guidance.json\","
+  fi
   cat > "$WORK/v5-config.json" <<JSON
 {
   $VP_KEY
+  $GP_KEY
   "specDir": "$WORK/spec",
   "outputDir": "$WORK/out",
   "target": { "language": "csharp", "framework": "aspnet-core-mvc-razor", "backend": "aspnet-core-mvc", "orm": "ef-core", "database": "sqlite" },
