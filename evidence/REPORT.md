@@ -11,7 +11,7 @@ Ground rule: **no generated code was hand-edited.** The operator (me) changed on
 | | Legacy | Modernized (SpecSmith output) |
 |---|---|---|
 | Stack | .NET Fx 4.7.2, MVC 5, Web API 2, EF6, Autofac, SQL Server LocalDB | .NET 8, ASP.NET Core MVC, EF Core + SQLite, built-in DI |
-| Build | ✅ MSBuild 0 errors (GitHub Actions windows, run 41169087775) | ✅ `dotnet build` 0 errors, 0 warnings (in the SpecSuite container, locally and in CI) |
+| Build | ✅ MSBuild 0 errors (GitHub Actions windows, runs 41169087775 and 41240093461 on final main) | ✅ `dotnet build` 0 errors, 0 warnings (in the SpecSuite container, locally and in CI) |
 | Tests | n/a (none in source) | ✅ 11/11 generated xUnit tests pass |
 | Starts and serves | ✅ IIS Express | ✅ Kestrel, `/health` 200 |
 | Black-box behaviour probe | **23/23** | **7/17** on comparable cases (details below) |
@@ -134,3 +134,4 @@ Weak:
 - `evidence/specsmith-v5/`: SpecSmith state (plan, closeout, obligations, metrics).
 - `evidence/specsmith-delivery/`: SpecSmith delivery receipts and verification records (`.trx`, build and runtime results), flattened from the delivery package to stay under Windows MAX_PATH.
 - Git tag `specsmith-attempt3-partial`: earlier partial attempt, kept for comparison.
+
