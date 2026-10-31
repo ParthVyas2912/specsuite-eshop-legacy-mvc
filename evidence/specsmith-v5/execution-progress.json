@@ -1,14 +1,14 @@
 {
   "strategy": "functional-first",
   "stage": "construction",
-  "remainingImplementation": 6,
+  "remainingImplementation": 12,
   "deferredDiscrepancies": 0,
   "authority": "work-order-not-implementation-or-release-proof",
   "rule": "Build complete capabilities first; retain all discrepancies. Working code/claims do not waive required workflow evidence, protected tests or final parity.",
   "version": 1,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+  "applicationHash": "ecd5dcbb8609c6f09cf228b181a24cfef23fd7a625ec0b1e52ee1c61ee766ac4",
   "discrepancies": [],
   "criticalCases": [],
   "compatibilityBatches": []
