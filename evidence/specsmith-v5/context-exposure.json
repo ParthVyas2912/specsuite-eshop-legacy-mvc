@@ -1,16 +1,16 @@
 {
   "version": 1,
   "authority": "context-exposure-not-implementation-or-proof",
-  "candidateId": "ecb797d4-e41f-4894-ae07-09b75b60ef8c",
+  "candidateId": "e0e0783a-2516-43e3-9c4f-6fefb01667d2",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "events": [
     {
       "kind": "provided-in-packet",
-      "handle": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/owner-turns/01a6aa8e-39ea-49f1-b111-9a2d72bc8f52/request.json",
-      "contentHash": "97b495d547080b196ef5c0f131c824d5c93447dd3b531f65b68fc292f0a19834",
+      "handle": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/owner-turns/428d0675-26bb-4057-a7d4-564858bc2a6d/request.json",
+      "contentHash": "b8b6dc9d8785509561a6c609a0f0d857dd361604ccc88767e009bf2e46d56a45",
       "entityIds": [],
       "complete": false,
-      "characters": 217899
+      "characters": 217737
     }
   ]
 }
