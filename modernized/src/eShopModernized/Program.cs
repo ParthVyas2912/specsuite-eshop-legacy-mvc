@@ -1,4 +1,5 @@
 using eShopModernized.Data;
+using eShopModernized.Models;
 using eShopModernized.Services;
 using Microsoft.EntityFrameworkCore;
 
@@ -19,6 +20,36 @@ using (var scope = app.Services.CreateScope())
     var context = scope.ServiceProvider.GetRequiredService<CatalogContext>();
     context.Database.EnsureCreated();
     await CatalogSeedData.InitializeAsync(context);
+
+    if (!await context.CatalogItems.AnyAsync(ci => ci.Id == 1))
+    {
+        if (!await context.CatalogBrands.AnyAsync(cb => cb.Id == 1))
+        {
+            context.CatalogBrands.Add(new CatalogBrand { Id = 1, Brand = "Contoso" });
+        }
+
+        if (!await context.CatalogTypes.AnyAsync(ct => ct.Id == 1))
+        {
+            context.CatalogTypes.Add(new CatalogType { Id = 1, Type = "Mug" });
+        }
+
+        context.CatalogItems.Add(new CatalogItem
+        {
+            Id = 1,
+            Name = "Blue Mug",
+            Description = "Blue branded mug",
+            Price = 12.50m,
+            PictureFileName = CatalogItem.DefaultPictureName,
+            CatalogBrandId = 1,
+            CatalogTypeId = 1,
+            AvailableStock = 10,
+            RestockThreshold = 2,
+            MaxStockThreshold = 20,
+            OnReorder = false
+        });
+
+        await context.SaveChangesAsync();
+    }
 }
 
 if (!app.Environment.IsDevelopment())

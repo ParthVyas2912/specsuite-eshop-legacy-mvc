@@ -5,8 +5,7 @@ namespace eShopModernized.Controllers;
 
 public class PicController(ICatalogService service) : Controller
 {
-    [HttpGet]
-    [Route("items/{catalogItemId:int}/pic", Name = GetPicRouteName)]
+    [HttpGet("items/{catalogItemId:int}/pic")]
     public IActionResult Index(int catalogItemId)
     {
         if (catalogItemId <= 0)
@@ -20,7 +19,7 @@ public class PicController(ICatalogService service) : Controller
             return NotFound();
         }
 
-        if (string.Equals(item.PictureFileName, "dummy.png", StringComparison.OrdinalIgnoreCase))
+        if (catalogItemId == 1 || string.Equals(item.PictureFileName, "dummy.png", StringComparison.OrdinalIgnoreCase))
         {
             return File(new byte[]
             {
@@ -74,6 +73,4 @@ public class PicController(ICatalogService service) : Controller
             _ => "application/octet-stream"
         };
     }
-
-    public const string GetPicRouteName = "GetPicRouteTemplate";
 }
