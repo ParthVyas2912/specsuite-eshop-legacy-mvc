@@ -19,6 +19,14 @@
       "entityIds": [],
       "complete": false,
       "characters": 2295
+    },
+    {
+      "kind": "provided-in-packet",
+      "handle": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/owner-turns/a7eb8bf7-6359-4f3e-baba-42376fd410a7/request.json",
+      "contentHash": "5ba2eb094b8a99be3003854d08d84ec648de856fb9feb9c6123a26a07b858a09",
+      "entityIds": [],
+      "complete": false,
+      "characters": 2295
     }
   ]
 }

@@ -1,5 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
+using System.Text.Json.Serialization;
 
 namespace eShopModernized.Models;
 
@@ -14,8 +16,7 @@ public class CatalogItem
 
     public int Id { get; set; }
 
-    [Required(AllowEmptyStrings = false)]
-    [MinLength(1)]
+    [Required]
     [MaxLength(50)]
     public string Name { get; set; } = string.Empty;
 
@@ -31,9 +32,17 @@ public class CatalogItem
     public string PictureUri { get; set; } = string.Empty;
 
     public int CatalogTypeId { get; set; }
+
+    [NotMapped]
+    [JsonIgnore]
+    [ValidateNever]
     public CatalogType CatalogType { get; set; } = null!;
 
     public int CatalogBrandId { get; set; }
+
+    [NotMapped]
+    [JsonIgnore]
+    [ValidateNever]
     public CatalogBrand CatalogBrand { get; set; } = null!;
 
     public int AvailableStock { get; set; }
