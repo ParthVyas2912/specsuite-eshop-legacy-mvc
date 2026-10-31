@@ -203,6 +203,6 @@
   "development": {
     "sourceFiles": 29,
     "buildPassed": true,
-    "localTestsPassed": 0
+    "localTestsPassed": 11
   }
 }

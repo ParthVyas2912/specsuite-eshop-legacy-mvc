@@ -1,25 +1,16 @@
 {
   "version": 1,
   "authority": "context-exposure-not-implementation-or-proof",
-  "candidateId": "325b4cd3-f324-4c9a-b1fb-bd69bc226c2a",
+  "candidateId": "8df56ef5-e7a8-4f9a-8294-619db2486bff",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "events": [
     {
       "kind": "read-through-tool",
-      "handle": "read_target_contract",
-      "contentHash": "f86de8a31c586e3154e1aeb8ef867e8fa8937635f98125f7e9a18f561de5d5c4",
-      "entityIds": [
-        "entity-396bcd63b7e22d862769b8c1",
-        "entity-66ac0f2dbc21df33bf8a4c9a",
-        "entity-4630b580713c55d75e1e6f24",
-        "entity-920b2c7882c6b162003e85df",
-        "entity-d5bf3e8aa41b5a6488342f78",
-        "entity-9db11b1b95fc6563b85aa913",
-        "entity-c5a6f9590c1f3781c02bc401",
-        "entity-22304881112cb5fc354e3e9e"
-      ],
+      "handle": "read_owner_attention",
+      "contentHash": "fb69675fbad43d3ae7deb83b7e8458000cc7c7c3a95d864e7967f78e7941c807",
+      "entityIds": [],
       "complete": false,
-      "characters": 14631
+      "characters": 2525
     }
   ]
 }
