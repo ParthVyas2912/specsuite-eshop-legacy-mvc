@@ -4,8 +4,8 @@
   "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
   "implementation": {
     "total": 15,
-    "assessedFunctional": 3,
-    "remaining": 12
+    "assessedFunctional": 0,
+    "remaining": 15
   },
   "functionality": {
     "state": "unverified",
@@ -30,6 +30,7 @@
     ]
   },
   "nextWork": [
+    "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
     "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
     "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
     "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target."

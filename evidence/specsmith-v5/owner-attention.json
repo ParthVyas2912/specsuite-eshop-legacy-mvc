@@ -7,17 +7,17 @@
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "bindingsHash": "9561345332f3c74d751d5e83e38904348c470829b40c5c4208f70c3a3adbfd5c",
   "runtimeHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-  "missionRevision": "c1a252a824703d8bd7d1455c7295d0a7dbaa3cc163dd1313deea7525adec8fc5",
+  "missionRevision": "cd451638540732edc9078b71bb7b435d700c9af7df911fb9fb8b009b7c479bcd",
   "requirements": [
     "req-0bdb0d8c24d5ca25b886f404",
-    "req-136299d3794e630bfd6ea8d7",
-    "req-6d6fac0a3243119213426832",
-    "req-84bf4dc8dcdbecff891c7546",
-    "req-8d8c7eb7bf662eeabb208d87",
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-618d062a78776e490469d44a",
+    "req-78a31f9f11dae81dff7ce131",
     "req-8fd2eced042610d464379185",
-    "req-a6d4ac51fae89d759c4231b5",
+    "req-9ec1015bfcbe109261de58ed",
     "req-c21987b0ee71b89ef88757be",
-    "req-de783aa39ab0746cba749774"
+    "req-f185e2769d59ac2e5980f89e"
   ],
   "parentRequirements": [
     "req-0bdb0d8c24d5ca25b886f404",
@@ -54,10 +54,10 @@
     "req-f185e2769d59ac2e5980f89e"
   ],
   "delegatedJobs": [],
-  "expected": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+  "expected": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
   "ownerFiles": null,
   "causalFailures": [],
   "completeParent": "read_mission; .specsmith/v5/outcome-work.json; .specsmith/v5/spec/index.json",
   "rule": "Active attention narrows supplied context, not file ownership, whole-parent obligations, native preservation, spending or completion.",
-  "identity": "3fba3f67f432bdb97a8f43776f254732325fbf58830c7baa498542cd0b91d345"
+  "identity": "9cd747d33534fee9d013fd2d5bfaa3fd609bcf858a5d505871df8c81abc5742b"
 }

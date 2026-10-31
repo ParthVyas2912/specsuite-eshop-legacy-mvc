@@ -112,7 +112,7 @@
         "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/c506f9141dfe221dfb9f0995fe8a4c2ee1aa308eb401e2bd45ae29d57e5d4a8d.json",
         "evidenceHash": "c506f9141dfe221dfb9f0995fe8a4c2ee1aa308eb401e2bd45ae29d57e5d4a8d"
       },
-      "status": "waiting",
+      "status": "superseded",
       "resolver": "operator",
       "disposition": "request-input",
       "holdsWork": false,

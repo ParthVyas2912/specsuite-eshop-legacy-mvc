@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "id": "61ae5cb9486525684043be5876de627b040227f469dc25549fa70bc817129600",
-  "revision": "62e7b496f34b90b9ee8bbe2aae88fc05c2a30d5fa1f41f5fcb2e9619fc027719",
+  "id": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821",
+  "revision": "cd451638540732edc9078b71bb7b435d700c9af7df911fb9fb8b009b7c479bcd",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
-  "origin": "owner",
-  "title": "Complete picture/API unit then continue runtime and seed qualification",
+  "origin": "automatic",
+  "title": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
   "requirements": [
     "req-0bdb0d8c24d5ca25b886f404",
     "req-136299d3794e630bfd6ea8d7",
     "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
     "req-618d062a78776e490469d44a",
     "req-6d6fac0a3243119213426832",
     "req-78a31f9f11dae81dff7ce131",
@@ -23,24 +24,16 @@
     "req-f185e2769d59ac2e5980f89e"
   ],
   "doneWhen": [
-    "Picture/API build-test demonstrations are retained accurately in the proposal/handoff without regressing existing passing behavior.",
-    "Next action is shifted to runtime and strict seed/import work once the current coherent unit is checkpointed honestly."
+    "The app boots with ASPNETCORE_URLS/--urls and GET /health returns 200.",
+    "Catalog index shows paginated items from SQLite with brand/type loaded and picture URIs generated from the item id route.",
+    "Create/Edit invalid submissions re-render with populated brand/type selections; valid submissions persist and redirect to Index.",
+    "Details/Delete pages return bad request/not found behaviors matching source-facing outcomes and delete confirmation removes the item then redirects."
   ],
   "outcomeRequirements": [
     "req-0bdb0d8c24d5ca25b886f404",
     "req-136299d3794e630bfd6ea8d7",
-    "req-6d6fac0a3243119213426832",
-    "req-84bf4dc8dcdbecff891c7546",
-    "req-8d8c7eb7bf662eeabb208d87",
-    "req-8fd2eced042610d464379185",
-    "req-a6d4ac51fae89d759c4231b5",
-    "req-c21987b0ee71b89ef88757be",
-    "req-de783aa39ab0746cba749774"
-  ],
-  "requiredRequirements": [
-    "req-0bdb0d8c24d5ca25b886f404",
-    "req-136299d3794e630bfd6ea8d7",
     "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
     "req-618d062a78776e490469d44a",
     "req-6d6fac0a3243119213426832",
     "req-78a31f9f11dae81dff7ce131",
@@ -53,104 +46,41 @@
     "req-de783aa39ab0746cba749774",
     "req-f185e2769d59ac2e5980f89e"
   ],
-  "recoveryPlan": {
-    "action": "implementation",
-    "requirements": [
-      "req-136299d3794e630bfd6ea8d7",
-      "req-a6d4ac51fae89d759c4231b5",
-      "req-c21987b0ee71b89ef88757be"
-    ],
-    "hypothesis": "The active picture/API unit is already constructed and natively demonstrated in build-tests; the current stall is due to checkpoint/proposal bookkeeping and missing independent runtime/source-reference evidence, not an identified application regression. The next advancing step is to retain the coherent unit accurately and then move to the remaining runtime and seed/import units.",
-    "citations": [
-      {
-        "kind": "application",
-        "ref": "src/eShopModernized/Controllers/ApiController.cs",
-        "sha256": "23e3101e856ef9fd9b67a16393c22d1d9ab2e6a522acd2037992914a0df3582b"
-      },
-      {
-        "kind": "application",
-        "ref": "src/eShopModernized/Controllers/BrandsController.cs",
-        "sha256": "72ed5855b3cadd3904e355315101cf38842610564039b4b8b6352f15f6231905"
-      },
-      {
-        "kind": "application",
-        "ref": "src/eShopModernized/Controllers/FilesController.cs",
-        "sha256": "d1d26de11afd29d61a85a7f002483bcfaffd7105fe0f8e78a60d0cd895c0905a"
-      },
-      {
-        "kind": "application",
-        "ref": "src/eShopModernized/Controllers/PicController.cs",
-        "sha256": "5a0668b370946c3fd45417d8c969d6d4866c9e134a8ee19046b57d406748eea1"
-      },
-      {
-        "kind": "spec",
-        "ref": "entity-1a9e166b9a6303ff59a66147",
-        "sha256": "b7ad71428ffb62e148b0f414c8e2703cde6ed13b0b4fd41eebbc48fedf4c2b39"
-      },
-      {
-        "kind": "spec",
-        "ref": "entity-21b3b0748fc689f74a410c26",
-        "sha256": "1e66ae6c05faa05eba323bb0ec8d58220d1950273510cecce1438b9b562d0a31"
-      },
-      {
-        "kind": "spec",
-        "ref": "entity-7f1ea016c32254317789d589",
-        "sha256": "829a409a36e1906691d2bdaa5f7057159fb1493ae86ae822b9421934d89af574"
-      },
-      {
-        "kind": "spec",
-        "ref": "entity-a225ed8fc36a64c9e500aa94",
-        "sha256": "87e6e66a9f7a0afb43d771a13bd4174bdf793a7c8ed0a3a03e9d289c3b6a6110"
-      }
-    ],
-    "identity": "1af9db5c0e272f64e4920d75bf2e4139dd75076d6b8ea1dfb8c0fe0d7aa23b62",
-    "diagnosis": {
-      "classification": "implementation",
-      "disposition": "continue-independent",
-      "contextHash": "57e54c4476e438bb357194c5ee576a7e7bbcd3398e6631f037b5bf8ce117cee8",
-      "observations": [
-        {
-          "ref": "accepted/check/backend-build",
-          "sha256": "461825a3275a77393e73d20e498a6a37c41d54a88c92b2b8069453348dfae57f"
-        },
-        {
-          "ref": "accepted/check/backend-tests-0",
-          "sha256": "4f4480872992beab1aa2d5324a4d13688ba182f8f1b0d48bcc66fc188b7d6bbe"
-        }
-      ],
-      "expected": "A materially advancing next step should retain the coherently implemented picture/API capability and shift effort to remaining runtime/seed scope instead of repeatedly re-saving unchanged bytes.",
-      "difference": "Current code already passes native build-tests with the picture/API cases, but retention is blocked by handoff/proposal shape and file-ownership metadata rather than an observed runtime behavior failure.",
-      "uncertainty": [
-        "Runtime and source-reference checks remain unavailable in the current scoped native measurement.",
-        "The active plan still marks the picture/API unit with broad files that block implemented-unit retention without a plan revision."
-      ]
-    },
-    "inputs": {
-      "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
-      "referenceHash": null
-    }
-  },
+  "requiredRequirements": [
+    "req-0bdb0d8c24d5ca25b886f404",
+    "req-136299d3794e630bfd6ea8d7",
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-618d062a78776e490469d44a",
+    "req-6d6fac0a3243119213426832",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-84bf4dc8dcdbecff891c7546",
+    "req-8d8c7eb7bf662eeabb208d87",
+    "req-8fd2eced042610d464379185",
+    "req-9ec1015bfcbe109261de58ed",
+    "req-a6d4ac51fae89d759c4231b5",
+    "req-c21987b0ee71b89ef88757be",
+    "req-de783aa39ab0746cba749774",
+    "req-f185e2769d59ac2e5980f89e"
+  ],
   "attention": {
     "requirements": [
-      "req-136299d3794e630bfd6ea8d7",
-      "req-a6d4ac51fae89d759c4231b5",
-      "req-c21987b0ee71b89ef88757be"
+      "req-0bdb0d8c24d5ca25b886f404",
+      "req-2f1b83edce0cab5f38185c6f",
+      "req-365fdd71e56af32b239f575f",
+      "req-618d062a78776e490469d44a",
+      "req-78a31f9f11dae81dff7ce131",
+      "req-8fd2eced042610d464379185",
+      "req-9ec1015bfcbe109261de58ed",
+      "req-c21987b0ee71b89ef88757be",
+      "req-f185e2769d59ac2e5980f89e"
     ],
     "delegatedJobs": [],
-    "expected": "Retain the picture/API unit accurately based on demonstrated behavior, then proceed to the runtime and seed/import frontier without reworking already passing endpoints.",
-    "files": [
-      "src/eShopModernized/Controllers/PicController.cs",
-      "src/eShopModernized/Controllers/ApiController.cs",
-      "src/eShopModernized/Controllers/BrandsController.cs",
-      "src/eShopModernized/Controllers/FilesController.cs",
-      "src/eShopModernized/Infrastructure/BinaryObjectSerializer.cs",
-      "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs",
-      "tests/eShopModernized.Tests/CustomWebApplicationFactory.cs"
-    ]
+    "expected": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs."
   },
-  "nextAction": "Revise the implementation plan so unit-picture-and-api owns the concrete files already used, then submit a checkpoint that retains the unit as implemented from existing native demonstrations.",
+  "nextAction": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
   "basedOnApplication": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
-  "updatedAt": "2026-10-31T14:31:26.725Z",
-  "designRevision": "be012d6e39df1526133109b7eb48cbc5841e8d6c225b1337fc8e0cf0ebc4de45",
-  "previousRevision": "c1a252a824703d8bd7d1455c7295d0a7dbaa3cc163dd1313deea7525adec8fc5"
+  "updatedAt": "2026-10-31T14:41:02.733Z",
+  "designRevision": "9ef4257f009106d3eef60416078c1b80a892aac759313c460c472cfbaf243c89",
+  "previousRevision": "62e7b496f34b90b9ee8bbe2aae88fc05c2a30d5fa1f41f5fcb2e9619fc027719"
 }
