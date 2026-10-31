@@ -1,0 +1,111 @@
+{
+  "label": "modern",
+  "baseUrl": "http://localhost:5080",
+  "timestampUtc": "2026-10-31T20:40:31.3323155Z",
+  "passed": 7,
+  "total": 17,
+  "cases": [
+    {
+      "id": "home",
+      "description": "GET / renders the catalog list with seeded items",
+      "pass": false,
+      "detail": "status=200"
+    },
+    {
+      "id": "paging",
+      "description": "GET /Catalog/Index?pageSize=5&pageIndex=1 returns page 2",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "id": "details",
+      "description": "GET /Catalog/Details/1 shows item 1 with price 19.50",
+      "pass": false,
+      "detail": "status=200"
+    },
+    {
+      "id": "details-404",
+      "description": "GET /Catalog/Details/<unknown> returns 404",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "id": "details-400",
+      "description": "GET /Catalog/Details without id returns 400",
+      "pass": true,
+      "detail": "status=400"
+    },
+    {
+      "id": "picture",
+      "description": "GET /items/1/pic returns a PNG image",
+      "pass": true,
+      "detail": "status=200 type=image/png"
+    },
+    {
+      "id": "api-brands",
+      "description": "GET /api/brands returns the 5 brands as JSON",
+      "pass": false,
+      "detail": "status=404 count=1"
+    },
+    {
+      "id": "api-brand",
+      "description": "GET /api/brands/2 returns the .NET brand",
+      "pass": false,
+      "detail": "status=404"
+    },
+    {
+      "id": "api-brand-404",
+      "description": "GET /api/brands/999 returns 404",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "id": "api-brand-delete",
+      "description": "DELETE /api/brands/2 returns 200 (demo: nothing deleted)",
+      "pass": false,
+      "detail": "status=404"
+    },
+    {
+      "id": "api-brand-delete-noop",
+      "description": "Brand 2 still exists after DELETE",
+      "pass": false,
+      "detail": "status=404"
+    },
+    {
+      "id": "api-unrouted",
+      "description": "GET /api is not routed in the legacy app (404) - dead \"Hello World\" controller",
+      "pass": false,
+      "detail": "status=200"
+    },
+    {
+      "id": "api-files",
+      "description": "GET /api/files returns a brand export payload",
+      "pass": false,
+      "detail": "status=404 type="
+    },
+    {
+      "id": "create-form",
+      "description": "GET /Catalog/Create renders the form with brand/type lists",
+      "pass": true,
+      "detail": "status=200 antiforgery=True"
+    },
+    {
+      "id": "create-invalid",
+      "description": "POST /Catalog/Create with no name / negative price is rejected and re-shows the form",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "id": "create",
+      "description": "POST /Catalog/Create redirects back to the list",
+      "pass": false,
+      "detail": "status=200 location="
+    },
+    {
+      "id": "create-visible",
+      "description": "Created item appears in the paged list",
+      "pass": false,
+      "detail": "id="
+    }
+  ]
+}

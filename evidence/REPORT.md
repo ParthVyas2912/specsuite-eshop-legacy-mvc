@@ -118,7 +118,7 @@ Weak:
 6. Generation guidance: a `required` rule without a mechanical `check` crashes the engine (`generation-profile.ts:299` sets `unavailableReason:'prerequisite'` on a check that `state-schema.ts:196-199` forbids from passing).
 7. **Fidelity:** invents seed data although the spec carries the legacy seed; ignores the captured `api/{controller}/{id}` template and uses `/webapi`; routes a controller the legacy app never routed.
 8. **Speed:** about 60 owner turns in 9.5 h for a ~30-file app.
-9. Delivery package embeds the container's NuGet HTTP cache (`runtime-home/.../http-cache/...$ps:_api.nuget.org...`). Those paths contain `:`, so **the `specsuite-run` branch cannot be checked out on Windows**. Main excludes them.
+9. Delivery package embeds the container's NuGet HTTP cache (`runtime-home/.../http-cache/...$ps:_api.nuget.org...`). Those paths contain `:`, and other package paths exceed MAX_PATH, so **the `specsuite-run` branch cannot be checked out on Windows**. Main excludes the cache and flattens the rest.
 
 ## Reproduce
 
@@ -129,8 +129,8 @@ Weak:
 ## Evidence index
 
 - `evidence/legacy/`: legacy build/run/probe (23/23).
-- `evidence/modern/`: modern build/test/run/probe summaries (local and CI).
+- `evidence/modern/`: modern build/test/run/probe summaries. `*.local.json` are from my laptop; `ci/` is from GitHub Actions run 41239949155 (ubuntu, .NET 8), whose result is identical: build 0/0, tests 11/11, probe 7/17.
 - `evidence/specsuite-logs/`: job timeline, SpecForge and SpecSmith logs, configs used.
 - `evidence/specsmith-v5/`: SpecSmith state (plan, closeout, obligations, metrics).
-- `evidence/specsmith-delivery/`: SpecSmith delivery receipts and verification records (`.trx`, build and runtime results).
+- `evidence/specsmith-delivery/`: SpecSmith delivery receipts and verification records (`.trx`, build and runtime results), flattened from the delivery package to stay under Windows MAX_PATH.
 - Git tag `specsmith-attempt3-partial`: earlier partial attempt, kept for comparison.
