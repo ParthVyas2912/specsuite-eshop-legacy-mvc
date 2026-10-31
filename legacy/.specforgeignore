@@ -1,0 +1,7 @@
+# SpecForge project ignore (customer-supplied analysis scope, gitignore syntax).
+# Classic ASP.NET MVC 5 keeps vendored front-end libraries in Scripts/ and Content/
+# (jQuery, Bootstrap, Popper, Modernizr, Respond). They are third-party code, not
+# application behaviour, so they are excluded from the specification.
+Scripts/
+Content/bootstrap*
+fonts/

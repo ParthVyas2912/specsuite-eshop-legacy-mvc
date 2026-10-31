@@ -53,7 +53,7 @@ publish() {
   fi
   [ -d "$WORK/delivery" ] && mirror "$WORK/delivery" evidence/specsmith-delivery 'bin' 'obj' 'node_modules'
   for f in "$WORK"/logs/*.log; do tail -c 4000000 "$f" > "evidence/specsuite-logs/$(basename "$f")"; done
-  for p in spec modernized evidence; do [ -e "$p" ] && git add -A "$p" >/dev/null 2>&1; done
+  for p in spec modernized evidence; do [ -e "$p" ] && git add -A -f "$p" >/dev/null 2>&1; done
   if ! git diff --cached --quiet; then
     git commit -qm "$msg" && git push -q origin "HEAD:$BRANCH" && log "pushed: $msg" || log "push failed: $msg"
   fi
@@ -69,7 +69,7 @@ if [[ "$STAGES" == *forge* ]]; then
   cd /app/specforge
   START=$(date +%s)
   node --import "$LOADER_FORGE" src/index.ts analyze "$REPO_DIR/legacy" -o "$WORK/spec" -v \
-    --journey-model behavior --journey-synthesis semantic \
+    --journey-model behavior --journey-synthesis semantic --concurrency "${FORGE_CONCURRENCY:-4}" \
     --llm-provider azure-openai --llm-model "${SPECFORGE_LLM_MODEL:-gpt-5.4}" > "$WORK/logs/specforge.log" 2>&1
   RC=$?
   log "SpecForge analyze exit=$RC seconds=$(( $(date +%s) - START ))"

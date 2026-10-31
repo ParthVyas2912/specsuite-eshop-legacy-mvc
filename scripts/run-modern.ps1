@@ -1,0 +1,62 @@
+#requires -Version 7
+# Builds, tests, runs and probes the SpecSuite-generated app in modernized/.
+# Nothing in modernized/ is edited; this only discovers and executes it.
+param([string]$Root = "$PSScriptRoot/../modernized", [string]$Evidence = "$PSScriptRoot/../evidence/modern", [int]$Port = 5080)
+$ErrorActionPreference = 'Continue'
+New-Item -ItemType Directory -Force $Evidence | Out-Null
+$Root = (Resolve-Path $Root).Path
+$summary = [ordered]@{ root = $Root }
+
+$entry = Get-ChildItem $Root -Recurse -Include *.sln, *.slnx -File | Where-Object FullName -notmatch '[\\/](bin|obj)[\\/]' | Sort-Object { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1
+if (-not $entry) { $entry = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Sort-Object { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1 }
+$summary.buildEntry = $entry.FullName.Substring($Root.Length)
+Write-Host "Build entry: $($entry.FullName)"
+
+dotnet build $entry.FullName -c Release -nologo 2>&1 | Tee-Object (Join-Path $Evidence 'modern-build.log')
+$summary.buildExit = $LASTEXITCODE
+$log = Get-Content (Join-Path $Evidence 'modern-build.log') -Raw
+$summary.buildWarnings = ([regex]::Match($log, '(\d+) Warning\(s\)')).Groups[1].Value
+$summary.buildErrors = ([regex]::Match($log, '(\d+) Error\(s\)')).Groups[1].Value
+
+$testProjects = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Where-Object { (Get-Content $_.FullName -Raw) -match 'Microsoft\.NET\.Test\.Sdk|xunit|nunit|MSTest' }
+$summary.testProjects = @($testProjects | ForEach-Object { $_.FullName.Substring($Root.Length) })
+if ($testProjects) {
+  dotnet test $entry.FullName -c Release --no-build --logger "trx;LogFileName=tests.trx" --results-directory (Join-Path $Evidence 'tests') 2>&1 | Tee-Object (Join-Path $Evidence 'modern-test.log')
+  $summary.testExit = $LASTEXITCODE
+  $tlog = Get-Content (Join-Path $Evidence 'modern-test.log') -Raw
+  $m = [regex]::Matches($tlog, '(Passed|Failed)!\s+-\s+Failed:\s+(\d+),\s+Passed:\s+(\d+),\s+Skipped:\s+(\d+),\s+Total:\s+(\d+)')
+  $summary.testsFailed = ($m | ForEach-Object { [int]$_.Groups[2].Value } | Measure-Object -Sum).Sum
+  $summary.testsPassed = ($m | ForEach-Object { [int]$_.Groups[3].Value } | Measure-Object -Sum).Sum
+}
+
+$web = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Where-Object { (Get-Content $_.FullName -Raw) -match 'Sdk="Microsoft\.NET\.Sdk\.Web"' } | Select-Object -First 1
+$summary.webProject = if ($web) { $web.FullName.Substring($Root.Length) } else { $null }
+if ($web -and $summary.buildExit -eq 0) {
+  $env:ASPNETCORE_URLS = "http://localhost:$Port"; $env:ASPNETCORE_ENVIRONMENT = 'Development'; $env:DOTNET_ENVIRONMENT = 'Development'
+  $out = Join-Path $Evidence 'modern-run.log'
+  $proc = Start-Process dotnet -ArgumentList 'run', '--project', $web.FullName, '-c', 'Release', '--no-build', '--urls', "http://localhost:$Port" `
+    -WorkingDirectory $web.DirectoryName -RedirectStandardOutput $out -RedirectStandardError "$out.err" -PassThru
+  $ok = $false
+  for ($i = 0; $i -lt 40 -and -not $ok; $i++) {
+    Start-Sleep 3
+    if ($proc.HasExited) { break }
+    try { $r = Invoke-WebRequest "http://localhost:$Port/" -SkipHttpErrorCheck -TimeoutSec 30; $ok = $r.StatusCode -lt 500; Write-Host "warm-up $i -> $($r.StatusCode)" } catch { }
+  }
+  $summary.started = $ok
+  if ($ok) {
+    (Invoke-WebRequest "http://localhost:$Port/" -SkipHttpErrorCheck).Content | Set-Content (Join-Path $Evidence 'modern-home.html')
+    & "$PSScriptRoot/../tests/behavior-probe.ps1" -BaseUrl "http://localhost:$Port" -Label modern -Out (Join-Path $Evidence 'modern-probe.json')
+    $probe = Get-Content (Join-Path $Evidence 'modern-probe.json') | ConvertFrom-Json
+    $summary.probePassed = $probe.passed; $summary.probeTotal = $probe.total
+  } else { Get-Content $out -Tail 80; Get-Content "$out.err" -Tail 80 }
+  if (-not $proc.HasExited) { Stop-Process -Id $proc.Id -Force }
+}
+$summary | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $Evidence 'modern-summary.json')
+$summary | ConvertTo-Json -Depth 4
+if ($env:GITHUB_STEP_SUMMARY) {
+  "## Modernized app`n``````json`n$($summary | ConvertTo-Json -Depth 4)`n``````" | Out-File -Append $env:GITHUB_STEP_SUMMARY
+  if (Test-Path (Join-Path $Evidence 'modern-probe.json')) {
+    (Get-Content (Join-Path $Evidence 'modern-probe.json') | ConvertFrom-Json).cases | ForEach-Object { "- $(if($_.pass){'✅'}else{'❌'}) ``$($_.id)`` $($_.description) ($($_.detail))" } | Out-File -Append $env:GITHUB_STEP_SUMMARY
+  }
+}
+if ($summary.buildExit -ne 0) { exit 1 }
