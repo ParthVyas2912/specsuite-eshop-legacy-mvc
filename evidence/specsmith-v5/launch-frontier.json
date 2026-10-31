@@ -2,7 +2,7 @@
   "version": 1,
   "authority": "execution-prerequisites-not-behavior-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "applicationHash": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
   "runtimeHash": "7fa1cbd92e32d7a0b822400d6812da6cab17436c57958e99421a9cc9802a0acc",
   "policyHash": null,
   "items": [
@@ -15,54 +15,8 @@
       },
       "requirementIds": [],
       "policyRef": "inferred target runtime",
-      "state": "passed",
-      "detail": "GET /health: expected 200; observed 200. Operator/runtime execution prerequisite only; no normative requirement was invented.",
-      "observation": {
-        "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
-        "current": true,
-        "check": {
-          "id": "runtime",
-          "kind": "runtime",
-          "state": "passed",
-          "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":null}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*) FROM \\\"sqlite_master\\\" WHERE \\\"type\\\" = 'table' AND \\\"rootpage\\\" IS NOT NULL;\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {6ffe089f-654d-4b27-8912-055fa78a3da4} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:45171\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-erU4mi/specforge-http-bp6OK0/application/src/eShopModernized\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":60,\"elapsedMs\":1681,\"budgetMs\":30000,\"response\":{\"status\":200,\"contentType\":null},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
-          "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-iklOAB/e8f0ffd7-856b-4421-9b48-19fddca434b9/runtime-result.json",
-          "evidenceHash": "a7c94561dd45640a843c5aaf26f61c95448724bc0bcc585edb0ed948a7eaffe2",
-          "startup": {
-            "version": 1,
-            "kind": "ready",
-            "expected": {
-              "method": "GET",
-              "path": "/health",
-              "status": 200
-            },
-            "attempts": 60,
-            "elapsedMs": 1681,
-            "budgetMs": 30000,
-            "response": {
-              "status": 200,
-              "contentType": null
-            },
-            "connection": {
-              "kind": "connection-failed",
-              "detail": "fetch failed",
-              "code": "ECONNREFUSED"
-            },
-            "process": {
-              "state": "running",
-              "exitCode": null,
-              "signal": null
-            },
-            "cleanShutdown": true
-          },
-          "runtimePaths": [
-            {
-              "path": "/health",
-              "status": 200,
-              "contentType": null
-            }
-          ]
-        }
-      }
+      "state": "unmeasured",
+      "detail": "GET /health: expected 200; not measured. Operator/runtime execution prerequisite only; no normative requirement was invented."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "strategy": "functional-first",
   "stage": "construction",
-  "remainingImplementation": 15,
+  "remainingImplementation": 13,
   "deferredDiscrepancies": 0,
   "authority": "work-order-not-implementation-or-release-proof",
   "rule": "Build complete capabilities first; retain all discrepancies. Working code/claims do not waive required workflow evidence, protected tests or final parity.",

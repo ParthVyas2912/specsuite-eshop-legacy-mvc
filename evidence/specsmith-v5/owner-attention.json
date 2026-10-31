@@ -3,18 +3,16 @@
   "authority": "owner-attention-not-scope-reduction-or-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "acceptedApplicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
-  "workingApplicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "workingApplicationHash": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
-  "bindingsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "bindingsHash": "85b5ee348bad0cd810a15226cec57fbdfb727afe0db4f56039d78bc6ae0a201b",
   "runtimeHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-  "missionRevision": "d8f8a18942fda3131fd9a2361510799bc9c725125ee26381147ccb67eec30288",
+  "missionRevision": "6aa9437f0909969c7b421c77c14a29dc59c9338e5a9b55a961eb415c81db4397",
   "requirements": [
     "req-0bdb0d8c24d5ca25b886f404",
-    "req-618d062a78776e490469d44a",
     "req-78a31f9f11dae81dff7ce131",
     "req-8fd2eced042610d464379185",
-    "req-c21987b0ee71b89ef88757be",
-    "req-f185e2769d59ac2e5980f89e"
+    "req-c21987b0ee71b89ef88757be"
   ],
   "parentRequirements": [
     "req-0bdb0d8c24d5ca25b886f404",
@@ -51,10 +49,10 @@
     "req-f185e2769d59ac2e5980f89e"
   ],
   "delegatedJobs": [],
-  "expected": "Catalog domain models, DbContext mappings, and pagination helpers exist with source-compatible brand/type/item schema and generated ids.",
+  "expected": "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
   "ownerFiles": null,
   "causalFailures": [],
   "completeParent": "read_mission; .specsmith/v5/outcome-work.json; .specsmith/v5/spec/index.json",
   "rule": "Active attention narrows supplied context, not file ownership, whole-parent obligations, native preservation, spending or completion.",
-  "identity": "ed6561f9fb49f0ff97f618a91f526a6cfe0640432b56bc6d23e2182c9ada3d17"
+  "identity": "233358249424003020a44eaa4307b7d75b8615b37e42b5bc2faeef110a8c8a5e"
 }

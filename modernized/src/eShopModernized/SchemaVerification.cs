@@ -1,3 +1,4 @@
+using eShopModernized.Models;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 
@@ -64,6 +65,17 @@ public static class SchemaVerification
             {
                 throw new InvalidOperationException($"Required table '{requiredTable}' was not created.");
             }
+        }
+
+        if (new CatalogItem().PictureFileName != CatalogItem.DefaultPictureName)
+        {
+            throw new InvalidOperationException("CatalogItem default picture filename did not match the source contract.");
+        }
+
+        var paginated = new PaginatedItemsViewModel<CatalogItem>(2, 5, 11, []);
+        if (paginated.ActualPage != 2 || paginated.ItemsPerPage != 5 || paginated.TotalItems != 11 || paginated.TotalPages != 3)
+        {
+            throw new InvalidOperationException("PaginatedItemsViewModel paging metadata did not match the source constructor behavior.");
         }
     }
 }

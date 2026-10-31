@@ -10,11 +10,7 @@ builder.Services.AddScoped<ICatalogItemIdGenerator, CatalogItemIdGenerator>();
 
 var app = builder.Build();
 
-using (var scope = app.Services.CreateScope())
-{
-    var dbContext = scope.ServiceProvider.GetRequiredService<CatalogDbContext>();
-    dbContext.Database.EnsureCreated();
-}
+await CatalogSeedData.SeedAsync(app.Services, app.Configuration, app.Environment);
 
 if (!app.Environment.IsDevelopment())
 {

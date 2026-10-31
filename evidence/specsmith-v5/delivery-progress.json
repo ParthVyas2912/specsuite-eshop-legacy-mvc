@@ -23,7 +23,6 @@
     "checks": []
   },
   "nextWork": [
-    "Catalog domain models, DbContext mappings, and pagination helpers exist with source-compatible brand/type/item schema and generated ids.",
     "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
     "Running MVC catalog skeleton with list/details/create/edit/delete UI flow wired through the catalog service and persisted data.",
     "Picture delivery and API endpoints match source semantics for hello JSON, brands retrieval/detail/demo delete, and binary brand export.",
