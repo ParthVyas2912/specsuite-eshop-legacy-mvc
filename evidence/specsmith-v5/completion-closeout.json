@@ -148,9 +148,9 @@
   "missingReviews": [],
   "envelope": {
     "ownerSendAllowed": true,
-    "candidateRemaining": 52,
-    "remainingMs": 28096848,
+    "candidateRemaining": 50,
+    "remainingMs": 26893199,
     "reviewOnly": false
   },
-  "identity": "65d9a5653f4a2b87b5e5d5e4843fe6202cdfd5de0addebfa3fb70361391418b7"
+  "identity": "75087a18fcca9fa009fd6cd8efca04a32a2e74113fe83849f5dbcb10ed580ce3"
 }
