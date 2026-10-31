@@ -1,0 +1,37 @@
+name: legacy - build, run and probe (ASP.NET MVC 5 / .NET Framework 4.7.2)
+
+on:
+  push:
+    paths: ['legacy/**', 'tests/**', 'scripts/run-legacy.ps1', '.github/workflows/legacy.yml']
+  workflow_dispatch:
+
+jobs:
+  legacy:
+    runs-on: windows-2022
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: microsoft/setup-msbuild@v2
+      - uses: nuget/setup-nuget@v2
+
+      - name: Restore (packages.config)
+        run: nuget restore legacy/eShopLegacyMVC.sln -NonInteractive
+
+      - name: Build + publish (MSBuild, Release)
+        run: >
+          msbuild legacy/eShopLegacyMVC.sln /m /nologo /v:minimal
+          /p:Configuration=Release /p:DeployOnBuild=true /p:WebPublishMethod=FileSystem
+          /p:PublishUrl=${{ github.workspace }}\publish\legacy /p:DeleteExistingFiles=true
+          /flp:logfile=${{ github.workspace }}\evidence\legacy-build.log;verbosity=normal
+
+      - name: Run on IIS Express + SQL Server LocalDB and probe behaviour
+        shell: pwsh
+        run: ./scripts/run-legacy.ps1 -SiteDir "${{ github.workspace }}\publish\legacy" -Evidence "${{ github.workspace }}\evidence"
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: legacy-evidence
+          path: evidence/
