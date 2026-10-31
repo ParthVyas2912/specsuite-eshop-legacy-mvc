@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "id": "75293ca8-3d4d-41fb-ae7b-9a203f0f4d37",
+  "id": "50e67a62-413a-4e47-9fd2-9c34f4e227ae",
   "application": "/data/specsuite/eshop-legacy-mvc-run/out",
-  "root": "/data/specsuite/eshop-legacy-mvc-run/out.v5-prepared-RcSjni",
+  "root": "/data/specsuite/eshop-legacy-mvc-run/out.v5-prepared-EqNj0h",
   "revision": "b78456b6b7b85f6a207808fdef89737fd3e0d47db5600b66ce697c5c08bfcb2e",
   "directories": [
     "src/eShopModernized/bin",
