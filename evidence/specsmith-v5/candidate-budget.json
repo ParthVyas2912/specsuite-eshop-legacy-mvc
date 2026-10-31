@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "runId": "v5-0892abfd-63c2-46bc-88e5-f94c563a6bf7",
+  "runId": "v5-6785765f-0710-4722-b096-40acddd6932c",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "maximum": 60,
   "basis": "required-obligations",
   "policy": "shared-owner-capability",
   "requirementCount": 15,
-  "ownerReservations": 1,
+  "ownerReservations": 2,
   "capabilityReservations": 0,
-  "spent": 1,
-  "remaining": 59
+  "spent": 2,
+  "remaining": 58
 }
