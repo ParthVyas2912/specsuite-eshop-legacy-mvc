@@ -1,7 +1,6 @@
 {
   "version": 1,
   "pipeline": "v5",
-  "recoveryPolicyVersion": 2,
   "runId": "v5-0892abfd-63c2-46bc-88e5-f94c563a6bf7",
   "input": {
     "version": 1,
@@ -387,208 +386,27 @@
     ]
   },
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
+  "controllerFault": {
+    "path": "controller-faults/c0efd58e90087b9a67d799fa2687676fcebff04e190b9f2c79af953efa0e0752.json",
+    "sha256": "c0efd58e90087b9a67d799fa2687676fcebff04e190b9f2c79af953efa0e0752",
+    "engineFingerprint": "c09b3f11da294e49c9341c2837a11c38b7f10600e7bebdb4cd11d5589e498a8d",
+    "faultKey": "5413103cc90bd21f7e7de1df3642660fb7cf3021f939b599501e6ee2c56d9b8b"
+  },
+  "recoveryPolicyVersion": 2,
   "status": "failed",
   "acceptedRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
   "bindings": [],
+  "testProvenance": {
+    "path": "test-provenance/99ed39c2daa22da7d846a50f1084e1791b1b55a7a4ea846e5996209bafec7f5a.json",
+    "sha256": "954aecdc3de5770c50ca35810b264d81a97e2dc3dc646a3302f93b9b73dbcbb9"
+  },
   "implementedRequirements": [],
-  "attempts": [
-    {
-      "id": "da8a7fd0-f962-4a21-8c84-ee3777dad922",
-      "runId": "v5-0892abfd-63c2-46bc-88e5-f94c563a6bf7",
-      "inputHash": "c0aa6ad7766432ffc3e687d03c062b0c34a0bc253770b66c46b1a42a0ab11f76",
-      "strategy": "implement",
-      "outcome": "failed",
-      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-      "afterRevision": "01af6f6bdc06f281d9e84c92567cafb762c06e636799c17a54afd7b118649e76",
-      "files": [],
-      "tokensUsed": 1636464,
-      "detail": "spawn ps ENOENT",
-      "at": "2026-10-31T05:18:32.590Z",
-      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-      "completionReviewContext": {
-        "path": "completion-review-contexts/e73a5c19fbd3c5c2d2ad9c323ddb5dc24be4a1d8554b8e64fe108ef1ec59d56c.json",
-        "sha256": "f8f7c9d0b9393875cc84d33e3fae45ce4a28b9658c8644265ae520d9a433454f"
-      },
-      "sessionId": "484ff4ae-3f6a-4999-b0ad-04d1b50a29d7",
-      "contextReset": true,
-      "stopReason": "completed",
-      "execution": {
-        "version": 1,
-        "completed": true,
-        "elapsedMs": 926134,
-        "toolWallMs": 308911,
-        "outsideToolsMs": 617223,
-        "modelRequests": 36,
-        "tools": [
-          {
-            "name": "implementation_plan",
-            "calls": 12,
-            "failures": 10,
-            "durationMs": 3833
-          },
-          {
-            "name": "list_files",
-            "calls": 3,
-            "failures": 0,
-            "durationMs": 217
-          },
-          {
-            "name": "read_file",
-            "calls": 4,
-            "failures": 0,
-            "durationMs": 161
-          },
-          {
-            "name": "read_input_artifact",
-            "calls": 5,
-            "failures": 2,
-            "durationMs": 504
-          },
-          {
-            "name": "read_spec_entity",
-            "calls": 5,
-            "failures": 0,
-            "durationMs": 979
-          },
-          {
-            "name": "read_target_contract",
-            "calls": 1,
-            "failures": 0,
-            "durationMs": 2100
-          },
-          {
-            "name": "read_work_context",
-            "calls": 6,
-            "failures": 3,
-            "durationMs": 1385
-          },
-          {
-            "name": "run_command",
-            "calls": 2,
-            "failures": 0,
-            "durationMs": 57615
-          },
-          {
-            "name": "search_files",
-            "calls": 3,
-            "failures": 1,
-            "durationMs": 217
-          },
-          {
-            "name": "search_spec",
-            "calls": 4,
-            "failures": 0,
-            "durationMs": 560
-          },
-          {
-            "name": "submit_owner_delta",
-            "calls": 1,
-            "failures": 1,
-            "durationMs": 13925
-          },
-          {
-            "name": "submit_owner_proposal",
-            "calls": 3,
-            "failures": 2,
-            "durationMs": 56121
-          },
-          {
-            "name": "write_file",
-            "calls": 12,
-            "failures": 0,
-            "durationMs": 171299
-          }
-        ]
-      },
-      "shardId": "mission-78a905bec9de7c93633e",
-      "goalRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
-      "workRequirements": [
-        "req-0bdb0d8c24d5ca25b886f404",
-        "req-136299d3794e630bfd6ea8d7",
-        "req-2f1b83edce0cab5f38185c6f",
-        "req-365fdd71e56af32b239f575f",
-        "req-618d062a78776e490469d44a",
-        "req-6d6fac0a3243119213426832",
-        "req-78a31f9f11dae81dff7ce131",
-        "req-84bf4dc8dcdbecff891c7546",
-        "req-8d8c7eb7bf662eeabb208d87",
-        "req-8fd2eced042610d464379185",
-        "req-9ec1015bfcbe109261de58ed",
-        "req-a6d4ac51fae89d759c4231b5",
-        "req-c21987b0ee71b89ef88757be",
-        "req-de783aa39ab0746cba749774",
-        "req-f185e2769d59ac2e5980f89e"
-      ],
-      "workObjectives": {
-        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
-        "req-136299d3794e630bfd6ea8d7": "a6a3b81824ce4a99edf9795aad57ce45300330ee5528bf62c8b60d326f228bb6",
-        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
-        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
-        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
-        "req-6d6fac0a3243119213426832": "ace233c9953021095ef7a9ccbc5516b9b84023e6b10d847749310bdb51dc2bce",
-        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
-        "req-84bf4dc8dcdbecff891c7546": "3b884df7a2bb82b691bdacf38bcc7aaf5e4a3e90d4c4ffa81893da87de449bb5",
-        "req-8d8c7eb7bf662eeabb208d87": "c47ba5af3447f3d48fb761a6dd8ec10f0191729640603f81a03a60b46854e924",
-        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
-        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
-        "req-a6d4ac51fae89d759c4231b5": "778afab47a20af96f411ebdf92142074a7bca0f879f15a83f89a5784a898f685",
-        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
-        "req-de783aa39ab0746cba749774": "1ee7cf02b4287419a74949a71a3b158ec1cbb2a8fb7caeda3acf8a8ee3edc24f",
-        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
-      }
-    }
-  ],
   "needs": [
     {
       "kind": "fixture",
       "detail": "Controller evaluation halted; resolver: engine; fault 5413103cc90bd21f7e7de1df3642660fb7cf3021f939b599501e6ee2c56d9b8b. spawn ps ENOENT No further automatic application-writing attempt is eligible without changed-engine, even if the draft changes."
     }
   ],
-  "totalTokensUsed": 1636464,
-  "startedAt": "2026-10-31T05:01:27.143Z",
-  "updatedAt": "2026-10-31T05:18:36.245Z",
-  "workPriorities": [],
-  "claimReviewCandidates": {},
-  "testProvenance": {
-    "path": "test-provenance/99ed39c2daa22da7d846a50f1084e1791b1b55a7a4ea846e5996209bafec7f5a.json",
-    "sha256": "954aecdc3de5770c50ca35810b264d81a97e2dc3dc646a3302f93b9b73dbcbb9"
-  },
-  "executionStrategy": "functional-first",
-  "completionPolicy": {
-    "version": 1,
-    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "firstAttempt": 0,
-    "lastAdvanceAttempt": 0,
-    "lastAdvanceTokens": 0,
-    "knownClaims": [],
-    "knownVerified": [],
-    "bootstrapObserved": false,
-    "missingHistory": [],
-    "knownMilestones": [],
-    "milestoneContextHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "milestoneObservationCursor": 0,
-    "knownConstructionUnits": [],
-    "knownFunctionalOutcomes": [],
-    "knownConstructionDemonstrations": [],
-    "knownUnitRequirements": []
-  },
   "functionalRequirements": [],
   "workPlan": {
     "version": 1,
@@ -642,6 +460,27 @@
       "buildPassed": false,
       "localTestsPassed": 0
     }
+  },
+  "workPriorities": [],
+  "executionStrategy": "functional-first",
+  "claimReviewCandidates": {},
+  "completionPolicy": {
+    "version": 1,
+    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+    "firstAttempt": 0,
+    "lastAdvanceAttempt": 0,
+    "lastAdvanceTokens": 0,
+    "knownClaims": [],
+    "knownVerified": [],
+    "bootstrapObserved": false,
+    "missingHistory": [],
+    "knownMilestones": [],
+    "knownFunctionalOutcomes": [],
+    "knownConstructionDemonstrations": [],
+    "knownUnitRequirements": [],
+    "knownConstructionUnits": [],
+    "milestoneContextHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "milestoneObservationCursor": 0
   },
   "mission": {
     "version": 1,
@@ -755,10 +594,10 @@
         "req-f185e2769d59ac2e5980f89e"
       ],
       "detail": "spawn ps ENOENT",
-      "proposalPath": "proposals/da8a7fd0-f962-4a21-8c84-ee3777dad922.json",
-      "proposalHash": "6516839d984dbe4a78c6862c677ee8098a3e64d4c9cccf013d342b1cfd7b6717",
       "evidencePath": "candidate-evidence/da8a7fd0-f962-4a21-8c84-ee3777dad922.json",
-      "evidenceHash": "7cdc4cfcb4dc251c929d69d50a97f7fab68dd9dd08e6ca56efccb7dfac078eb8"
+      "evidenceHash": "7cdc4cfcb4dc251c929d69d50a97f7fab68dd9dd08e6ca56efccb7dfac078eb8",
+      "proposalPath": "proposals/da8a7fd0-f962-4a21-8c84-ee3777dad922.json",
+      "proposalHash": "6516839d984dbe4a78c6862c677ee8098a3e64d4c9cccf013d342b1cfd7b6717"
     }
   ],
   "workingDraft": {
@@ -767,10 +606,171 @@
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
     "goalId": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821"
   },
-  "controllerFault": {
-    "path": "controller-faults/c0efd58e90087b9a67d799fa2687676fcebff04e190b9f2c79af953efa0e0752.json",
-    "sha256": "c0efd58e90087b9a67d799fa2687676fcebff04e190b9f2c79af953efa0e0752",
-    "faultKey": "5413103cc90bd21f7e7de1df3642660fb7cf3021f939b599501e6ee2c56d9b8b",
-    "engineFingerprint": "c09b3f11da294e49c9341c2837a11c38b7f10600e7bebdb4cd11d5589e498a8d"
-  }
+  "totalTokensUsed": 1636464,
+  "startedAt": "2026-10-31T05:01:27.143Z",
+  "updatedAt": "2026-10-31T05:35:58.623Z",
+  "attempts": [
+    {
+      "id": "da8a7fd0-f962-4a21-8c84-ee3777dad922",
+      "inputHash": "c0aa6ad7766432ffc3e687d03c062b0c34a0bc253770b66c46b1a42a0ab11f76",
+      "beforeRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+      "runId": "v5-0892abfd-63c2-46bc-88e5-f94c563a6bf7",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/e73a5c19fbd3c5c2d2ad9c323ddb5dc24be4a1d8554b8e64fe108ef1ec59d56c.json",
+        "sha256": "f8f7c9d0b9393875cc84d33e3fae45ce4a28b9658c8644265ae520d9a433454f"
+      },
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-136299d3794e630bfd6ea8d7": "a6a3b81824ce4a99edf9795aad57ce45300330ee5528bf62c8b60d326f228bb6",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-6d6fac0a3243119213426832": "ace233c9953021095ef7a9ccbc5516b9b84023e6b10d847749310bdb51dc2bce",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-84bf4dc8dcdbecff891c7546": "3b884df7a2bb82b691bdacf38bcc7aaf5e4a3e90d4c4ffa81893da87de449bb5",
+        "req-8d8c7eb7bf662eeabb208d87": "c47ba5af3447f3d48fb761a6dd8ec10f0191729640603f81a03a60b46854e924",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-a6d4ac51fae89d759c4231b5": "778afab47a20af96f411ebdf92142074a7bca0f879f15a83f89a5784a898f685",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-de783aa39ab0746cba749774": "1ee7cf02b4287419a74949a71a3b158ec1cbb2a8fb7caeda3acf8a8ee3edc24f",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      },
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "sessionId": "484ff4ae-3f6a-4999-b0ad-04d1b50a29d7",
+      "contextReset": true,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 926134,
+        "toolWallMs": 308911,
+        "outsideToolsMs": 617223,
+        "modelRequests": 36,
+        "tools": [
+          {
+            "name": "implementation_plan",
+            "calls": 12,
+            "failures": 10,
+            "durationMs": 3833
+          },
+          {
+            "name": "list_files",
+            "calls": 3,
+            "failures": 0,
+            "durationMs": 217
+          },
+          {
+            "name": "read_file",
+            "calls": 4,
+            "failures": 0,
+            "durationMs": 161
+          },
+          {
+            "name": "read_input_artifact",
+            "calls": 5,
+            "failures": 2,
+            "durationMs": 504
+          },
+          {
+            "name": "read_spec_entity",
+            "calls": 5,
+            "failures": 0,
+            "durationMs": 979
+          },
+          {
+            "name": "read_target_contract",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 2100
+          },
+          {
+            "name": "read_work_context",
+            "calls": 6,
+            "failures": 3,
+            "durationMs": 1385
+          },
+          {
+            "name": "run_command",
+            "calls": 2,
+            "failures": 0,
+            "durationMs": 57615
+          },
+          {
+            "name": "search_files",
+            "calls": 3,
+            "failures": 1,
+            "durationMs": 217
+          },
+          {
+            "name": "search_spec",
+            "calls": 4,
+            "failures": 0,
+            "durationMs": 560
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 13925
+          },
+          {
+            "name": "submit_owner_proposal",
+            "calls": 3,
+            "failures": 2,
+            "durationMs": 56121
+          },
+          {
+            "name": "write_file",
+            "calls": 12,
+            "failures": 0,
+            "durationMs": 171299
+          }
+        ]
+      },
+      "strategy": "implement",
+      "outcome": "failed",
+      "files": [],
+      "tokensUsed": 1636464,
+      "detail": "spawn ps ENOENT",
+      "at": "2026-10-31T05:18:32.590Z",
+      "afterRevision": "01af6f6bdc06f281d9e84c92567cafb762c06e636799c17a54afd7b118649e76",
+      "shardId": "mission-78a905bec9de7c93633e"
+    }
+  ]
 }
