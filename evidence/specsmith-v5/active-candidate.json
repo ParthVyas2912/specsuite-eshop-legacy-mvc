@@ -1,9 +1,12 @@
 {
   "version": 1,
-  "id": "6a2aa6e8-3cb5-42ae-ab91-be48793e2696",
+  "id": "13df81e4-fa05-4757-abc7-6e7260b4f551",
   "mode": "construction",
   "status": "prepared",
-  "before": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "protectedTests": [],
-  "startedAt": "2026-10-31T11:11:33.077Z"
+  "before": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+  "protectedTests": [
+    "tests/eShopModernized.Tests/CatalogFlowTests.cs",
+    "tests/eShopModernized.Tests/eShopModernized.Tests.csproj"
+  ],
+  "startedAt": "2026-10-31T11:29:49.750Z"
 }

@@ -2,22 +2,22 @@
   "version": 1,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "startedAt": "2026-10-31T10:58:40.467Z",
-  "updatedAt": "2026-10-31T11:27:10.532Z",
-  "elapsedMs": 1710065,
+  "updatedAt": "2026-10-31T11:30:11.203Z",
+  "elapsedMs": 1890736,
   "stages": {
     "source-characterization": {
-      "calls": 4,
-      "elapsedMs": 11,
+      "calls": 5,
+      "elapsedMs": 16,
       "failed": 0
     },
     "target-context": {
-      "calls": 3,
+      "calls": 4,
       "elapsedMs": 2,
       "failed": 0
     },
     "context-assembly": {
-      "calls": 3,
-      "elapsedMs": 16463,
+      "calls": 4,
+      "elapsedMs": 24265,
       "failed": 0
     },
     "construction-owner": {
@@ -26,12 +26,12 @@
       "failed": 0
     },
     "scoped-verification": {
-      "calls": 3,
-      "elapsedMs": 139669,
+      "calls": 4,
+      "elapsedMs": 286347,
       "failed": 0
     }
   },
-  "otherPipelineMs": 57379,
+  "otherPipelineMs": 83565,
   "owner": {
     "modelRequests": 108,
     "unreportedModelRequestSpans": 0,

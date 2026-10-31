@@ -5,13 +5,13 @@
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
-  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "acceptedRevision": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+  "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+  "acceptedRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
   "requirements": [
     {
       "requirementId": "req-0bdb0d8c24d5ca25b886f404",
       "title": "postconditions",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -29,7 +29,7 @@
     {
       "requirementId": "req-2f1b83edce0cab5f38185c6f",
       "title": "POST /",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -38,7 +38,7 @@
     {
       "requirementId": "req-365fdd71e56af32b239f575f",
       "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -47,7 +47,7 @@
     {
       "requirementId": "req-618d062a78776e490469d44a",
       "title": "CatalogBrand",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -65,7 +65,7 @@
     {
       "requirementId": "req-78a31f9f11dae81dff7ce131",
       "title": "CatalogItem",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -92,7 +92,7 @@
     {
       "requirementId": "req-8fd2eced042610d464379185",
       "title": "invariants",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -101,7 +101,7 @@
     {
       "requirementId": "req-9ec1015bfcbe109261de58ed",
       "title": "POST /",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -119,7 +119,7 @@
     {
       "requirementId": "req-c21987b0ee71b89ef88757be",
       "title": "preconditions",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -137,7 +137,7 @@
     {
       "requirementId": "req-f185e2769d59ac2e5980f89e",
       "title": "CatalogType",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -148,9 +148,9 @@
   "missingReviews": [],
   "envelope": {
     "ownerSendAllowed": true,
-    "candidateRemaining": 58,
-    "remainingMs": 35226773,
+    "candidateRemaining": 57,
+    "remainingMs": 34126948,
     "reviewOnly": false
   },
-  "identity": "98ed01e7642d36763bd5fcf004494999ae66ff22b4782c4c0d9d94c268d62823"
+  "identity": "c021626a45c55a3425e8a81ed1d3b168c40f74d86ff34f712dac053ba86dd8e5"
 }

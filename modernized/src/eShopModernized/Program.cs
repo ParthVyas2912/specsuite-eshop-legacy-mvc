@@ -1,13 +1,21 @@
+using System.Data.Common;
 using eShopModernized.Data;
 using eShopModernized.Services;
+using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllersWithViews();
 builder.Services.AddHealthChecks();
-builder.Services.AddDbContext<CatalogContext>(options =>
-    options.UseSqlite($"Data Source={Path.Combine(AppContext.BaseDirectory, "eshopmodernized.db")}"));
+builder.Services.AddSingleton<DbConnection>(_ =>
+{
+    var connection = new SqliteConnection("Data Source=:memory:;Cache=Shared");
+    connection.Open();
+    return connection;
+});
+builder.Services.AddDbContext<CatalogContext>((serviceProvider, options) =>
+    options.UseSqlite(serviceProvider.GetRequiredService<DbConnection>()));
 builder.Services.AddScoped<ICatalogService, CatalogService>();
 builder.Services.AddSingleton<CatalogItemIdGenerator>();
 
