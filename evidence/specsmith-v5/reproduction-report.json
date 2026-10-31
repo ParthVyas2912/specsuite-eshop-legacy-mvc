@@ -2,11 +2,11 @@
   "version": 1,
   "authority": "reproduction-planning-not-acceptance",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "attemptCount": 0,
-  "stateHash": "e24008277d4061ae11a6e361f8a32e0478eb542131f9df8ab3a0c5b60e84478d",
+  "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "attemptCount": 2,
+  "stateHash": "2120be6713077e7f1c645614cbda0fbd35220a339e1323150ae87b35cfd3fa3c",
   "guidance": "Aim for faithful reproduction of the agreed user outcomes, interfaces, state and failure behavior, not identical private code or framework mechanics. Preserve required behavior by default. A discovered incidental difference is a decision candidate, not permission to ignore a failing case. Use the existing revision-bound approved behavior delta for intentional changes and a separately reviewed comparison profile for normalization/tolerance changes. Never infer approval from target output, a high match percentage or this guidance. Missing evidence is unknown, not missing implementation or a passing outcome.",
-  "measured": false,
+  "measured": true,
   "faithfulEvidence": false,
   "assurance": {
     "total": 0,
@@ -24,7 +24,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-136299d3794e630bfd6ea8d7",
@@ -33,7 +33,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-2f1b83edce0cab5f38185c6f",
@@ -42,7 +42,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-365fdd71e56af32b239f575f",
@@ -51,7 +51,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-618d062a78776e490469d44a",
@@ -60,7 +60,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-6d6fac0a3243119213426832",
@@ -69,7 +69,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-78a31f9f11dae81dff7ce131",
@@ -78,7 +78,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-84bf4dc8dcdbecff891c7546",
@@ -87,7 +87,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-8d8c7eb7bf662eeabb208d87",
@@ -96,7 +96,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-8fd2eced042610d464379185",
@@ -105,7 +105,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-9ec1015bfcbe109261de58ed",
@@ -114,7 +114,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-a6d4ac51fae89d759c4231b5",
@@ -123,7 +123,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-c21987b0ee71b89ef88757be",
@@ -132,7 +132,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-de783aa39ab0746cba749774",
@@ -141,7 +141,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     },
     {
       "id": "req-f185e2769d59ac2e5980f89e",
@@ -150,7 +150,7 @@
       "implementation": "unclaimed",
       "evidence": "unverified",
       "basis": "unverified",
-      "detail": "No measurement on this spec/application revision"
+      "detail": "No independent observations of the logical operation are bound to this requirement"
     }
   ],
   "workflows": [
@@ -184,9 +184,17 @@
     }
   ],
   "requiredJourneys": [],
-  "verificationActions": [],
+  "verificationActions": [
+    {
+      "id": "source-reference",
+      "kind": "unavailable-evidence",
+      "state": "unavailable",
+      "detail": "No independently recorded source reference is bundled or configured",
+      "nextAction": "Supply the missing evidence or execution prerequisite; distinguish aggregate verification budget from application request deadlines. Unavailable evidence does not establish a production defect."
+    }
+  ],
   "behavioralProgress": {
-    "sinceAttempt": 0,
+    "sinceAttempt": 2,
     "acceptedSteps": 0,
     "distinctCases": 0,
     "authority": "historical-accepted-improvements-not-current-coverage-or-budget-credit"

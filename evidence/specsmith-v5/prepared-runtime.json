@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "4863cabe-2491-4807-bc45-94c32244eb48",
+  "application": "/data/specsuite/eshop-legacy-mvc-run/out",
+  "root": "/data/specsuite/eshop-legacy-mvc-run/out.v5-prepared-FSPefl",
+  "revision": "a0651c571733e9b4690e1212bc2709e1c5fbb4c04a18d44bcc699f1900b33428",
+  "directories": [
+    "src/eShopModernized/bin",
+    "src/eShopModernized/obj"
+  ],
+  "status": "restored",
+  "runtimeHash": "9520db33418123b1c27f496878b9e1cd24e901eb1d54114bde1228e347787372",
+  "ambientHash": "5b32448b8a18a64378d33fa8efb7075c3376b327563bb97c0c782c6a765e5cba",
+  "artifactsHash": "cc2928d007b0ad1cb4f5bc2a35599cc67f157be332f0dfc3077d0322ea934e9f"
+}

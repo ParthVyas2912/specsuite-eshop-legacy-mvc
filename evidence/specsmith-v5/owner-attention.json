@@ -2,27 +2,18 @@
   "version": 1,
   "authority": "owner-attention-not-scope-reduction-or-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "acceptedApplicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "workingApplicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+  "acceptedApplicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "workingApplicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "bindingsHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "runtimeHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-  "missionRevision": "77cd5ba79c05f553fc522001667bc7ddd83c307fd41f2c0181b870150700bab2",
+  "missionRevision": "d8f8a18942fda3131fd9a2361510799bc9c725125ee26381147ccb67eec30288",
   "requirements": [
     "req-0bdb0d8c24d5ca25b886f404",
-    "req-136299d3794e630bfd6ea8d7",
-    "req-2f1b83edce0cab5f38185c6f",
-    "req-365fdd71e56af32b239f575f",
     "req-618d062a78776e490469d44a",
-    "req-6d6fac0a3243119213426832",
     "req-78a31f9f11dae81dff7ce131",
-    "req-84bf4dc8dcdbecff891c7546",
-    "req-8d8c7eb7bf662eeabb208d87",
     "req-8fd2eced042610d464379185",
-    "req-9ec1015bfcbe109261de58ed",
-    "req-a6d4ac51fae89d759c4231b5",
     "req-c21987b0ee71b89ef88757be",
-    "req-de783aa39ab0746cba749774",
     "req-f185e2769d59ac2e5980f89e"
   ],
   "parentRequirements": [
@@ -60,10 +51,10 @@
     "req-f185e2769d59ac2e5980f89e"
   ],
   "delegatedJobs": [],
-  "expected": "A complete source-grounded target design, not implementation proof",
+  "expected": "Catalog domain models, DbContext mappings, and pagination helpers exist with source-compatible brand/type/item schema and generated ids.",
   "ownerFiles": null,
   "causalFailures": [],
   "completeParent": "read_mission; .specsmith/v5/outcome-work.json; .specsmith/v5/spec/index.json",
   "rule": "Active attention narrows supplied context, not file ownership, whole-parent obligations, native preservation, spending or completion.",
-  "identity": "66a872fec97e3fa795590fbb2f9dffd8db181e12eb5a131a82f0fd233841e036"
+  "identity": "ed6561f9fb49f0ff97f618a91f526a6cfe0640432b56bc6d23e2182c9ada3d17"
 }

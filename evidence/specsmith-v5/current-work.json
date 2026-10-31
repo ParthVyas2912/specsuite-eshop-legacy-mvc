@@ -1,12 +1,195 @@
 {
   "version": 1,
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "basedOnApplication": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "workItems": [],
-  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+  "basedOnApplication": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+  "implementation": {
+    "revision": "8e6e34d9225a8e711a6efb18299185beb111b84e7064472e9484851f583a46b6",
+    "summary": "Build an ASP.NET Core MVC/Razor catalog application that reproduces the legacy catalog browsing/admin flows, picture serving, brand APIs, binary brand export, hello API, and source-backed startup/runtime infrastructure using EF Core with SQLite and seeded local assets.",
+    "activeUnit": "unit-catalog-schema",
+    "sourceCoverage": {
+      "total": 514,
+      "mapped": 514,
+      "unmapped": 0
+    },
+    "units": [
+      {
+        "id": "unit-catalog-schema",
+        "outcome": "Catalog domain models, DbContext mappings, and pagination helpers exist with source-compatible brand/type/item schema and generated ids.",
+        "requirements": [
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [],
+        "checks": [
+          "build:dotnet build",
+          "check:sqlite schema initializes with catalog tables"
+        ],
+        "state": "active"
+      },
+      {
+        "id": "unit-catalog-seeding",
+        "outcome": "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
+        "requirements": [
+          "req-78a31f9f11dae81dff7ce131",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-catalog-schema"
+        ],
+        "checks": [
+          "build:dotnet build",
+          "check:startup creates seeded sqlite catalog data"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-catalog-mvc-flow",
+        "outcome": "Running MVC catalog skeleton with list/details/create/edit/delete UI flow wired through the catalog service and persisted data.",
+        "requirements": [
+          "req-365fdd71e56af32b239f575f",
+          "req-2f1b83edce0cab5f38185c6f",
+          "req-9ec1015bfcbe109261de58ed",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-catalog-schema",
+          "unit-catalog-seeding"
+        ],
+        "checks": [
+          "build:dotnet build",
+          "check:seeded catalog home page renders items",
+          "check:create/edit invalid posts repopulate brand/type lists"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-picture-and-apis",
+        "outcome": "Picture delivery and API endpoints match source semantics for hello JSON, brands retrieval/detail/demo delete, and binary brand export.",
+        "requirements": [
+          "req-136299d3794e630bfd6ea8d7",
+          "req-84bf4dc8dcdbecff891c7546",
+          "req-a6d4ac51fae89d759c4231b5",
+          "req-6d6fac0a3243119213426832",
+          "req-8d8c7eb7bf662eeabb208d87",
+          "req-de783aa39ab0746cba749774",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-catalog-schema",
+          "unit-catalog-seeding"
+        ],
+        "checks": [
+          "build:dotnet build",
+          "check:GET /api returns hello JSON",
+          "check:picture endpoint returns file bytes with extension-based content type",
+          "check:brands endpoints and binary export return expected status/content shapes"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-hosting-and-legacy-infrastructure",
+        "outcome": "Application startup preserves legacy externally visible hosting behavior while translating route/filter/bundle/build-view/module obligations into ASP.NET Core equivalents.",
+        "requirements": [
+          "req-365fdd71e56af32b239f575f",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-catalog-schema",
+          "unit-catalog-seeding",
+          "unit-catalog-mvc-flow",
+          "unit-picture-and-apis"
+        ],
+        "checks": [
+          "build:dotnet build",
+          "check:default conventional route serves catalog UI",
+          "check:api conventional route compatibility remains available"
+        ],
+        "state": "planned"
+      }
+    ]
+  },
+  "workItems": [
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-78a31f9f11dae81dff7ce131",
+        "req-618d062a78776e490469d44a",
+        "req-f185e2769d59ac2e5980f89e",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Catalog domain models, DbContext mappings, and pagination helpers exist with source-compatible brand/type/item schema and generated ids.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-78a31f9f11dae81dff7ce131",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Startup seeding creates usable initial catalog brands, types, items, and picture asset materialization from source-backed seed data.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-365fdd71e56af32b239f575f",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Running MVC catalog skeleton with list/details/create/edit/delete UI flow wired through the catalog service and persisted data.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-136299d3794e630bfd6ea8d7",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-6d6fac0a3243119213426832",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-de783aa39ab0746cba749774",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Picture delivery and API endpoints match source semantics for hello JSON, brands retrieval/detail/demo delete, and binary brand export.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-365fdd71e56af32b239f575f",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Application startup preserves legacy externally visible hosting behavior while translating route/filter/bundle/build-view/module obligations into ASP.NET Core equivalents.",
+      "disposition": "implement"
+    }
+  ],
+  "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
   "source": "accepted",
   "acceptedBaseline": {
-    "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+    "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
     "functionalRequirements": []
   },
   "functionalRequirements": [],
@@ -46,8 +229,8 @@
   ],
   "functionalGaps": {},
   "development": {
-    "sourceFiles": 0,
-    "buildPassed": false,
+    "sourceFiles": 83,
+    "buildPassed": true,
     "localTestsPassed": 0
   }
 }
