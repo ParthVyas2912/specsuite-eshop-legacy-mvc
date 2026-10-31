@@ -2,9 +2,9 @@
   "version": 1,
   "authority": "reproduction-planning-not-acceptance",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
-  "attemptCount": 12,
-  "stateHash": "04af0930124d3a1b69dbf00ef067df934fb3a7c16d2e136ebbe09da4ada49fef",
+  "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+  "attemptCount": 15,
+  "stateHash": "de2e9af2fdcdcc9edfc8ea37f06876c212f172b424115b08d0e06f206856dd7c",
   "guidance": "Aim for faithful reproduction of the agreed user outcomes, interfaces, state and failure behavior, not identical private code or framework mechanics. Preserve required behavior by default. A discovered incidental difference is a decision candidate, not permission to ignore a failing case. Use the existing revision-bound approved behavior delta for intentional changes and a separately reviewed comparison profile for normalization/tolerance changes. Never infer approval from target output, a high match percentage or this guidance. Missing evidence is unknown, not missing implementation or a passing outcome.",
   "measured": true,
   "faithfulEvidence": false,
@@ -37,7 +37,7 @@
       "id": "req-136299d3794e630bfd6ea8d7",
       "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
       "kind": "workflow",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"
@@ -73,7 +73,7 @@
       "id": "req-6d6fac0a3243119213426832",
       "title": "DELETE /",
       "kind": "api",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"
@@ -91,7 +91,7 @@
       "id": "req-84bf4dc8dcdbecff891c7546",
       "title": "GET /",
       "kind": "api",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"
@@ -100,7 +100,7 @@
       "id": "req-8d8c7eb7bf662eeabb208d87",
       "title": "BrandDTO",
       "kind": "data",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"
@@ -127,7 +127,7 @@
       "id": "req-a6d4ac51fae89d759c4231b5",
       "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
       "kind": "workflow",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"
@@ -145,7 +145,7 @@
       "id": "req-de783aa39ab0746cba749774",
       "title": "GET /api",
       "kind": "api",
-      "implementation": "unclaimed",
+      "implementation": "partial",
       "evidence": "unverified",
       "basis": "unverified",
       "detail": "No independent observations of the logical operation are bound to this requirement"

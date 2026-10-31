@@ -5,8 +5,8 @@
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
-  "applicationHash": "9198bc2785d35a1018b2987ecdb08ed5cc301b09e35bf7256d4b49900cddd3fa",
-  "acceptedRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+  "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+  "acceptedRevision": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
   "requirements": [
     {
       "requirementId": "req-0bdb0d8c24d5ca25b886f404",
@@ -20,7 +20,7 @@
     {
       "requirementId": "req-136299d3794e630bfd6ea8d7",
       "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -56,7 +56,7 @@
     {
       "requirementId": "req-6d6fac0a3243119213426832",
       "title": "DELETE /",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -74,7 +74,7 @@
     {
       "requirementId": "req-84bf4dc8dcdbecff891c7546",
       "title": "GET /",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -83,7 +83,7 @@
     {
       "requirementId": "req-8d8c7eb7bf662eeabb208d87",
       "title": "BrandDTO",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -110,7 +110,7 @@
     {
       "requirementId": "req-a6d4ac51fae89d759c4231b5",
       "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -128,7 +128,7 @@
     {
       "requirementId": "req-de783aa39ab0746cba749774",
       "title": "GET /api",
-      "claim": "unreviewed",
+      "claim": "partial",
       "assessment": "missing",
       "remainingImplementation": null,
       "evidenceGaps": null,
@@ -148,9 +148,9 @@
   "missingReviews": [],
   "envelope": {
     "ownerSendAllowed": true,
-    "candidateRemaining": 48,
-    "remainingMs": 24809137,
+    "candidateRemaining": 45,
+    "remainingMs": 23269916,
     "reviewOnly": false
   },
-  "identity": "eafa74dd15ab60e6ea2dd597c071d69028d05ccd939a27d883b9271496862ab8"
+  "identity": "c030d81359edff6459779dd0c2bd1be0053ea72e6f6a6cf124dfc072f1ae582f"
 }
