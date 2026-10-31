@@ -1,11 +1,11 @@
 {
   "version": 1,
   "id": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821",
-  "revision": "3f48711d49a237f7349c06032ce9fab374dacc70a5066db3356571d1d1d5ee02",
+  "revision": "c1a252a824703d8bd7d1455c7295d0a7dbaa3cc163dd1313deea7525adec8fc5",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
   "origin": "automatic",
-  "title": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+  "title": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
   "requirements": [
     "req-0bdb0d8c24d5ca25b886f404",
     "req-136299d3794e630bfd6ea8d7",
@@ -24,10 +24,10 @@
     "req-f185e2769d59ac2e5980f89e"
   ],
   "doneWhen": [
-    "The app boots with ASPNETCORE_URLS/--urls and GET /health returns 200.",
-    "Catalog index shows paginated items from SQLite with brand/type loaded and picture URIs generated from the item id route.",
-    "Create/Edit invalid submissions re-render with populated brand/type selections; valid submissions persist and redirect to Index.",
-    "Details/Delete pages return bad request/not found behaviors matching source-facing outcomes and delete confirmation removes the item then redirects."
+    "GET /items/{catalogItemId}/pic returns 400 for nonpositive ids, 404 for unknown items, and file bytes/content type from the stored picture filename for existing items.",
+    "GET /api returns JSON with Message = Hello World!.",
+    "Brand export endpoint serializes brand DTOs to a binary stream response.",
+    "Brand delete demo endpoint returns 404 when id is absent and 200 OK without deleting data when the brand exists."
   ],
   "outcomeRequirements": [
     "req-0bdb0d8c24d5ca25b886f404",
@@ -66,21 +66,21 @@
   "attention": {
     "requirements": [
       "req-0bdb0d8c24d5ca25b886f404",
-      "req-2f1b83edce0cab5f38185c6f",
-      "req-365fdd71e56af32b239f575f",
-      "req-618d062a78776e490469d44a",
-      "req-78a31f9f11dae81dff7ce131",
+      "req-136299d3794e630bfd6ea8d7",
+      "req-6d6fac0a3243119213426832",
+      "req-84bf4dc8dcdbecff891c7546",
+      "req-8d8c7eb7bf662eeabb208d87",
       "req-8fd2eced042610d464379185",
-      "req-9ec1015bfcbe109261de58ed",
+      "req-a6d4ac51fae89d759c4231b5",
       "req-c21987b0ee71b89ef88757be",
-      "req-f185e2769d59ac2e5980f89e"
+      "req-de783aa39ab0746cba749774"
     ],
     "delegatedJobs": [],
-    "expected": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs."
+    "expected": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source."
   },
-  "nextAction": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
-  "basedOnApplication": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
-  "updatedAt": "2026-10-31T11:09:31.273Z",
-  "designRevision": "fc6fc734fdef2db4ff216f367d67adca8b145660040f5c97b72b7c5c9ae74473",
-  "previousRevision": "8472d53dcababa19d81ff69e64b6b12c88e2e80e47545fc718585f83efedaf2c"
+  "nextAction": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+  "basedOnApplication": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+  "updatedAt": "2026-10-31T13:39:17.122Z",
+  "designRevision": "aaec3e6ee4cf8c44c82e3d16b0d4ec77da6368984ed2f756f98806110c6db5cb",
+  "previousRevision": "3f48711d49a237f7349c06032ce9fab374dacc70a5066db3356571d1d1d5ee02"
 }

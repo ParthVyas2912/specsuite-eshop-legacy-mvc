@@ -10,6 +10,7 @@ builder.Services.AddDbContext<CatalogContext>(options =>
     options.UseSqlite($"Data Source={Path.Combine(AppContext.BaseDirectory, "eshopmodernized.db")}"));
 builder.Services.AddScoped<ICatalogService, CatalogService>();
 builder.Services.AddSingleton<CatalogItemIdGenerator>();
+builder.Services.AddSingleton<eShopModernized.Infrastructure.BinaryObjectSerializer>();
 
 var app = builder.Build();
 
@@ -29,10 +30,7 @@ app.UseStaticFiles();
 app.UseRouting();
 
 app.MapHealthChecks("/health");
-app.MapControllerRoute(
-    name: "catalog-pic",
-    pattern: "items/{catalogItemId:int}/pic",
-    defaults: new { controller = "Catalog", action = "Picture" });
+app.MapControllers();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Catalog}/{action=Index}/{id?}");

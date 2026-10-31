@@ -15,10 +15,10 @@
     "basis": "required-obligations",
     "policy": "shared-owner-capability",
     "requirementCount": 15,
-    "ownerReservations": 10,
+    "ownerReservations": 11,
     "capabilityReservations": 0,
-    "spent": 10,
-    "remaining": 50
+    "spent": 11,
+    "remaining": 49
   },
   "authority": "unadmitted-capability-proposal",
   "jobs": []

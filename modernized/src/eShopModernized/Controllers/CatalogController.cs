@@ -113,29 +113,6 @@ public class CatalogController(ICatalogService service) : Controller
         return RedirectToAction(nameof(Index));
     }
 
-    [HttpGet]
-    public IActionResult Picture(int catalogItemId)
-    {
-        if (catalogItemId <= 0)
-        {
-            return BadRequest();
-        }
-
-        var item = service.FindCatalogItem(catalogItemId);
-        if (item == null)
-        {
-            return NotFound();
-        }
-
-        var path = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "Pics", item.PictureFileName);
-        if (!System.IO.File.Exists(path))
-        {
-            return NotFound();
-        }
-
-        return PhysicalFile(path, "image/png");
-    }
-
     private void ChangeUriPlaceholder(IEnumerable<CatalogItem> items)
     {
         foreach (var catalogItem in items)
@@ -146,7 +123,7 @@ public class CatalogController(ICatalogService service) : Controller
 
     private void AddUriPlaceHolder(CatalogItem item)
     {
-        item.PictureUri = Url.RouteUrl("catalog-pic", new { catalogItemId = item.Id }, Request.Scheme) ?? string.Empty;
+        item.PictureUri = Url.RouteUrl("GetPicRouteTemplate", new { catalogItemId = item.Id }, Request.Scheme) ?? $"/items/{item.Id}/pic";
     }
 
     private void PopulateSelectLists(int? selectedBrandId = null, int? selectedTypeId = null)

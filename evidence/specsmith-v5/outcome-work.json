@@ -1001,12 +1001,12 @@
       "reference": "PaginatedItemsViewModel<CatalogItem>"
     }
   ],
-  "nextAction": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+  "nextAction": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
   "completionConditions": [
-    "The app boots with ASPNETCORE_URLS/--urls and GET /health returns 200.",
-    "Catalog index shows paginated items from SQLite with brand/type loaded and picture URIs generated from the item id route.",
-    "Create/Edit invalid submissions re-render with populated brand/type selections; valid submissions persist and redirect to Index.",
-    "Details/Delete pages return bad request/not found behaviors matching source-facing outcomes and delete confirmation removes the item then redirects."
+    "GET /items/{catalogItemId}/pic returns 400 for nonpositive ids, 404 for unknown items, and file bytes/content type from the stored picture filename for existing items.",
+    "GET /api returns JSON with Message = Hello World!.",
+    "Brand export endpoint serializes brand DTOs to a binary stream response.",
+    "Brand delete demo endpoint returns 404 when id is absent and 200 OK without deleting data when the brand exists."
   ],
   "policy": "Keep parent outcomes and acceptance obligations while implementing bounded causal subgoals. Fix prerequisite failures before downstream blocked steps. No new mandatory mission update, writer, requirement or acceptance exemption is introduced.",
   "globalLaunchPrerequisites": {
