@@ -106,7 +106,7 @@ if [[ "$STAGES" == *smith* ]]; then
   "goal": "working",
   "bestEffort": true,
   "constructionPolicyVersion": 5,
-  "constructionPlanVersion": 2,
+  "constructionPlanVersion": ${PLAN_VERSION:-2},
   "executionStrategy": "functional-first",
   "llmTransport": "responses",
   "journeyGuidance": "mission",
