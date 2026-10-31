@@ -1,5 +1,5 @@
 {
-  "type": "v5-accepted",
-  "message": "Saved a measured functional feature; packaging, exact fidelity and live integration are not implied",
-  "timestamp": "2026-10-31T16:50:59.932Z"
+  "type": "v5-owner",
+  "message": "Primary owner send measured; time outside tools includes model, retry and orchestration overhead, not pure model latency",
+  "timestamp": "2026-10-31T17:06:16.010Z"
 }

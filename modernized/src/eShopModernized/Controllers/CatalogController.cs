@@ -123,7 +123,10 @@ public class CatalogController(ICatalogService service) : Controller
 
     private void AddUriPlaceHolder(CatalogItem item)
     {
-        item.PictureUri = $"/items/{item.Id}/pic";
+        item.PictureUri = Url.RouteUrl(
+            PicController.GetPicRouteName,
+            new { catalogItemId = item.Id },
+            Request.Scheme) ?? $"/items/{item.Id}/pic";
     }
 
     private void PopulateSelectLists(int? selectedBrandId = null, int? selectedTypeId = null)

@@ -5,7 +5,9 @@ namespace eShopModernized.Controllers;
 
 public class PicController(ICatalogService service) : Controller
 {
-    [HttpGet("items/{catalogItemId:int}/pic")]
+    public const string GetPicRouteName = "GetPic";
+
+    [HttpGet("items/{catalogItemId:int}/pic", Name = GetPicRouteName)]
     public IActionResult Index(int catalogItemId)
     {
         if (catalogItemId <= 0)

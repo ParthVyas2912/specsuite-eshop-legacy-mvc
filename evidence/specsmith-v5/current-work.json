@@ -1,7 +1,7 @@
 {
   "version": 1,
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "basedOnApplication": "ecd5dcbb8609c6f09cf228b181a24cfef23fd7a625ec0b1e52ee1c61ee766ac4",
+  "basedOnApplication": "e945765d3ef0357e9da355bbf7d4f0bee665e5fa5ea4da3fde0109963ae39345",
   "implementation": {
     "revision": "befb5a2e21225c4a56600e8cbc516253da21b14c441c465f2075a1796fc2b4ba",
     "summary": "Build an ASP.NET Core MVC + SQLite catalog application that preserves the legacy app’s core browsing/admin CRUD, picture delivery, simple API surfaces, brand export serialization, strict catalog seed/import behavior, and startup/routing infrastructure using EF Core, Razor views, and a target-idiomatic runtime model.",
@@ -153,10 +153,10 @@
       "disposition": "implement"
     }
   ],
-  "applicationHash": "ecd5dcbb8609c6f09cf228b181a24cfef23fd7a625ec0b1e52ee1c61ee766ac4",
+  "applicationHash": "e945765d3ef0357e9da355bbf7d4f0bee665e5fa5ea4da3fde0109963ae39345",
   "source": "accepted",
   "acceptedBaseline": {
-    "applicationHash": "ecd5dcbb8609c6f09cf228b181a24cfef23fd7a625ec0b1e52ee1c61ee766ac4",
+    "applicationHash": "e945765d3ef0357e9da355bbf7d4f0bee665e5fa5ea4da3fde0109963ae39345",
     "functionalRequirements": [
       "req-2f1b83edce0cab5f38185c6f",
       "req-365fdd71e56af32b239f575f",

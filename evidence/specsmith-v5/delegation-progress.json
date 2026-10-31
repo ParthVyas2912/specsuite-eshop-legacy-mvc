@@ -2,7 +2,7 @@
   "version": 1,
   "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "ecd5dcbb8609c6f09cf228b181a24cfef23fd7a625ec0b1e52ee1c61ee766ac4",
+  "applicationHash": "e945765d3ef0357e9da355bbf7d4f0bee665e5fa5ea4da3fde0109963ae39345",
   "enabled": true,
   "maximumJobs": 60,
   "mode": "asynchronous",
@@ -15,10 +15,10 @@
     "basis": "required-obligations",
     "policy": "shared-owner-capability",
     "requirementCount": 15,
-    "ownerReservations": 27,
+    "ownerReservations": 29,
     "capabilityReservations": 0,
-    "spent": 27,
-    "remaining": 33
+    "spent": 29,
+    "remaining": 31
   },
   "authority": "unadmitted-capability-proposal",
   "jobs": []
