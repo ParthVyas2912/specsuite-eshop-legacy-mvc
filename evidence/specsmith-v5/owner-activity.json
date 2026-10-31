@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "turnId": "b5ff372a-85ec-4cec-b85d-6942f9e2e7e3",
+  "turnId": "c8fcc8ee-6372-44e1-a554-75b0e3c3551a",
   "sessionId": "c84167f3-4a2b-480e-a6d1-6eb08818f595",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "authority": "native-owner-activity-not-application-proof",
-  "phase": "tool-running",
-  "startedAt": "2026-10-31T09:14:54.280Z",
-  "modelRequests": 37,
+  "phase": "measuring",
+  "startedAt": "2026-10-31T09:30:29.704Z",
+  "modelRequests": 61,
   "providerWaitMs": 0,
-  "contextGeneration": 3,
-  "tool": "read_target_contract"
+  "contextGeneration": 4,
+  "tool": "check_current_work"
 }

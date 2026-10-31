@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "candidateId": "356228a4-2e0c-47fc-934b-566394c65a10",
+  "candidateId": "09cc6775-5f4c-410a-8340-5d2ac6ea168b",
   "runId": "v5-3d8e7c04-1ac7-4d98-aed7-886ae211b7f6",
-  "tokensUsed": 787603,
-  "modelRequests": 12,
+  "tokensUsed": 856484,
+  "modelRequests": 13,
   "interrupted": false,
-  "previouslyBookedTokens": 13200033,
-  "updatedAt": "2026-10-31T09:14:54.276Z",
+  "previouslyBookedTokens": 14839933,
+  "updatedAt": "2026-10-31T09:30:29.700Z",
   "authority": "active-turn-reported-usage-not-billing-reconciliation"
 }
