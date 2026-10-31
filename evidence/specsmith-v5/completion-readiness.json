@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "authority": "completion-readiness-not-application-proof",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
+  "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
+  "contractHash": "9a6d57c61f04cd7f18d9a02b778e14e956f03c3615ae72b5669d78fd7ccf51ed",
+  "requirements": 15,
+  "requiredWorkflows": 0,
+  "requiredJourneys": 0,
+  "recordedCases": 0,
+  "sourceReplicates": 2,
+  "sourceRecovery": {
+    "state": "not-configured",
+    "authorityHash": null,
+    "planHash": null,
+    "profiles": [],
+    "budgets": null,
+    "used": null,
+    "remaining": null,
+    "detail": "No source-capture authority is configured; missing observations require explicit operator input."
+  },
+  "limitations": [
+    "The completion declaration inventories current required scope; it does not claim implementation, passing cases or executable recovery.",
+    "No independent source reference is configured; local working checks cannot establish source parity.",
+    "No explicit required-workflow coverage policy is configured; no producer-to-result gate is inferred.",
+    "No source-capture authority is configured; missing observations require explicit operator input.",
+    "Source-request count policy is a supervisor snapshot; unlimited grants retain audit history without a depleted balance. Every probe still revalidates scope, per-probe bounds and runtime authority."
+  ]
+}

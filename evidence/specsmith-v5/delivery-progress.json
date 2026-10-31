@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "policyVersion": 4,
+  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+  "implementation": {
+    "total": 15,
+    "assessedFunctional": 0,
+    "remaining": 15
+  },
+  "functionality": {
+    "state": "unverified",
+    "outcomes": []
+  },
+  "compatibility": {
+    "state": "unmeasured",
+    "workflows": {
+      "passed": 0,
+      "total": 0
+    }
+  },
+  "assurance": {
+    "state": "unmeasured",
+    "checks": []
+  },
+  "nextWork": []
+}

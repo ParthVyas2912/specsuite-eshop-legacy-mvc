@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "authority": "reproduction-planning-not-acceptance",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "applicationHash": "9e33dd18cffabe975fd99a44daf13bab0535fd57afa5054c8c9185162b72fc70",
+  "attemptCount": 0,
+  "stateHash": "6f4427f6292cf682b79205efa0d9951594b58686965263bf0cf49f1559a07d70",
+  "guidance": "Aim for faithful reproduction of the agreed user outcomes, interfaces, state and failure behavior, not identical private code or framework mechanics. Preserve required behavior by default. A discovered incidental difference is a decision candidate, not permission to ignore a failing case. Use the existing revision-bound approved behavior delta for intentional changes and a separately reviewed comparison profile for normalization/tolerance changes. Never infer approval from target output, a high match percentage or this guidance. Missing evidence is unknown, not missing implementation or a passing outcome.",
+  "measured": false,
+  "faithfulEvidence": false,
+  "assurance": {
+    "total": 0,
+    "passed": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "releaseBlocked": false,
+    "checks": []
+  },
+  "requirements": [
+    {
+      "id": "req-0bdb0d8c24d5ca25b886f404",
+      "title": "postconditions",
+      "kind": "invariant",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-136299d3794e630bfd6ea8d7",
+      "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
+      "kind": "workflow",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-2f1b83edce0cab5f38185c6f",
+      "title": "POST /",
+      "kind": "api",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-365fdd71e56af32b239f575f",
+      "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
+      "kind": "workflow",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-618d062a78776e490469d44a",
+      "title": "CatalogBrand",
+      "kind": "data",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-6d6fac0a3243119213426832",
+      "title": "DELETE /",
+      "kind": "api",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-78a31f9f11dae81dff7ce131",
+      "title": "CatalogItem",
+      "kind": "data",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-84bf4dc8dcdbecff891c7546",
+      "title": "GET /",
+      "kind": "api",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-8d8c7eb7bf662eeabb208d87",
+      "title": "BrandDTO",
+      "kind": "data",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-8fd2eced042610d464379185",
+      "title": "invariants",
+      "kind": "invariant",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-9ec1015bfcbe109261de58ed",
+      "title": "POST /",
+      "kind": "api",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-a6d4ac51fae89d759c4231b5",
+      "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
+      "kind": "workflow",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-c21987b0ee71b89ef88757be",
+      "title": "preconditions",
+      "kind": "invariant",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-de783aa39ab0746cba749774",
+      "title": "GET /api",
+      "kind": "api",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    },
+    {
+      "id": "req-f185e2769d59ac2e5980f89e",
+      "title": "CatalogType",
+      "kind": "data",
+      "implementation": "unclaimed",
+      "evidence": "unverified",
+      "basis": "unverified",
+      "detail": "No measurement on this spec/application revision"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "req-136299d3794e630bfd6ea8d7",
+      "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
+      "requirements": [
+        "req-136299d3794e630bfd6ea8d7",
+        "req-84bf4dc8dcdbecff891c7546"
+      ],
+      "dependencyContext": "semantic-operation-links"
+    },
+    {
+      "id": "req-365fdd71e56af32b239f575f",
+      "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
+      "requirements": [
+        "req-365fdd71e56af32b239f575f",
+        "req-6d6fac0a3243119213426832",
+        "req-84bf4dc8dcdbecff891c7546"
+      ],
+      "dependencyContext": "unresolved-operation-links"
+    },
+    {
+      "id": "req-a6d4ac51fae89d759c4231b5",
+      "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
+      "requirements": [
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-de783aa39ab0746cba749774"
+      ],
+      "dependencyContext": "semantic-operation-links"
+    }
+  ],
+  "requiredJourneys": [],
+  "verificationActions": [],
+  "behavioralProgress": {
+    "sinceAttempt": 0,
+    "acceptedSteps": 0,
+    "distinctCases": 0,
+    "authority": "historical-accepted-improvements-not-current-coverage-or-budget-credit"
+  },
+  "limitations": [
+    "All declared implementation obligations remain required; this report grants no waiver or completion credit.",
+    "An approved desired interpretation is not identical original behavior. Recorded coverage is finite, not a percentage of the whole application.",
+    "An absent required-journey policy is an assurance gap, not permission to invent end-to-end proof."
+  ]
+}

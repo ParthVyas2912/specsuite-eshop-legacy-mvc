@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "authority": "context-exposure-not-implementation-or-proof",
+  "candidateId": "da8a7fd0-f962-4a21-8c84-ee3777dad922",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "events": [
+    {
+      "kind": "read-through-tool",
+      "handle": "read_spec_entity",
+      "contentHash": "862693d5d7d62822ba6479c541d0dfb9c3a8223caa88572f1eeb7d2119c6dd91",
+      "entityIds": [
+        "entity-365fdd71e56af32b239f575f"
+      ],
+      "complete": true,
+      "characters": 924
+    },
+    {
+      "kind": "read-through-tool",
+      "handle": "read_spec_entity",
+      "contentHash": "4bb445099310c6f1bb14e2f195f0f4169921314bc46e2ca57fed117ad989c421",
+      "entityIds": [
+        "entity-84bf4dc8dcdbecff891c7546"
+      ],
+      "complete": true,
+      "characters": 2310
+    },
+    {
+      "kind": "read-through-tool",
+      "handle": "read_spec_entity",
+      "contentHash": "5078ac3b2b87ae6ddb6833347986d64144caa7d9bb5a819c34ac32d929b2bb20",
+      "entityIds": [
+        "entity-de783aa39ab0746cba749774"
+      ],
+      "complete": true,
+      "characters": 1592
+    },
+    {
+      "kind": "read-through-tool",
+      "handle": "read_spec_entity",
+      "contentHash": "580fe42cab758d34c7a385c55deebe138fd696eb2c5a692042ef825fcf7537a3",
+      "entityIds": [
+        "entity-a6d4ac51fae89d759c4231b5"
+      ],
+      "complete": true,
+      "characters": 930
+    },
+    {
+      "kind": "read-through-tool",
+      "handle": "read_spec_entity",
+      "contentHash": "e4c43f57d093a4504aa20d0eaae168b4044c44b25f42988d8fc30f7b8f7587b6",
+      "entityIds": [
+        "entity-78a31f9f11dae81dff7ce131"
+      ],
+      "complete": true,
+      "characters": 2958
+    },
+    {
+      "kind": "read-through-tool",
+      "handle": "read_target_contract",
+      "contentHash": "3798863b170c891e88e52d529574c4309ad2b712d69b9374ea68f4edb3e9568c",
+      "entityIds": [
+        "req-365fdd71e56af32b239f575f",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-de783aa39ab0746cba749774"
+      ],
+      "complete": false,
+      "characters": 1763
+    }
+  ]
+}
