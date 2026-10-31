@@ -5,7 +5,7 @@
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
-  "applicationHash": "202a5deabdaf1ae8c0cf4a4ad588468c7e9c98fab5c62e3c696716a2cb0b5600",
+  "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
   "acceptedRevision": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
   "requirements": [
     {
@@ -148,9 +148,9 @@
   "missingReviews": [],
   "envelope": {
     "ownerSendAllowed": true,
-    "candidateRemaining": 24,
-    "remainingMs": 10931642,
+    "candidateRemaining": 22,
+    "remainingMs": 9688507,
     "reviewOnly": false
   },
-  "identity": "bc838dd28da92b2ec389b089e3d9683c22074e8a61d85d57ecdccb6ee6dcffc1"
+  "identity": "16c969bc19a5b17b561a60c2956dcc85978d2314f612c2b8a9d1c5a6d046cd04"
 }

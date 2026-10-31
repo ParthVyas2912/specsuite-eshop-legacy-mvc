@@ -20,7 +20,7 @@
     "req-de783aa39ab0746cba749774",
     "req-f185e2769d59ac2e5980f89e"
   ],
-  "measurementApplicationHash": "202a5deabdaf1ae8c0cf4a4ad588468c7e9c98fab5c62e3c696716a2cb0b5600",
+  "measurementApplicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
   "outcomes": [
     {
       "id": "req-0bdb0d8c24d5ca25b886f404",
@@ -1065,7 +1065,7 @@
     "version": 1,
     "authority": "execution-prerequisites-not-behavior-proof",
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "applicationHash": "202a5deabdaf1ae8c0cf4a4ad588468c7e9c98fab5c62e3c696716a2cb0b5600",
+    "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
     "runtimeHash": "f0266fc57c12e8a3b3fc8300eb0fc702fe2eb5ed36f95fef63d5a4e66f6bccfe",
     "policyHash": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
     "items": [
@@ -1078,8 +1078,59 @@
         },
         "requirementIds": [],
         "policyRef": "policy:verificationProfile#/runtime",
-        "state": "unmeasured",
-        "detail": "GET /health: expected 200; not measured. Operator/runtime execution prerequisite only; no normative requirement was invented."
+        "state": "passed",
+        "detail": "GET /health: expected 200; observed 200. Operator/runtime execution prerequisite only; no normative requirement was invented.",
+        "observation": {
+          "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+          "current": true,
+          "check": {
+            "id": "runtime",
+            "kind": "runtime",
+            "state": "passed",
+            "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {6919635a-84e0-4977-b151-b1e5b43a2b13} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:39041\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-7w9svG/specforge-http-Br0Hyg/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":74,\"elapsedMs\":2007,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-TtMCnd/a73912bc-1f51-42e0-91d4-6ec124175351/runtime-result.json",
+            "evidenceHash": "be998100a5b00b965c95bdeec00bd5582ce045221cf3cf0d597e5f5354a94f24",
+            "startup": {
+              "version": 1,
+              "kind": "ready",
+              "expected": {
+                "method": "GET",
+                "path": "/health",
+                "status": 200
+              },
+              "attempts": 74,
+              "elapsedMs": 2007,
+              "budgetMs": 60000,
+              "response": {
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              "connection": {
+                "kind": "connection-failed",
+                "detail": "fetch failed",
+                "code": "ECONNREFUSED"
+              },
+              "process": {
+                "state": "running",
+                "exitCode": null,
+                "signal": null
+              },
+              "cleanShutdown": true
+            },
+            "runtimePaths": [
+              {
+                "path": "/health",
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              {
+                "path": "/",
+                "status": 200,
+                "contentType": "text/html; charset=utf-8"
+              }
+            ]
+          }
+        }
       },
       {
         "id": "launch-919eab9cec9a9a554419",
@@ -1091,8 +1142,59 @@
           "req-84bf4dc8dcdbecff891c7546"
         ],
         "policyRef": "policy:verificationProfile#/runtime",
-        "state": "unmeasured",
-        "detail": "GET /: expected a 200-399 readiness response; not measured."
+        "state": "passed",
+        "detail": "GET /: expected a 200-399 readiness response; observed 200.",
+        "observation": {
+          "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+          "current": true,
+          "check": {
+            "id": "runtime",
+            "kind": "runtime",
+            "state": "passed",
+            "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {6919635a-84e0-4977-b151-b1e5b43a2b13} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:39041\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-7w9svG/specforge-http-Br0Hyg/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":74,\"elapsedMs\":2007,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-TtMCnd/a73912bc-1f51-42e0-91d4-6ec124175351/runtime-result.json",
+            "evidenceHash": "be998100a5b00b965c95bdeec00bd5582ce045221cf3cf0d597e5f5354a94f24",
+            "startup": {
+              "version": 1,
+              "kind": "ready",
+              "expected": {
+                "method": "GET",
+                "path": "/health",
+                "status": 200
+              },
+              "attempts": 74,
+              "elapsedMs": 2007,
+              "budgetMs": 60000,
+              "response": {
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              "connection": {
+                "kind": "connection-failed",
+                "detail": "fetch failed",
+                "code": "ECONNREFUSED"
+              },
+              "process": {
+                "state": "running",
+                "exitCode": null,
+                "signal": null
+              },
+              "cleanShutdown": true
+            },
+            "runtimePaths": [
+              {
+                "path": "/health",
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              {
+                "path": "/",
+                "status": 200,
+                "contentType": "text/html; charset=utf-8"
+              }
+            ]
+          }
+        }
       }
     ]
   },
