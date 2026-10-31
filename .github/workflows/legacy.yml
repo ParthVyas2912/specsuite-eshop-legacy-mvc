@@ -22,7 +22,7 @@ jobs:
 
       # eShopLegacy.Utilities targets net461, whose developer pack is not on windows-2022 images.
       # Compiling it against the 4.7.2 reference assemblies (a superset) changes no source code.
-      - name: Build + publish (MSBuild, Release)
+      - name: Build (MSBuild, Release)
         run: >
           msbuild legacy/eShopLegacyMVC.sln /m /nologo /v:minimal
           /p:Configuration=Release /p:TargetFrameworkVersion=v4.7.2
@@ -32,7 +32,7 @@ jobs:
 
       - name: Run on IIS Express + SQL Server LocalDB and probe behaviour
         shell: pwsh
-        run: ./scripts/run-legacy.ps1 -SiteDir "${{ github.workspace }}\publish\legacy" -Evidence "${{ github.workspace }}\evidence"
+        run: ./scripts/run-legacy.ps1 -SiteDir "${{ github.workspace }}\legacy\src\eShopLegacyMVC" -Evidence "${{ github.workspace }}\evidence"
 
       - name: Upload evidence
         if: always()

@@ -28,6 +28,7 @@ $proc = Start-Process -FilePath $iis -ArgumentList "/path:$SiteDir", "/port:$Por
 $base = "http://localhost:$Port"
 $ok = $false
 for ($i = 0; $i -lt 60 -and -not $ok; $i++) {
+  if ($proc.HasExited) { Get-Content $log; throw "IIS Express exited with code $($proc.ExitCode)" }
   Start-Sleep 5
   try { $r = Invoke-WebRequest "$base/" -TimeoutSec 120 -SkipHttpErrorCheck; Write-Host "warm-up $i -> $($r.StatusCode)"; $ok = $r.StatusCode -eq 200 } catch { Write-Host "warm-up $i -> $_" }
 }
