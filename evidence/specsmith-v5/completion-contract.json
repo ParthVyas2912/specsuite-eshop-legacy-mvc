@@ -5,7 +5,9 @@
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
   "goal": "working",
-  "policyPins": {},
+  "policyPins": {
+    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761-verificationProfile.json": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761"
+  },
   "sourceReferenceHash": null,
   "stagnationPolicy": "review",
   "milestones": [],
@@ -179,5 +181,5 @@
     "profiles": [],
     "budgets": null
   },
-  "hash": "9a6d57c61f04cd7f18d9a02b778e14e956f03c3615ae72b5669d78fd7ccf51ed"
+  "hash": "41d1e0fb6ba7cf87bfda816930f76383b8d93bc47242f9d41dfe4c5f758a3acc"
 }

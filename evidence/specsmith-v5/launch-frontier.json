@@ -2,9 +2,9 @@
   "version": 1,
   "authority": "execution-prerequisites-not-behavior-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-  "applicationHash": "ab5bedd039fb2cae1132beaa7a4e5e1023e4a88afef6473935a920b5d93ce97a",
-  "runtimeHash": "7fa1cbd92e32d7a0b822400d6812da6cab17436c57958e99421a9cc9802a0acc",
-  "policyHash": null,
+  "applicationHash": "82dcc156b67ce2204fa483756952ba4ab40fb1b04400b2cb0a83bbcde0910b45",
+  "runtimeHash": "f0266fc57c12e8a3b3fc8300eb0fc702fe2eb5ed36f95fef63d5a4e66f6bccfe",
+  "policyHash": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
   "items": [
     {
       "id": "launch-e8b815d31699bd485cf1",
@@ -14,9 +14,124 @@
         "status": 200
       },
       "requirementIds": [],
-      "policyRef": "inferred target runtime",
+      "policyRef": "policy:verificationProfile#/runtime",
       "state": "unmeasured",
-      "detail": "GET /health: expected 200; not measured. Operator/runtime execution prerequisite only; no normative requirement was invented."
+      "detail": "GET /health: expected 200; observed 200. Retained observation on 2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a; not a fresh measurement of this draft. Operator/runtime execution prerequisite only; no normative requirement was invented.",
+      "observation": {
+        "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+        "current": false,
+        "check": {
+          "id": "runtime",
+          "kind": "runtime",
+          "state": "passed",
+          "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":null},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*) FROM \\\"sqlite_master\\\" WHERE \\\"type\\\" = 'table' AND \\\"rootpage\\\" IS NOT NULL;\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {f260dc66-589c-4577-ae60-e0044aa9a17b} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:41941\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-9hTIZv/specforge-http-hlXnJt/application/src/eShopModernized\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":64,\"elapsedMs\":1814,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":null},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+          "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-59cgIx/e652dfbd-537b-4597-8dd3-f0d9a3df71d2/runtime-result.json",
+          "evidenceHash": "42434d5fdf428d3d51b2c2990e55e18f5387419dd1450669e4c1d9b98b11f483",
+          "startup": {
+            "version": 1,
+            "kind": "ready",
+            "expected": {
+              "method": "GET",
+              "path": "/health",
+              "status": 200
+            },
+            "attempts": 64,
+            "elapsedMs": 1814,
+            "budgetMs": 60000,
+            "response": {
+              "status": 200,
+              "contentType": null
+            },
+            "connection": {
+              "kind": "connection-failed",
+              "detail": "fetch failed",
+              "code": "ECONNREFUSED"
+            },
+            "process": {
+              "state": "running",
+              "exitCode": null,
+              "signal": null
+            },
+            "cleanShutdown": true
+          },
+          "runtimePaths": [
+            {
+              "path": "/health",
+              "status": 200,
+              "contentType": null
+            },
+            {
+              "path": "/",
+              "status": 200,
+              "contentType": "text/html; charset=utf-8"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "launch-919eab9cec9a9a554419",
+      "expected": {
+        "method": "GET",
+        "path": "/"
+      },
+      "requirementIds": [
+        "req-84bf4dc8dcdbecff891c7546"
+      ],
+      "policyRef": "policy:verificationProfile#/runtime",
+      "state": "unmeasured",
+      "detail": "GET /: expected a 200-399 readiness response; observed 200. Retained observation on 2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a; not a fresh measurement of this draft.",
+      "observation": {
+        "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+        "current": false,
+        "check": {
+          "id": "runtime",
+          "kind": "runtime",
+          "state": "passed",
+          "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":null},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*) FROM \\\"sqlite_master\\\" WHERE \\\"type\\\" = 'table' AND \\\"rootpage\\\" IS NOT NULL;\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {f260dc66-589c-4577-ae60-e0044aa9a17b} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:41941\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-9hTIZv/specforge-http-hlXnJt/application/src/eShopModernized\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":64,\"elapsedMs\":1814,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":null},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+          "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-59cgIx/e652dfbd-537b-4597-8dd3-f0d9a3df71d2/runtime-result.json",
+          "evidenceHash": "42434d5fdf428d3d51b2c2990e55e18f5387419dd1450669e4c1d9b98b11f483",
+          "startup": {
+            "version": 1,
+            "kind": "ready",
+            "expected": {
+              "method": "GET",
+              "path": "/health",
+              "status": 200
+            },
+            "attempts": 64,
+            "elapsedMs": 1814,
+            "budgetMs": 60000,
+            "response": {
+              "status": 200,
+              "contentType": null
+            },
+            "connection": {
+              "kind": "connection-failed",
+              "detail": "fetch failed",
+              "code": "ECONNREFUSED"
+            },
+            "process": {
+              "state": "running",
+              "exitCode": null,
+              "signal": null
+            },
+            "cleanShutdown": true
+          },
+          "runtimePaths": [
+            {
+              "path": "/health",
+              "status": 200,
+              "contentType": null
+            },
+            {
+              "path": "/",
+              "status": 200,
+              "contentType": "text/html; charset=utf-8"
+            }
+          ]
+        }
+      }
     }
   ]
 }

@@ -1,4 +1,5 @@
 {
+  "verificationProfile": "/data/specsuite/eshop-legacy-mvc-run/verification-profile.json",
   "specDir": "/data/specsuite/eshop-legacy-mvc-run/spec",
   "outputDir": "/data/specsuite/eshop-legacy-mvc-run/out",
   "target": { "language": "csharp", "framework": "aspnet-core-mvc-razor", "backend": "aspnet-core-mvc", "orm": "ef-core", "database": "sqlite" },
