@@ -4,6 +4,7 @@ using System.Text.RegularExpressions;
 using eShopModernized.Models;
 using Microsoft.Extensions.Configuration;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 
 namespace eShopModernized.Data;
@@ -54,13 +55,17 @@ public static class CatalogSeedData
                 ? await GetCatalogItemsFromFileAsync(dbContext, contentRootPath, cancellationToken).ConfigureAwait(false)
                 : GetPreconfiguredCatalogItems();
 
+            dbContext.ChangeTracker.Clear();
+
             foreach (var item in catalogItems)
             {
                 item.Id = await idGenerator.GetNextIdAsync(dbContext, cancellationToken).ConfigureAwait(false);
+                item.CatalogBrand = null!;
+                item.CatalogType = null!;
                 dbContext.CatalogItems.Add(item);
+                await dbContext.SaveChangesAsync(cancellationToken).ConfigureAwait(false);
+                dbContext.ChangeTracker.Clear();
             }
-
-            await dbContext.SaveChangesAsync(cancellationToken).ConfigureAwait(false);
         }
 
         await MaterializeCatalogPicturesAsync(contentRootPath, useCustomizationData, cancellationToken).ConfigureAwait(false);

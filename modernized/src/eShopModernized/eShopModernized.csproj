@@ -4,8 +4,12 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <StartupObject Condition="'$(SchemaVerificationBuild)' == 'true'">eShopModernized.Data.SchemaVerification</StartupObject>
   </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="SchemaVerification.cs" />
+    <Compile Remove="SeedVerification.cs" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.9" />

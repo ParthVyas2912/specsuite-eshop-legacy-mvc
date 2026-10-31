@@ -872,12 +872,128 @@
         "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
         "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
       }
+    },
+    {
+      "id": "c86a9f86-e570-4980-a149-d94bc8a11c52",
+      "runId": "v5-3d8e7c04-1ac7-4d98-aed7-886ae211b7f6",
+      "inputHash": "fa55a898a6d4d8f99a1727cd44306fa8f06addd777b4712cadcec47349d7cba6",
+      "strategy": "repair",
+      "outcome": "rejected",
+      "beforeRevision": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+      "afterRevision": "c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f",
+      "files": [],
+      "tokensUsed": 2715720,
+      "detail": "Candidate was not admitted.\nMeasurement: c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f; scope feature.\nADMISSION VETOES (decision causes, not the historical backlog):\nPreviously accepted execution/source evidence was not preserved.\nNo new implementation/evidence or justified partial checkpoint was established.\nFUNCTIONAL FEATURE EVIDENCE: local capability only. Clean packaging, exact source fidelity and live-service qualification remain separate.\nFull source details and all omitted failures remain in the original native evidence; final release does not waive any required case.",
+      "at": "2026-10-31T07:17:46.408Z",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/c78af86a3b1ad56107d030606fba904574ed46848870f5342c0e6eb07776bc64.json",
+        "sha256": "d31fd1773156965e59b8859a7a3cf885fb6aaec77a9c81573ba52f437c3b7bc4"
+      },
+      "sessionId": "8d2aa978-0ce0-41c9-8d34-d68323809e8c",
+      "contextReset": false,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 790637,
+        "toolWallMs": 526098,
+        "outsideToolsMs": 264539,
+        "modelRequests": 38,
+        "tools": [
+          {
+            "name": "check_current_work",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 10073
+          },
+          {
+            "name": "edit_file",
+            "calls": 13,
+            "failures": 0,
+            "durationMs": 191912
+          },
+          {
+            "name": "list_files",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 144
+          },
+          {
+            "name": "read_file",
+            "calls": 11,
+            "failures": 0,
+            "durationMs": 493
+          },
+          {
+            "name": "run_command",
+            "calls": 10,
+            "failures": 6,
+            "durationMs": 233634
+          },
+          {
+            "name": "search_files",
+            "calls": 2,
+            "failures": 0,
+            "durationMs": 6576
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 13999
+          },
+          {
+            "name": "submit_owner_proposal",
+            "calls": 2,
+            "failures": 2,
+            "durationMs": 25546
+          },
+          {
+            "name": "write_file",
+            "calls": 3,
+            "failures": 0,
+            "durationMs": 43725
+          }
+        ]
+      },
+      "shardId": "mission-78a905bec9de7c93633e",
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204"
+      }
     }
   ],
   "needs": [],
-  "totalTokensUsed": 3473473,
+  "totalTokensUsed": 6189193,
   "startedAt": "2026-10-31T06:10:21.365Z",
-  "updatedAt": "2026-10-31T07:01:24.749Z",
+  "updatedAt": "2026-10-31T07:17:46.409Z",
   "workPriorities": [],
   "claimReviewCandidates": {},
   "testProvenance": {
@@ -1094,14 +1210,14 @@
         "disposition": "implement"
       }
     ],
-    "applicationHash": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
+    "applicationHash": "c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f",
     "source": "draft",
     "acceptedBaseline": {
       "applicationHash": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
       "functionalRequirements": []
     },
     "draftHealth": {
-      "applicationHash": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
+      "applicationHash": "c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f",
       "status": "unmeasured",
       "controller": "ready",
       "atRiskRequirements": []
@@ -1144,7 +1260,7 @@
     ],
     "functionalGaps": {},
     "development": {
-      "sourceFiles": 87,
+      "sourceFiles": 104,
       "buildPassed": true,
       "localTestsPassed": 0
     }
@@ -1231,7 +1347,7 @@
   },
   "drafts": [
     {
-      "revision": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
+      "revision": "c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f",
       "basedOnApplication": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
       "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
       "goalId": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821",
@@ -1253,14 +1369,14 @@
         "req-f185e2769d59ac2e5980f89e"
       ],
       "detail": "Unadmitted unfinished candidate: Retain owner work for native measurement",
-      "proposalPath": "proposals/668020e1-5e05-498c-88ec-4cb70386422a.json",
-      "proposalHash": "eeebce51a6740da72d89875b804b102f60482e8010a31d3ffa8f17527fec4da1",
-      "evidencePath": "candidate-evidence/668020e1-5e05-498c-88ec-4cb70386422a.json",
-      "evidenceHash": "b2dfe4d1147cc0709e27c06e18ef593f9cd762dc54fb30ee4adcb1d25f6b97ec"
+      "proposalPath": "proposals/c86a9f86-e570-4980-a149-d94bc8a11c52.json",
+      "proposalHash": "814d4280266f2841c543cdb83fc652f1bc6fb170d21af93442c36541a37cedb4",
+      "evidencePath": "candidate-evidence/c86a9f86-e570-4980-a149-d94bc8a11c52.json",
+      "evidenceHash": "e3130dd92c22adb6b39666629d27d69f583e4dc8bcf9585c6b937668a4b91085"
     }
   ],
   "workingDraft": {
-    "revision": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
+    "revision": "c402a461700049d989d7f282c3dcf44aaddfbccee787fb398bd05105b1c5575f",
     "basedOnApplication": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
     "goalId": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821"
@@ -6491,6 +6607,34 @@
       "proposalHash": "3cefe40449af145703f7c2318ae1167a3e225ef983e264d58511d711fbae58ca",
       "evidencePath": "candidate-evidence/c1bafa51-20ae-494b-ba94-9fc9d7fd9580.json",
       "evidenceHash": "33440c2692cf90e084dc4acf868b57e6eaeeca994de8e3ae37ce3fe921d834ad"
+    },
+    {
+      "revision": "ffec9a3fee6f520bbf256c8b34d672dc014b51ddb8e8a70b68dcc1e137f1e13a",
+      "basedOnApplication": "2e49f03382c90230f85f1c9a3e76a86714b0bb4aa1d355898d457d6bd41a031a",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "goalId": "78a905bec9de7c93633ee50f4641ac4c221e2992d5782550f38518b9c9712821",
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Unadmitted unfinished candidate: Retain owner work for native measurement",
+      "proposalPath": "proposals/668020e1-5e05-498c-88ec-4cb70386422a.json",
+      "proposalHash": "eeebce51a6740da72d89875b804b102f60482e8010a31d3ffa8f17527fec4da1",
+      "evidencePath": "candidate-evidence/668020e1-5e05-498c-88ec-4cb70386422a.json",
+      "evidenceHash": "b2dfe4d1147cc0709e27c06e18ef593f9cd762dc54fb30ee4adcb1d25f6b97ec"
     }
   ]
 }
