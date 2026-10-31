@@ -97,8 +97,30 @@ fi
 if [[ "$STAGES" == *smith* ]]; then
   log "SpecSmith V5 build start"
   mkdir -p "$WORK/smith-ws"
+  # Optional operator verification profile: pin the HTTP runtime entry to the web project
+  # (SpecSmith cannot infer one when the owner adds extra Exe projects beside it).
+  VP_KEY=""
+  if [ -n "${RUNTIME_ENTRY:-}" ]; then
+    cat > "$WORK/verification-profile.json" <<JSON
+{
+  "version": 1,
+  "runtime": {
+    "modality": "http", "paths": ["/health", "/"],
+    "capsule": { "version": 1, "isolation": "synthetic-process", "executable": "dotnet", "entry": "${RUNTIME_ENTRY}",
+      "args": ["run", "--project", "{entry}", "--no-build", "--no-restore", "--no-launch-profile", "--urls", "http://127.0.0.1:{port}"],
+      "cwd": "application", "env": { "ASPNETCORE_ENVIRONMENT": "Development", "DOTNET_CLI_TELEMETRY_OPTOUT": "1" }, "secretEnv": {},
+      "ready": { "path": "/health", "status": 200 }, "startupTimeoutMs": 60000, "requestTimeoutMs": 10000,
+      "shutdownTimeoutMs": 5000, "scenarioTimeoutMs": 90000, "maxResponseBytes": 2097152,
+      "applicationCopy": { "maxBytes": 1073741824, "allowInternalSymlinks": true, "excludePaths": ["node_modules"] } }
+  }
+}
+JSON
+    cp "$WORK/verification-profile.json" "$WORK/logs/verification-profile.json.log"
+    VP_KEY="\"verificationProfile\": \"$WORK/verification-profile.json\","
+  fi
   cat > "$WORK/v5-config.json" <<JSON
 {
+  $VP_KEY
   "specDir": "$WORK/spec",
   "outputDir": "$WORK/out",
   "target": { "language": "csharp", "framework": "aspnet-core-mvc-razor", "backend": "aspnet-core-mvc", "orm": "ef-core", "database": "sqlite" },
@@ -124,7 +146,7 @@ JSON
   cd /app/specsmith
   START=$(date +%s)
   if [ "${RESUME_SMITH:-0}" = "1" ] && [ -f "$WORK/out/.specsmith/v5/config.json" ]; then
-    echo "{\"outputDir\":\"$WORK/out\",\"resume\":true}" > "$WORK/v5-resume.json"
+    echo "{${VP_KEY}\"outputDir\":\"$WORK/out\",\"resume\":true}" > "$WORK/v5-resume.json"
     node --import "$LOADER_SMITH" src/index.ts build "$WORK/spec" -o "$WORK/out" --pipeline v5 --v5-config "$WORK/v5-resume.json" --resume-v5 >> "$WORK/logs/specsmith.log" 2>&1
   else
     rm -rf "$WORK/out" "$WORK/delivery"
