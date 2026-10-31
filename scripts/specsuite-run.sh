@@ -39,7 +39,8 @@ mirror() {
 }
 publish() {
   local msg="$1"
-  cd "$REPO_DIR" || return
+  exec 9>"$WORK/.publish.lock"; flock 9
+  cd "$REPO_DIR" || { flock -u 9; return; }
   mkdir -p evidence/specsuite-logs
   [ -d "$WORK/spec" ] && mirror "$WORK/spec" spec '.cache' 'node_modules' '*.png'
   if [ -d "$WORK/out" ]; then
@@ -52,10 +53,11 @@ publish() {
   fi
   [ -d "$WORK/delivery" ] && mirror "$WORK/delivery" evidence/specsmith-delivery 'bin' 'obj' 'node_modules'
   for f in "$WORK"/logs/*.log; do tail -c 4000000 "$f" > "evidence/specsuite-logs/$(basename "$f")"; done
-  git add -A spec modernized evidence >/dev/null 2>&1
+  for p in spec modernized evidence; do [ -e "$p" ] && git add -A "$p" >/dev/null 2>&1; done
   if ! git diff --cached --quiet; then
     git commit -qm "$msg" && git push -q origin "HEAD:$BRANCH" && log "pushed: $msg" || log "push failed: $msg"
   fi
+  flock -u 9
 }
 
 ( while sleep 900; do publish "SpecSuite progress snapshot $(date -u +%FT%TZ)"; done ) &
