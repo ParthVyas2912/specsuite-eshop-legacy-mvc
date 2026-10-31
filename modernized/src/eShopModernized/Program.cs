@@ -7,7 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 builder.Services.AddHealthChecks();
 builder.Services.AddDbContext<CatalogContext>(options =>
-    options.UseSqlite(builder.Configuration.GetConnectionString("Catalog") ?? "Data Source=eshopmodernized.db"));
+    options.UseSqlite($"Data Source={Path.Combine(AppContext.BaseDirectory, "eshopmodernized.db")}"));
 builder.Services.AddScoped<ICatalogService, CatalogService>();
 builder.Services.AddSingleton<CatalogItemIdGenerator>();
 

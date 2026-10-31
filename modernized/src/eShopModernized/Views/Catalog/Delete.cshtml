@@ -1,0 +1,13 @@
+@model CatalogItem
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Delete</h1>
+<div>@Model.Name</div>
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Delete</button>
+</form>
+</body>
+</html>
