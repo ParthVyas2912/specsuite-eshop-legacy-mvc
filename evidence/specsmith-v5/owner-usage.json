@@ -2,10 +2,10 @@
   "version": 1,
   "candidateId": "4ebfca4c-a4f3-4b20-980a-0673be67efdf",
   "runId": "v5-07f42915-e1a1-4ba0-8feb-dc2c7cd24cc4",
-  "tokensUsed": 842558,
-  "modelRequests": 13,
+  "tokensUsed": 1188771,
+  "modelRequests": 17,
   "interrupted": false,
   "previouslyBookedTokens": 17452713,
-  "updatedAt": "2026-10-31T10:10:15.850Z",
+  "updatedAt": "2026-10-31T10:14:08.537Z",
   "authority": "active-turn-reported-usage-not-billing-reconciliation"
 }
