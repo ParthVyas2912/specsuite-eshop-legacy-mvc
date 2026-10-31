@@ -69,7 +69,7 @@ if [[ "$STAGES" == *forge* ]]; then
   cd /app/specforge
   START=$(date +%s)
   node --import "$LOADER_FORGE" src/index.ts analyze "$REPO_DIR/legacy" -o "$WORK/spec" -v \
-    --journey-model behavior --journey-synthesis semantic \
+    --journey-model behavior --journey-synthesis semantic --concurrency "${FORGE_CONCURRENCY:-4}" \
     --llm-provider azure-openai --llm-model "${SPECFORGE_LLM_MODEL:-gpt-5.4}" > "$WORK/logs/specforge.log" 2>&1
   RC=$?
   log "SpecForge analyze exit=$RC seconds=$(( $(date +%s) - START ))"
