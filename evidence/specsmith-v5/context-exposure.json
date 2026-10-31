@@ -1,32 +1,16 @@
 {
   "version": 1,
   "authority": "context-exposure-not-implementation-or-proof",
-  "candidateId": "fe7fdca5-30f4-4dc4-b4d0-9e74d0c5789a",
+  "candidateId": "3e26a5d7-69ad-4807-b7fa-63f4e1d74aee",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "events": [
     {
-      "kind": "read-through-tool",
-      "handle": "read_target_contract",
-      "contentHash": "9f0e806c38a495cf85c91a55d4de3d40aa44f368cce5a119d37fde5a70e98ee1",
-      "entityIds": [
-        "entity-396bcd63b7e22d862769b8c1",
-        "entity-66ac0f2dbc21df33bf8a4c9a",
-        "entity-4630b580713c55d75e1e6f24",
-        "entity-920b2c7882c6b162003e85df",
-        "entity-d5bf3e8aa41b5a6488342f78",
-        "entity-63a0233e04168bd98976accb",
-        "entity-9db11b1b95fc6563b85aa913"
-      ],
-      "complete": false,
-      "characters": 14596
-    },
-    {
       "kind": "provided-in-packet",
-      "handle": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/owner-turns/d915db03-cdda-4440-a3ef-a083f9079a85/request.json",
-      "contentHash": "76cb3de38bb172e17a493230dac9ba2fdbf9475ef2bddd5158b71b0e235094d1",
+      "handle": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/owner-turns/5214b479-d562-44ae-ab7b-5d22144772ea/request.json",
+      "contentHash": "18e8f4f6963ebce57a5ccfd673427fbdd1d6df8d6419f26bf01bb5a2db08c13b",
       "entityIds": [],
       "complete": false,
-      "characters": 238864
+      "characters": 218364
     }
   ]
 }

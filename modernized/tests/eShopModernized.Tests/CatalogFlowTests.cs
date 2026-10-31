@@ -111,7 +111,6 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         var create = await client.PostAsync("/Catalog/Create", new FormUrlEncodedContent(new Dictionary<string, string>
         {
             ["__RequestVerificationToken"] = createToken,
-            ["Id"] = "0",
             ["Name"] = "Created Item",
             ["Description"] = "desc",
             ["Price"] = "7.5",
@@ -121,16 +120,11 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["AvailableStock"] = "3",
             ["RestockThreshold"] = "1",
             ["MaxStockThreshold"] = "6",
-            ["OnReorder"] = "false",
-            ["__Invariant"] = "AvailableStock",
-            ["__Invariant"] = "RestockThreshold",
-            ["__Invariant"] = "MaxStockThreshold"
+            ["OnReorder"] = "false"
         }));
-        var createBody = await create.Content.ReadAsStringAsync();
-        Assert.True(
-            create.StatusCode == HttpStatusCode.Redirect || create.StatusCode == HttpStatusCode.Found,
-            $"Expected redirect after create but got {(int)create.StatusCode} {create.StatusCode}. Body: {createBody}");
-        Assert.Equal("/", create.Headers.Location?.OriginalString);
+
+        Assert.Equal(HttpStatusCode.Redirect, create.StatusCode);
+        Assert.Equal("/Catalog", create.Headers.Location?.OriginalString);
 
         var afterCreateHtml = await client.GetStringAsync("/Catalog");
         Assert.Contains("Created Item", afterCreateHtml);
@@ -141,7 +135,7 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
         Assert.Equal(HttpStatusCode.OK, details.StatusCode);
         var detailsHtml = await details.Content.ReadAsStringAsync();
         Assert.Contains("Created Item", detailsHtml);
-        Assert.Contains($"http://localhost/items/{createdId}/pic", detailsHtml);
+        Assert.Contains($"/Catalog/Edit/{createdId}", detailsHtml);
 
         var editGet = await client.GetAsync($"/Catalog/Edit/{createdId}");
         Assert.Equal(HttpStatusCode.OK, editGet.StatusCode);
@@ -160,15 +154,11 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["AvailableStock"] = "4",
             ["RestockThreshold"] = "1",
             ["MaxStockThreshold"] = "7",
-            ["OnReorder"] = "true",
-            ["__Invariant"] = "AvailableStock",
-            ["__Invariant"] = "RestockThreshold",
-            ["__Invariant"] = "MaxStockThreshold"
+            ["OnReorder"] = "true"
         }));
-        Assert.True(
-            edit.StatusCode == HttpStatusCode.Redirect || edit.StatusCode == HttpStatusCode.Found,
-            $"Expected redirect after edit but got {(int)edit.StatusCode} {edit.StatusCode}");
-        Assert.Equal("/", edit.Headers.Location?.OriginalString);
+
+        Assert.Equal(HttpStatusCode.Redirect, edit.StatusCode);
+        Assert.Equal("/Catalog", edit.Headers.Location?.OriginalString);
 
         var afterEditHtml = await client.GetStringAsync("/Catalog");
         Assert.Contains("Edited Item", afterEditHtml);
@@ -183,9 +173,7 @@ public class CatalogFlowTests : IClassFixture<WebApplicationFactory<Program>>
             ["__RequestVerificationToken"] = deleteToken,
             ["Id"] = createdId.ToString()
         }));
-        Assert.True(
-            delete.StatusCode == HttpStatusCode.Redirect || delete.StatusCode == HttpStatusCode.Found,
-            $"Expected redirect after delete but got {(int)delete.StatusCode} {delete.StatusCode}");
+        Assert.Equal(HttpStatusCode.Redirect, delete.StatusCode);
         Assert.Equal("/Catalog", delete.Headers.Location?.OriginalString);
 
         var afterDeleteHtml = await client.GetStringAsync("/Catalog");

@@ -48,7 +48,7 @@ public class CatalogController(ICatalogService service) : Controller
         if (ModelState.IsValid)
         {
             await service.CreateCatalogItemAsync(catalogItem);
-            return RedirectToAction(nameof(Index));
+            return Redirect("/Catalog");
         }
 
         PopulateSelectLists(catalogItem.CatalogBrandId, catalogItem.CatalogTypeId);
@@ -83,8 +83,25 @@ public class CatalogController(ICatalogService service) : Controller
 
         if (ModelState.IsValid)
         {
-            await service.UpdateCatalogItemAsync(catalogItem);
-            return RedirectToAction(nameof(Index));
+            var existingItem = service.FindCatalogItem(catalogItem.Id);
+            if (existingItem == null)
+            {
+                return NotFound();
+            }
+
+            existingItem.Name = catalogItem.Name;
+            existingItem.Description = catalogItem.Description;
+            existingItem.Price = catalogItem.Price;
+            existingItem.PictureFileName = catalogItem.PictureFileName;
+            existingItem.CatalogBrandId = catalogItem.CatalogBrandId;
+            existingItem.CatalogTypeId = catalogItem.CatalogTypeId;
+            existingItem.AvailableStock = catalogItem.AvailableStock;
+            existingItem.RestockThreshold = catalogItem.RestockThreshold;
+            existingItem.MaxStockThreshold = catalogItem.MaxStockThreshold;
+            existingItem.OnReorder = catalogItem.OnReorder;
+
+            await service.UpdateCatalogItemAsync(existingItem);
+            return Redirect("/Catalog");
         }
 
         PopulateSelectLists(catalogItem.CatalogBrandId, catalogItem.CatalogTypeId);
@@ -118,7 +135,7 @@ public class CatalogController(ICatalogService service) : Controller
             await service.RemoveCatalogItemAsync(catalogItem);
         }
 
-        return RedirectToAction(nameof(Index));
+        return Redirect("/Catalog");
     }
 
     private void ChangeUriPlaceholder(IEnumerable<CatalogItem> items)
