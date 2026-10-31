@@ -4,11 +4,17 @@
 param([string]$Root = "$PSScriptRoot/../modernized", [string]$Evidence = "$PSScriptRoot/../evidence/modern", [int]$Port = 5080)
 $ErrorActionPreference = 'Continue'
 New-Item -ItemType Directory -Force $Evidence | Out-Null
+if (-not (Test-Path $Root)) { Write-Host "No modernized/ folder on this ref yet - nothing to verify."; exit 0 }
 $Root = (Resolve-Path $Root).Path
 $summary = [ordered]@{ root = $Root }
 
+$projects = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Where-Object FullName -notmatch '[\\/](bin|obj|\.specsmith)[\\/]'
+# The generated app may hold several csproj files in one folder (e.g. verification console apps);
+# pick the ASP.NET Core Web SDK project, preferring the one that is not a verification harness.
+$web = $projects | Where-Object { (Get-Content $_.FullName -Raw) -match 'Sdk="Microsoft\.NET\.Sdk\.Web"' } |
+  Sort-Object { $_.BaseName -match 'Verif|Test' }, { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1
 $entry = Get-ChildItem $Root -Recurse -Include *.sln, *.slnx -File | Where-Object FullName -notmatch '[\\/](bin|obj)[\\/]' | Sort-Object { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1
-if (-not $entry) { $entry = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Sort-Object { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1 }
+if (-not $entry) { $entry = if ($web) { $web } else { $projects | Sort-Object { $_.FullName.Split([IO.Path]::DirectorySeparatorChar).Count } | Select-Object -First 1 } }
 $summary.buildEntry = $entry.FullName.Substring($Root.Length)
 Write-Host "Build entry: $($entry.FullName)"
 
@@ -18,10 +24,10 @@ $log = Get-Content (Join-Path $Evidence 'modern-build.log') -Raw
 $summary.buildWarnings = ([regex]::Match($log, '(\d+) Warning\(s\)')).Groups[1].Value
 $summary.buildErrors = ([regex]::Match($log, '(\d+) Error\(s\)')).Groups[1].Value
 
-$testProjects = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Where-Object { (Get-Content $_.FullName -Raw) -match 'Microsoft\.NET\.Test\.Sdk|xunit|nunit|MSTest' }
+$testProjects = $projects | Where-Object { (Get-Content $_.FullName -Raw) -match 'Microsoft\.NET\.Test\.Sdk|xunit|nunit|MSTest' }
 $summary.testProjects = @($testProjects | ForEach-Object { $_.FullName.Substring($Root.Length) })
 if ($testProjects) {
-  dotnet test $entry.FullName -c Release --no-build --logger "trx;LogFileName=tests.trx" --results-directory (Join-Path $Evidence 'tests') 2>&1 | Tee-Object (Join-Path $Evidence 'modern-test.log')
+  $testProjects | ForEach-Object { dotnet test $_.FullName -c Release --logger "trx;LogFilePrefix=$($_.BaseName)" --results-directory (Join-Path $Evidence 'tests') 2>&1 } | Tee-Object (Join-Path $Evidence 'modern-test.log')
   $summary.testExit = $LASTEXITCODE
   $tlog = Get-Content (Join-Path $Evidence 'modern-test.log') -Raw
   $m = [regex]::Matches($tlog, '(Passed|Failed)!\s+-\s+Failed:\s+(\d+),\s+Passed:\s+(\d+),\s+Skipped:\s+(\d+),\s+Total:\s+(\d+)')
@@ -29,7 +35,6 @@ if ($testProjects) {
   $summary.testsPassed = ($m | ForEach-Object { [int]$_.Groups[3].Value } | Measure-Object -Sum).Sum
 }
 
-$web = Get-ChildItem $Root -Recurse -Filter *.csproj -File | Where-Object { (Get-Content $_.FullName -Raw) -match 'Sdk="Microsoft\.NET\.Sdk\.Web"' } | Select-Object -First 1
 $summary.webProject = if ($web) { $web.FullName.Substring($Root.Length) } else { $null }
 if ($web -and $summary.buildExit -eq 0) {
   $env:ASPNETCORE_URLS = "http://localhost:$Port"; $env:ASPNETCORE_ENVIRONMENT = 'Development'; $env:DOTNET_ENVIRONMENT = 'Development'
