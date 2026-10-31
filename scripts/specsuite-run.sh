@@ -13,6 +13,21 @@ export HOME="${HOME:-/tmp/specsuite-run}"; mkdir -p "$HOME" "$WORK/logs"
 export NODE_OPTIONS="--max-old-space-size=6144"
 export FORCE_COLOR=0 DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1
 export AZURE_OPENAI_GPT_BASE="${AZURE_OPENAI_GPT_API_BASE:-}"
+# The deployed image lacks procps, but SpecSmith V5 runs `ps -axo pid=,pgid=,stat=`
+# to confirm killed process groups are quiescent. Provide that exact form from /proc.
+if ! command -v ps >/dev/null 2>&1; then
+  mkdir -p "$HOME/bin"
+  cat > "$HOME/bin/ps" <<'SH'
+#!/usr/bin/env bash
+[ "$*" = "-axo pid=,pgid=,stat=" ] || { echo "ps shim: unsupported args: $*" >&2; exit 1; }
+for f in /proc/[0-9]*/stat; do
+  read -r line < "$f" 2>/dev/null || continue
+  set -- ${line##*) }
+  p="${f#/proc/}"; echo "${p%/stat} $3 $1"
+done
+SH
+  chmod +x "$HOME/bin/ps"; export PATH="$HOME/bin:$PATH"
+fi
 LOADER_FORGE=/app/specforge/node_modules/tsx/dist/loader.mjs
 LOADER_SMITH=/app/specsmith/node_modules/tsx/dist/loader.mjs
 REPO_DIR="$WORK/repo"
