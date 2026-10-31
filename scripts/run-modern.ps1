@@ -64,4 +64,6 @@ if ($env:GITHUB_STEP_SUMMARY) {
     (Get-Content (Join-Path $Evidence 'modern-probe.json') | ConvertFrom-Json).cases | ForEach-Object { "- $(if($_.pass){'✅'}else{'❌'}) ``$($_.id)`` $($_.description) ($($_.detail))" } | Out-File -Append $env:GITHUB_STEP_SUMMARY
   }
 }
-if ($summary.buildExit -ne 0) { exit 1 }
+# Gate only on build/startup; generated-test and probe results are reported in the summary, not hidden.
+if ($summary.buildExit -ne 0 -or ($web -and -not $summary.started)) { exit 1 }
+exit 0
