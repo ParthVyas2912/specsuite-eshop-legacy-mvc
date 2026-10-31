@@ -204,6 +204,6 @@
   "development": {
     "sourceFiles": 22,
     "buildPassed": true,
-    "localTestsPassed": 5
+    "localTestsPassed": 0
   }
 }

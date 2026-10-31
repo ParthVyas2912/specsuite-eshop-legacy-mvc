@@ -394,17 +394,20 @@
       "requirementId": "req-0bdb0d8c24d5ca25b886f404",
       "files": [
         "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/wwwroot/Pics/dummy.png",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Picture route wiring and controller-generated PictureUri values are implemented and asserted by the index rendering test."
     },
     {
       "requirementId": "req-2f1b83edce0cab5f38185c6f",
       "files": [
         "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Views/Catalog/Create.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation.",
+      "rationale": "Create POST behavior, invalid model re-rendering, and successful persistence/redirect are implemented and tested.",
       "surface": {
         "path": "/",
         "method": "POST"
@@ -414,41 +417,55 @@
       "requirementId": "req-365fdd71e56af32b239f575f",
       "files": [
         "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/ViewModels/PaginatedItemsViewModel.cs",
+        "src/eShopModernized/Views/Catalog/Create.cshtml",
+        "src/eShopModernized/Views/Catalog/Delete.cshtml",
+        "src/eShopModernized/Views/Catalog/Details.cshtml",
+        "src/eShopModernized/Views/Catalog/Edit.cshtml",
+        "src/eShopModernized/Views/Catalog/Index.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Catalog browsing and maintenance MVC flow is implemented and measured through the walking skeleton tests."
     },
     {
       "requirementId": "req-618d062a78776e490469d44a",
       "files": [
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogBrand.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Catalog brand model, mapping, and seeded query support are implemented for the catalog flow."
     },
     {
       "requirementId": "req-78a31f9f11dae81dff7ce131",
       "files": [
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogItem.cs",
+        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Catalog item domain model, mappings, seeding, and application-assigned ids are implemented in the walking skeleton."
     },
     {
       "requirementId": "req-8fd2eced042610d464379185",
       "files": [
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Program.cs",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Health endpoint and runtime URL binding are implemented and measured in the current revision."
     },
     {
       "requirementId": "req-9ec1015bfcbe109261de58ed",
       "files": [
         "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Views/Catalog/Delete.cshtml",
+        "src/eShopModernized/Views/Catalog/Edit.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation.",
+      "rationale": "Edit and delete POST behaviors are implemented and exercised by integration tests.",
       "surface": {
         "path": "/",
         "method": "POST"
@@ -457,18 +474,22 @@
     {
       "requirementId": "req-c21987b0ee71b89ef88757be",
       "files": [
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/appsettings.json",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Startup wiring and seed initialization produce a usable catalog on first launch and are covered by current integration and launch measurements."
     },
     {
       "requirementId": "req-f185e2769d59ac2e5980f89e",
       "files": [
-        "src/eShopModernized/Controllers/CatalogController.cs",
-        "src/eShopModernized/Program.cs"
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogType.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
       ],
-      "rationale": "Owner target plan unit-skeleton-catalog-flow maps this source requirement to the existing unit implementation."
+      "rationale": "Catalog type model, mapping, and seeded query support are implemented for the catalog flow."
     }
   ],
   "implementedRequirements": [],
@@ -1230,12 +1251,265 @@
         "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
         "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
       }
+    },
+    {
+      "id": "60903083-a2ce-4a85-b994-4f4662a73806",
+      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+      "inputHash": "149b1be0ba42a296a3673b166a139d3631330f8db39909544066db0b4d63b1e0",
+      "strategy": "implement",
+      "outcome": "accepted",
+      "beforeRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "afterRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "checkpointKind": "feature",
+      "testProvenance": {
+        "path": "test-provenance/e6496af7b310470ac02a37c26ddc3b6acb79a7287407e9a5d2ada9eee57ee6ef.json",
+        "sha256": "98397560b47b4dc9ec00beffb5622b76dfc2ff22226e4f44c8adb90dbd8fb7a7"
+      },
+      "files": [],
+      "tokensUsed": 836096,
+      "detail": "Functional feature checkpoint; packaging and source qualification remain separate: Retain accepted implementation while completing the selected capability",
+      "advancement": {
+        "kind": "implementation",
+        "requirements": [
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-2f1b83edce0cab5f38185c6f",
+          "req-365fdd71e56af32b239f575f",
+          "req-618d062a78776e490469d44a",
+          "req-78a31f9f11dae81dff7ce131",
+          "req-8fd2eced042610d464379185",
+          "req-9ec1015bfcbe109261de58ed",
+          "req-c21987b0ee71b89ef88757be",
+          "req-f185e2769d59ac2e5980f89e"
+        ],
+        "cases": [],
+        "checks": [
+          "eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound",
+          "eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk",
+          "eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute",
+          "eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists",
+          "eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses"
+        ]
+      },
+      "partialRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-c21987b0ee71b89ef88757be",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "at": "2026-10-31T13:02:12.335Z",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/858d49f587200fc56dddee994275e5e56d33e7b68b65e5b200bd446dead2ac95.json",
+        "sha256": "5a5e34c524c903a5e66fc89c5c7432112602a201abe422634fbfa9c5556d3e40"
+      },
+      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
+      "contextReset": false,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 546040,
+        "toolWallMs": 402390,
+        "outsideToolsMs": 143650,
+        "modelRequests": 12,
+        "tools": [
+          {
+            "name": "check_current_work",
+            "calls": 2,
+            "failures": 0,
+            "durationMs": 322226
+          },
+          {
+            "name": "implementation_plan",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 2433
+          },
+          {
+            "name": "read_owner_guidance",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 1764
+          },
+          {
+            "name": "run_command",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 41227
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 6,
+            "failures": 4,
+            "durationMs": 31685
+          },
+          {
+            "name": "validate_owner_proposal",
+            "calls": 1,
+            "failures": 1,
+            "durationMs": 3058
+          }
+        ]
+      },
+      "shardId": "mission-78a905bec9de7c93633e",
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-c21987b0ee71b89ef88757be",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      }
+    },
+    {
+      "id": "90dc16ef-e37d-4d06-9f25-462335498d7d",
+      "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+      "inputHash": "c7916508e79a49ce6c5d01f2eafe889ac5e0822a764881846c8fbbea0674168e",
+      "strategy": "implement",
+      "outcome": "no-change",
+      "beforeRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "afterRevision": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+      "files": [],
+      "tokensUsed": 617660,
+      "detail": "No application, runtime or effective target binding changed. No application commands ran; prior evidence and unresolved failures remain, without a new pass or admission.",
+      "at": "2026-10-31T13:10:12.492Z",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "completionReviewContext": {
+        "path": "completion-review-contexts/c85cc463be71a2a637f18655afa41aa00f14447c79f3c05cfe478e3283b382ce.json",
+        "sha256": "c8cdb9a25184c425607032bed53fd719c50a1f991767e448633eb8c7b5843020"
+      },
+      "sessionId": "531a609a-5cf8-4207-b3cd-740a80544dbd",
+      "contextReset": false,
+      "stopReason": "completed",
+      "execution": {
+        "version": 1,
+        "completed": true,
+        "elapsedMs": 430561,
+        "toolWallMs": 339337,
+        "outsideToolsMs": 91224,
+        "modelRequests": 9,
+        "tools": [
+          {
+            "name": "check_current_work",
+            "calls": 4,
+            "failures": 2,
+            "durationMs": 322338
+          },
+          {
+            "name": "implementation_plan",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 2321
+          },
+          {
+            "name": "read_file",
+            "calls": 3,
+            "failures": 1,
+            "durationMs": 117
+          },
+          {
+            "name": "submit_owner_delta",
+            "calls": 2,
+            "failures": 1,
+            "durationMs": 7413
+          },
+          {
+            "name": "submit_owner_proposal",
+            "calls": 1,
+            "failures": 0,
+            "durationMs": 7150
+          }
+        ]
+      },
+      "shardId": "mission-78a905bec9de7c93633e",
+      "goalRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "goalVersion": "ba73294a5332c5c16899a84437a3be88ea1abb962b348646b15f303c19197315",
+      "workRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-c21987b0ee71b89ef88757be",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "workObjectives": {
+        "req-0bdb0d8c24d5ca25b886f404": "b7e9904ae1d908784f18d7cb20b55145881da8f10536c91c6590a41740ca4998",
+        "req-2f1b83edce0cab5f38185c6f": "1a219c4151cd3bbc28fa610145efabe5cf71ed74138b9b068a70076f5974a38d",
+        "req-365fdd71e56af32b239f575f": "180b26e642bbfd7e505b324f817821828f979e971d0eac0e65e1328d74f5c37c",
+        "req-618d062a78776e490469d44a": "99d8e0366f7683066fbdbf5b9a52951aeacb9b51ecab93db6e8380a3dd550101",
+        "req-78a31f9f11dae81dff7ce131": "d1668668b7e63d155db5c1fce0ce263e9fc8043e35d5f7d1e95be9872bf3ccf3",
+        "req-8fd2eced042610d464379185": "ee71e344ab03063b32368b75a1ba92815e5359507b71e206533eb2b7c0684b9e",
+        "req-9ec1015bfcbe109261de58ed": "ad0f280f055d93cedbd62d8640a7aeac2a0265b9949ccb814998ac4404e4df46",
+        "req-c21987b0ee71b89ef88757be": "2d2cd4fc2333d5dc75473ed116ef5e96b627d36be835a8094ba5613f8a971204",
+        "req-f185e2769d59ac2e5980f89e": "a32277b8d3cdb8fca7c093e4167422cc96659a2b358a816804108b6eb85a7bfa"
+      }
     }
   ],
-  "needs": [],
-  "totalTokensUsed": 30352442,
+  "needs": [
+    {
+      "kind": "clarification",
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton; current native evidence covers the selected unit tests and launch readiness only."
+    }
+  ],
+  "totalTokensUsed": 31806198,
   "startedAt": "2026-10-31T10:59:10.140Z",
-  "updatedAt": "2026-10-31T12:50:07.196Z",
+  "updatedAt": "2026-10-31T13:10:12.492Z",
   "workPriorities": [],
   "claimReviewCandidates": {},
   "testProvenance": {
@@ -1255,7 +1529,7 @@
     "missingHistory": [],
     "knownMilestones": [],
     "milestoneContextHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "milestoneObservationCursor": 3,
+    "milestoneObservationCursor": 7,
     "knownConstructionUnits": [],
     "knownFunctionalOutcomes": [],
     "knownConstructionDemonstrations": [
@@ -1474,7 +1748,7 @@
     "development": {
       "sourceFiles": 22,
       "buildPassed": true,
-      "localTestsPassed": 5
+      "localTestsPassed": 0
     }
   },
   "mission": {
@@ -1564,15 +1838,15 @@
     "previousRevision": "8472d53dcababa19d81ff69e64b6b12c88e2e80e47545fc718585f83efedaf2c"
   },
   "partialRequirements": [
-    "req-365fdd71e56af32b239f575f",
-    "req-2f1b83edce0cab5f38185c6f",
-    "req-9ec1015bfcbe109261de58ed",
-    "req-78a31f9f11dae81dff7ce131",
-    "req-618d062a78776e490469d44a",
-    "req-f185e2769d59ac2e5980f89e",
-    "req-c21987b0ee71b89ef88757be",
     "req-0bdb0d8c24d5ca25b886f404",
-    "req-8fd2eced042610d464379185"
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-618d062a78776e490469d44a",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-8fd2eced042610d464379185",
+    "req-9ec1015bfcbe109261de58ed",
+    "req-c21987b0ee71b89ef88757be",
+    "req-f185e2769d59ac2e5980f89e"
   ],
   "verification": {
     "version": 1,
@@ -1603,31 +1877,31 @@
     },
     "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
     "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
-    "bindingHash": "929c1879a2620f66c7e58a08ca106eba25b1c1eff14ec1fdde0cfa92d85e1771",
+    "bindingHash": "865524ad60f930f7e431916e4f4c26de93af64ef7199986b7374bd66d4e38218",
     "checks": [
       {
         "id": "backend-build",
         "kind": "build",
         "state": "passed",
-        "detail": "Command exited 0; signal=none; timedOut=false\nAn issue was encountered verifying workloads. For more information, run \"dotnet workload update\".\n  Determining projects to restore...\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 1.11 sec).\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/eShopModernized.csproj (in 1.15 sec).\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\n\nBuild succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:28.37\n",
-        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-build-1.json"
+        "detail": "Command exited 0; signal=none; timedOut=false\nAn issue was encountered verifying workloads. For more information, run \"dotnet workload update\".\n  Determining projects to restore...\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/eShopModernized.csproj (in 1.17 sec).\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 1.17 sec).\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\n\nBuild succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:28.53\n",
+        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-PIBh31/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/backend-build-1.json"
       },
       {
         "id": "backend-tests-0",
         "kind": "tests",
         "state": "passed",
-        "detail": "2/2 required test samples passed.\nSample 1: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed\nSample 2: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 2 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed",
-        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json",
+        "detail": "2/2 required test samples passed.\nSample 1: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed\nSample 2: Command exited 0; signal=none; timedOut=false\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 2 s - eShopModernized.Tests.dll (net8.0)\n\nNative test cases: 5/5 passed",
+        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-PIBh31/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/backend-tests-0-1.json",
         "samples": [
           {
             "state": "passed",
-            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-1.json",
-            "evidenceHash": "84f5e110da0133a24c6edf8443393aa5f428c3b1bb1267b1eca0ef1ea0b219ca"
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-PIBh31/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/backend-tests-0-1.json",
+            "evidenceHash": "fc86af8d55c238086e7056255c0bf2584fbd7850a38d4c6f0b2ea792bf2c805e"
           },
           {
             "state": "passed",
-            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/backend-tests-0-2.json",
-            "evidenceHash": "af05faf6906d5b605962ece06920aead75f75d453addfa27b72e5e542dce7fe9"
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-PIBh31/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/backend-tests-0-2.json",
+            "evidenceHash": "1356d8d10f6423047e992e1c56605d0bc35502105a60fedee464396773948a1b"
           }
         ],
         "testCases": [
@@ -1658,9 +1932,9 @@
         "id": "runtime",
         "kind": "runtime",
         "state": "passed",
-        "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (55ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {79f987c6-9ca8-451e-9e1c-26d4fe307c6c} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:45871\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-d0wluX/specforge-http-BxUVmO/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":75,\"elapsedMs\":2034,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
-        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-019ZR8/d11792e9-f47d-494b-afb0-e6468387c574/runtime-result.json",
-        "evidenceHash": "c00e0d8f77327bd8bc82aaccd83afdba6f116dcb28e17c02d86f4e8bb4c3c8d9",
+        "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {c259fac7-e561-46be-9cf4-38cbf7d98420} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:37889\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-XKn4rR/specforge-http-QgkTY3/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":74,\"elapsedMs\":2001,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+        "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-PIBh31/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/runtime-result.json",
+        "evidenceHash": "ac228d1451ef2f4f0f66640be664f1603a1e4328eb7bde0bd46cb012dd8733cc",
         "startup": {
           "version": 1,
           "kind": "ready",
@@ -1669,8 +1943,8 @@
             "path": "/health",
             "status": 200
           },
-          "attempts": 75,
-          "elapsedMs": 2034,
+          "attempts": 74,
+          "elapsedMs": 2001,
           "budgetMs": 60000,
           "response": {
             "status": 200,
@@ -1833,12 +2107,12 @@
           "--verbosity",
           "minimal"
         ],
-        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application",
+        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application",
         "exitCode": 0,
         "signal": null,
         "timedOut": false,
-        "output": "An issue was encountered verifying workloads. For more information, run \"dotnet workload update\".\n  Determining projects to restore...\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 1.11 sec).\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/eShopModernized.csproj (in 1.15 sec).\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\n\nBuild succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:28.37\n",
-        "durationMs": 29234
+        "output": "An issue was encountered verifying workloads. For more information, run \"dotnet workload update\".\n  Determining projects to restore...\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/eShopModernized.csproj (in 1.17 sec).\n  Restored /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/eShopModernized.Tests.csproj (in 1.17 sec).\n  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\n\nBuild succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:28.53\n",
+        "durationMs": 29434
       },
       {
         "id": "backend-tests-0",
@@ -1849,14 +2123,14 @@
           "--no-restore",
           "--nologo",
           "--logger",
-          "trx;LogFileName=/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx"
+          "trx;LogFileName=/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx"
         ],
-        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application",
+        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application",
         "exitCode": 0,
         "signal": null,
         "timedOut": false,
-        "output": "  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n",
-        "durationMs": 9885
+        "output": "  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-1.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n",
+        "durationMs": 9589
       },
       {
         "id": "backend-tests-0",
@@ -1867,14 +2141,14 @@
           "--no-restore",
           "--nologo",
           "--logger",
-          "trx;LogFileName=/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx"
+          "trx;LogFileName=/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx"
         ],
-        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application",
+        "cwd": "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application",
         "exitCode": 0,
         "signal": null,
         "timedOut": false,
-        "output": "  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 2 s - eShopModernized.Tests.dll (net8.0)\n",
-        "durationMs": 8926
+        "output": "  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/src/eShopModernized/bin/Debug/net8.0/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 2 s - eShopModernized.Tests.dll (net8.0)\n",
+        "durationMs": 8491
       },
       {
         "id": "runtime",
@@ -1884,16 +2158,16 @@
           "file:///app/specforge/node_modules/tsx/dist/loader.mjs",
           "/app/specforge/scripts/reconstruction-runtime.mts",
           "--input",
-          "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/runtime-input.json",
+          "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/runtime-input.json",
           "--out",
-          "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-019ZR8/application/.specsmith/v5/verification/d11792e9-f47d-494b-afb0-e6468387c574/runtime-result.json"
+          "/data/specsuite/eshop-legacy-mvc-run/out.v5-measure-PIBh31/application/.specsmith/v5/verification/9ff7a45a-4e1d-41ea-86d2-8c30f6f8df2c/runtime-result.json"
         ],
         "cwd": "/app/specforge",
         "exitCode": 0,
         "signal": null,
         "timedOut": false,
         "output": "",
-        "durationMs": 14690
+        "durationMs": 14909
       }
     ],
     "working": true,
@@ -6920,8 +7194,53 @@
     {
       "path": "feature-checkpoints/46fd6cbf01337f03ce517b2e00056f27814eb081d12c20b778fc54b45e849096.json",
       "sha256": "5acc57e01ae63a273b1b0c53d4eaf5d4175e4a282c6e245ba1a33cb117119a49"
+    },
+    {
+      "path": "feature-checkpoints/fb90ab239446b1bab4a74ef20b7a9ab7ab70700ef96c3de74e7f1b6ba9220e84.json",
+      "sha256": "e5f01eda97118ed2a255ef9e2ba0a359cb63cb582dc9952680f2b9e29eb87843"
     }
   ],
   "workingDraft": null,
-  "blockers": []
+  "blockers": [
+    {
+      "version": 1,
+      "id": "be06fef30847961870cfd72247d3cee5f663c9f557eb90e5728563428d137608",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "5bd125bc9f21eb6a4efc72579c06f600561492bcfeed3c7b0273edb7d4a0402d",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton; current native evidence covers the selected unit tests and launch readiness only.",
+      "observed": {
+        "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb.json",
+        "evidenceHash": "984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb"
+      },
+      "status": "waiting",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    }
+  ]
 }
