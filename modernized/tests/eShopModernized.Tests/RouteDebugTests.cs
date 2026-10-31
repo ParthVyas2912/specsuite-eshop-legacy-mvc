@@ -1,14 +1,13 @@
 using System.Net;
-using Microsoft.AspNetCore.Mvc.Testing;
 using Xunit;
 
 namespace eShopModernized.Tests;
 
-public class RouteDebugTests : IClassFixture<WebApplicationFactory<Program>>
+public class RouteDebugTests : IClassFixture<CustomWebApplicationFactory>
 {
-    private readonly WebApplicationFactory<Program> _factory;
+    private readonly CustomWebApplicationFactory _factory;
 
-    public RouteDebugTests(WebApplicationFactory<Program> factory)
+    public RouteDebugTests(CustomWebApplicationFactory factory)
     {
         _factory = factory;
     }

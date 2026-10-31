@@ -6,11 +6,11 @@ using Xunit;
 
 namespace eShopModernized.Tests;
 
-public class PictureAndApiFlowTests : IClassFixture<WebApplicationFactory<Program>>
+public class PictureAndApiFlowTests : IClassFixture<CustomWebApplicationFactory>
 {
-    private readonly WebApplicationFactory<Program> _factory;
+    private readonly CustomWebApplicationFactory _factory;
 
-    public PictureAndApiFlowTests(WebApplicationFactory<Program> factory)
+    public PictureAndApiFlowTests(CustomWebApplicationFactory factory)
     {
         _factory = factory;
     }

@@ -1,15 +1,17 @@
 {
   "version": 1,
-  "id": "8d27a351-95e2-4297-9cd0-a64a2489c26a",
+  "id": "04f34d23-34c1-4391-b2f1-918cf5c4226c",
   "application": "/data/specsuite/eshop-legacy-mvc-run/out",
-  "root": "/data/specsuite/eshop-legacy-mvc-run/out.v5-prepared-uuUwHO",
-  "revision": "749ff665ff521e7d7f42617f4877ea7375b440258e6983569ed8107c35809234",
+  "root": "/data/specsuite/eshop-legacy-mvc-run/out.v5-prepared-DIkepe",
+  "revision": "9198bc2785d35a1018b2987ecdb08ed5cc301b09e35bf7256d4b49900cddd3fa",
   "directories": [
     "src/eShopModernized/bin",
-    "src/eShopModernized/obj"
+    "src/eShopModernized/obj",
+    "tests/eShopModernized.Tests/bin",
+    "tests/eShopModernized.Tests/obj"
   ],
   "status": "restored",
-  "runtimeHash": "49583df29f945867032529a29bfc8a14ae25faf4dafd23d32caee2c877d26b2f",
-  "ambientHash": "2d0ac8f6bb491cf9e07a5935d0376b3998f1158e1f428c7ac3cd156120a058e1",
-  "artifactsHash": "0be397d93c1cc8db0f5aae05b1385a63cc1628a3e52383c1113ea492f6b90836"
+  "runtimeHash": "c33ad34b3fc1b165ec05dc2c86e9d355b00410d8a9e4388e4989e85126d8cb8a",
+  "ambientHash": "bd28bee86967e48bc0510327c4986eef93d6c9c70c26b91812eb58323093e62a",
+  "artifactsHash": "d2bcced218985e136b816a33becd60494e97583f03001cee126efeb0eedc3e5e"
 }

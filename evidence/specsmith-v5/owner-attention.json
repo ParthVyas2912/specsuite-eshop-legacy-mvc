@@ -3,9 +3,9 @@
   "authority": "owner-attention-not-scope-reduction-or-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "acceptedApplicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
-  "workingApplicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+  "workingApplicationHash": "9198bc2785d35a1018b2987ecdb08ed5cc301b09e35bf7256d4b49900cddd3fa",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
-  "bindingsHash": "7252343badb9879c2843790caee7e90fa1bfcc12fd08b7dceb0a5b4363947b4f",
+  "bindingsHash": "41dfac541872b05eb931f24c82e8675fbbf5dc61e0c3eff673c077e2e6cd4dd7",
   "runtimeHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
   "missionRevision": "c1a252a824703d8bd7d1455c7295d0a7dbaa3cc163dd1313deea7525adec8fc5",
   "requirements": [
@@ -59,5 +59,5 @@
   "causalFailures": [],
   "completeParent": "read_mission; .specsmith/v5/outcome-work.json; .specsmith/v5/spec/index.json",
   "rule": "Active attention narrows supplied context, not file ownership, whole-parent obligations, native preservation, spending or completion.",
-  "identity": "4b50691b79a676cd4ae6489f1b9b77d5b477a1bd4c509432cdd0ae9bf5c7612e"
+  "identity": "882667dd090f5d9b74a762a3e1ca74a2150b9a9aca30d9e43348ac013d152d7a"
 }
