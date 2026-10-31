@@ -16,14 +16,19 @@ jobs:
       - uses: nuget/setup-nuget@v2
 
       - name: Restore (packages.config)
-        run: nuget restore legacy/eShopLegacyMVC.sln -NonInteractive
+        run: |
+          New-Item -ItemType Directory -Force evidence | Out-Null
+          nuget restore legacy/eShopLegacyMVC.sln -NonInteractive
 
+      # eShopLegacy.Utilities targets net461, whose developer pack is not on windows-2022 images.
+      # Compiling it against the 4.7.2 reference assemblies (a superset) changes no source code.
       - name: Build + publish (MSBuild, Release)
         run: >
           msbuild legacy/eShopLegacyMVC.sln /m /nologo /v:minimal
-          /p:Configuration=Release /p:DeployOnBuild=true /p:WebPublishMethod=FileSystem
-          /p:PublishUrl=${{ github.workspace }}\publish\legacy /p:DeleteExistingFiles=true
-          /flp:logfile=${{ github.workspace }}\evidence\legacy-build.log;verbosity=normal
+          /p:Configuration=Release /p:TargetFrameworkVersion=v4.7.2
+          /p:DeployOnBuild=true /p:WebPublishMethod=FileSystem
+          "/p:PublishUrl=${{ github.workspace }}\publish\legacy" /p:DeleteExistingFiles=true
+          "/flp:logfile=${{ github.workspace }}\evidence\legacy-build.log;verbosity=normal"
 
       - name: Run on IIS Express + SQL Server LocalDB and probe behaviour
         shell: pwsh
