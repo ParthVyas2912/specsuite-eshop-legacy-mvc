@@ -112,3 +112,83 @@
 [v5:event] {"type":"v5-owner","message":"tool-running: implementation_plan","timestamp":"2026-10-31T05:09:14.961Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
 [v5:event] {"type":"v5-owner","message":"implementation_plan","timestamp":"2026-10-31T05:09:15.031Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
 [v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:09:15.584Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: implementation_plan","timestamp":"2026-10-31T05:10:02.813Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"implementation_plan","timestamp":"2026-10-31T05:10:02.889Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:10:03.537Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: implementation_plan","timestamp":"2026-10-31T05:10:55.455Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"implementation_plan","timestamp":"2026-10-31T05:10:55.515Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"investigating; Prepared exact source work contract (8808 tokens): .specsmith/agentic-context/tool-results/ad89cdea8b1815d2ded15c23a0818017c5f78a29a4ae7b57c1a47c96450099af.txt. No implementation or passing evidence inferred.","timestamp":"2026-10-31T05:10:56.577Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:10:57.124Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: list_files","timestamp":"2026-10-31T05:11:01.848Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"list_files","timestamp":"2026-10-31T05:11:01.886Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: read_work_context","timestamp":"2026-10-31T05:11:01.986Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"read_work_context: platform-bootstrap","timestamp":"2026-10-31T05:11:02.054Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:11:02.894Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: run_command","timestamp":"2026-10-31T05:11:05.523Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"run_command: dotnet","timestamp":"2026-10-31T05:11:05.790Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:11:29.792Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: list_files","timestamp":"2026-10-31T05:11:32.950Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"list_files","timestamp":"2026-10-31T05:11:32.999Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: read_file","timestamp":"2026-10-31T05:11:33.215Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"read_file: src/Program.cs","timestamp":"2026-10-31T05:11:33.245Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: read_file","timestamp":"2026-10-31T05:11:33.346Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"read_file: src/Views/Shared/_Layout.cshtml","timestamp":"2026-10-31T05:11:33.376Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: read_file","timestamp":"2026-10-31T05:11:33.475Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"read_file: src/Views/Shared/_ValidationScriptsPartial.cshtml","timestamp":"2026-10-31T05:11:33.526Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:11:33.887Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:11:40.534Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Controllers/HomeController.cs","timestamp":"2026-10-31T05:11:44.486Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:11:54.426Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Controllers/ApiController.cs","timestamp":"2026-10-31T05:11:57.847Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:12:08.842Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Services/ICatalogService.cs","timestamp":"2026-10-31T05:12:12.556Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:12:22.990Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Services/CatalogService.cs","timestamp":"2026-10-31T05:12:26.551Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:12:37.196Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Views/Catalog/Index.cshtml","timestamp":"2026-10-31T05:12:40.844Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:12:51.711Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Views/Shared/Error.cshtml","timestamp":"2026-10-31T05:12:55.337Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:13:06.568Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:13:16.659Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Controllers/CatalogController.cs","timestamp":"2026-10-31T05:13:20.854Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:13:31.853Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Models/ErrorViewModel.cs","timestamp":"2026-10-31T05:13:35.416Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:13:45.907Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Program.cs","timestamp":"2026-10-31T05:13:49.598Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:14:00.541Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Views/Shared/_Layout.cshtml","timestamp":"2026-10-31T05:14:04.373Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:14:15.087Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Views/Home/Error.cshtml","timestamp":"2026-10-31T05:14:18.622Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:14:29.558Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: write_file","timestamp":"2026-10-31T05:14:32.409Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"write_file: src/Views/Shared/Error.cshtml","timestamp":"2026-10-31T05:14:36.004Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:14:46.769Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: run_command","timestamp":"2026-10-31T05:14:49.123Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"run_command: dotnet","timestamp":"2026-10-31T05:14:52.784Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:15:23.204Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: submit_owner_delta","timestamp":"2026-10-31T05:15:33.491Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"submit_owner_delta","timestamp":"2026-10-31T05:15:37.178Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:15:47.781Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: submit_owner_proposal","timestamp":"2026-10-31T05:15:54.939Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"submit_owner_proposal","timestamp":"2026-10-31T05:15:58.118Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:16:05.680Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: submit_owner_proposal","timestamp":"2026-10-31T05:16:11.434Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"submit_owner_proposal","timestamp":"2026-10-31T05:16:14.822Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"generating","timestamp":"2026-10-31T05:16:22.513Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"tool-running: submit_owner_proposal","timestamp":"2026-10-31T05:16:28.488Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"submit_owner_proposal","timestamp":"2026-10-31T05:16:31.989Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"handoff","timestamp":"2026-10-31T05:17:03.695Z","data":{"turn":1,"maximum":60,"strategy":"implement","shard":"mission-78a905bec9de7c93633e"}}
+[v5:event] {"type":"v5-owner","message":"Primary owner send measured; time outside tools includes model, retry and orchestration overhead, not pure model latency","timestamp":"2026-10-31T05:17:04.066Z","data":{"turn":1,"execution":{"version":1,"completed":true,"elapsedMs":926134,"toolWallMs":308911,"outsideToolsMs":617223,"modelRequests":36,"tools":[{"name":"implementation_plan","calls":12,"failures":10,"durationMs":3833},{"name":"list_files","calls":3,"failures":0,"durationMs":217},{"name":"read_file","calls":4,"failures":0,"durationMs":161},{"name":"read_input_artifact","calls":5,"failures":2,"durationMs":504},{"name":"read_spec_entity","calls":5,"failures":0,"durationMs":979},{"name":"read_target_contract","calls":1,"failures":0,"durationMs":2100},{"name":"read_work_context","calls":6,"failures":3,"durationMs":1385},{"name":"run_command","calls":2,"failures":0,"durationMs":57615},{"name":"search_files","calls":3,"failures":1,"durationMs":217},{"name":"search_spec","calls":4,"failures":0,"durationMs":560},{"name":"submit_owner_delta","calls":1,"failures":1,"durationMs":13925},{"name":"submit_owner_proposal","calls":3,"failures":2,"durationMs":56121},{"name":"write_file","calls":12,"failures":0,"durationMs":171299}]}}}
+[v5:event] {"type":"v5-verification","message":"Measuring a functional feature checkpoint; clean packaging, exact source fidelity and live assurance remain separate","timestamp":"2026-10-31T05:17:17.179Z","data":{"scope":"feature","evaluationPlan":{"version":1,"kind":"feature","scope":"feature","source":{"kind":"none"},"assurance":"deferred","outcomes":[]},"interval":0,"bindingChanged":true}}
+✖ spawn ps ENOENT
+[05:18:36.859] ERR EvaluationEngineError: spawn ps ENOENT
+    at verifyV5Candidate (/app/specsmith/src/v5/verification.ts:418:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async Object.measure (/app/specsmith/src/v5/execution-metrics.ts:40:20)
+    at async executeEvaluation (/app/specsmith/src/v5/verification.ts:109:18)
+    at async measureCandidate (/app/specsmith/src/v5/pipeline.ts:1314:26)
+    at async runV5Pipeline (/app/specsmith/src/v5/pipeline.ts:2134:119)
+    at async handleV5Build (/app/specsmith/src/cli/commands/build-v5.ts:134:20)
+    at async handleBuild (/app/specsmith/src/cli/index.ts:853:7)
+    at async Command.<anonymous> (/app/specsmith/src/cli/index.ts:258:7)
+    at async Command.parseAsync (/app/specsmith/node_modules/commander/lib/command.js:1092:5)

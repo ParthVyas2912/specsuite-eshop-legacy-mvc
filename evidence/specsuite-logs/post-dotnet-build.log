@@ -1,0 +1,4 @@
+## dotnet build (inside SpecSuite image, after SpecSmith finished)
+An issue was encountered verifying workloads. For more information, run "dotnet workload update".
+MSBUILD : error MSB1003: Specify a project or solution file. The current working directory does not contain a project or solution file.
+exit=1

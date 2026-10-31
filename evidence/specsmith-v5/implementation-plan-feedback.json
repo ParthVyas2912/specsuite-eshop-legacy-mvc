@@ -3,16 +3,16 @@
   "authority": "plan-validation-feedback-not-approval-or-implementation",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "baseRevision": null,
-  "candidateHash": "51a44a73181b91404e81d0ac200109b885b21ae310f2fc5168829651e864fba7",
-  "detail": "Unit catalog-data-foundation needs 55340 tokens of source contracts for 244 obligations, beyond the configured 48000-token working set. Split it at coherent capability/state/interface boundaries and reuse shared capsules; do not drop source facts or add a giant constraint catch-all.",
+  "candidateHash": "8b73a39c1c5a5b3506f54549503e90c81c41d78be8987d2acaa852d832360d73",
+  "detail": "Unit catalog-walking-skeleton needs 51982 tokens of source contracts for 204 obligations, beyond the configured 48000-token working set. Split it at coherent capability/state/interface boundaries and reuse shared capsules; do not drop source facts or add a giant constraint catch-all.",
   "issues": [
     "Scope anchors are retained but whole aggregate arrays are NOT expanded into this context. Keep their canonical requirement/entity IDs.",
-    "Local source boundaries: 28; interface/schema contracts: 70; complete dependency index: 70.",
-    "Source declarations: 25808 tokens; scoped conditions: 21085; exact local implementation: 5708.",
-    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem: 2641 tokens",
-    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: 1659 tokens",
-    "local models/catalogdbcontext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem: 1189 tokens",
-    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders: 1170 tokens",
-    "local infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile: 1116 tokens"
+    "Local source boundaries: 42; interface/schema contracts: 95; complete dependency index: 95.",
+    "Source declarations: 26810 tokens; scoped conditions: 17019; exact local implementation: 4551.",
+    "local controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: 1123 tokens",
+    "local controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1: 1085 tokens",
+    "local controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1: 1081 tokens",
+    "local controllers/piccontroller.eShopLegacyMVC.Controllers.PicController.Index: 1066 tokens",
+    "local controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Details: 873 tokens"
   ]
 }
