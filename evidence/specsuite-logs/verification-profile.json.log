@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "runtime": {
+    "modality": "http", "paths": ["/health", "/"],
+    "capsule": { "version": 1, "isolation": "synthetic-process", "executable": "dotnet", "entry": "src/eShopModernized/eShopModernized.csproj",
+      "args": ["run", "--project", "{entry}", "--no-build", "--no-restore", "--no-launch-profile", "--urls", "http://127.0.0.1:{port}"],
+      "cwd": "application", "env": { "ASPNETCORE_ENVIRONMENT": "Development", "DOTNET_CLI_TELEMETRY_OPTOUT": "1" }, "secretEnv": {},
+      "ready": { "path": "/health", "status": 200 }, "startupTimeoutMs": 60000, "requestTimeoutMs": 10000,
+      "shutdownTimeoutMs": 5000, "scenarioTimeoutMs": 90000, "maxResponseBytes": 2097152,
+      "applicationCopy": { "maxBytes": 1073741824, "allowInternalSymlinks": true, "excludePaths": ["node_modules"] } }
+  }
+}

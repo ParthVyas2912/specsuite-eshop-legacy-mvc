@@ -1,0 +1,11 @@
+{
+  "remainingMs": 1782133,
+  "finalizationReserveMs": 1800000,
+  "recentWorkAllowanceMs": 639217,
+  "worstObservedWorkMs": 3206511,
+  "workSampleCount": 59,
+  "forecastWindowSize": 6,
+  "reviewAllowanceMs": 639217,
+  "reviewSampleCount": 0,
+  "authority": "work-admission-budget-not-a-delivery-guarantee"
+}

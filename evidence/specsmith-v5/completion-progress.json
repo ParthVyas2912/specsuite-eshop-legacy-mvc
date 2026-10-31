@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "attemptCount": 59,
+  "inheritedAttempts": 0,
+  "nonAdvancingAttempts": 55,
+  "limit": 12,
+  "reviewAfter": 6,
+  "coordinationAttempts": 0,
+  "cancelledAttempts": 1,
+  "blockedAttempts": 0,
+  "verificationAttempts": 0,
+  "nonAdvancingTokens": 82996875,
+  "reviewRequired": true,
+  "exhausted": false,
+  "advisory": false,
+  "stagnationPolicy": "review",
+  "recoveryRequired": true,
+  "knownMilestones": 0,
+  "knownFunctionalOutcomes": 0,
+  "knownConstructionDemonstrations": 11,
+  "knownUnitRequirements": 0,
+  "knownConstructionUnits": 0,
+  "missingHistory": [],
+  "behavioralProgress": {
+    "sinceAttempt": 3,
+    "acceptedSteps": 0,
+    "distinctCases": 0,
+    "authority": "historical-accepted-improvements-not-current-coverage-or-budget-credit"
+  }
+}

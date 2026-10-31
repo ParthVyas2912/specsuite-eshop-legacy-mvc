@@ -1,0 +1,377 @@
+@@FORGE_EVENT@@{"event":"run-start","timestamp":"2026-10-31T04:54:29.881Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+SpecForge v1.0.0 — Codebase-to-Specification Transpiler
+
+Analyzing: /data/specsuite/eshop-legacy-mvc-run/repo/legacy
+Output:    /data/specsuite/eshop-legacy-mvc-run/spec
+LLM telemetry: /data/specsuite/eshop-legacy-mvc-run/spec/llm-telemetry.jsonl
+@@FORGE_EVENT@@{"event":"metric","metrics":{"pid":43,"heapLimitMiB":6192,"heapUsedMiB":66,"rssMiB":280},"timestamp":"2026-10-31T04:54:29.907Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+[Phase 1: Ingestion]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"ingestion","timestamp":"2026-10-31T04:54:29.908Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Scanning project...
+
+[Phase 1: Ingestion]
+  → Scanning directory: /data/specsuite/eshop-legacy-mvc-run/repo/legacy
+  → Detecting frameworks...
+[04:54:30.337] ✓ Detected 2 framework(s): ASP.NET MVC, Entity Framework
+  → Parsing dependencies...
+[04:54:30.368] ✓ Parsed 0 dependencies from 0 manifest(s)
+  → Detecting entry points...
+[04:54:30.369] ✓ Found 0 entry point(s)
+[04:54:30.369] ✓ Scanned 58 files (54 source, 4 config, 0 test)
+[04:54:30.370] ✓ Detected languages: csharp, xml, razor, css, sql, sln
+[04:54:30.370] ✓ Detected frameworks: ASP.NET MVC, Entity Framework
+[04:54:30.370] ✓ Found 0 entry point(s)
+✔   ✓ Scanned 58 files (54 source)
+✔   ✓ Languages: csharp, xml, razor, css, sql, sln
+✔   ✓ Frameworks: ASP.NET MVC 4.6.1, Entity Framework
+✔   ✓ Entry points: 0
+  Completed in 0.5s
+@@FORGE_EVENT@@{"event":"phase-end","phase":"ingestion","timestamp":"2026-10-31T04:54:30.370Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:54:30.383] INF AZURE_AUTH_MODE=identity — authenticating with Entra ID (DefaultAzureCredential).
+[04:54:30.675] INF Azure OpenAI: authenticating via 'managed-identity' (clientId=2bff1ccc-fa58-46fa-b294-504ec6aa6525).
+[04:54:30.675] INF Azure OpenAI: authenticating with Entra ID (DefaultAzureCredential)
+  LLM: azure-openai / gpt-5.4
+✔   ✓ LLM connection established (azure-openai: gpt-5.4)
+
+[Phase 2: Static Analysis]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"static-analysis","timestamp":"2026-10-31T04:54:30.679Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Running static analysis...
+
+[Phase 2: Static Analysis]
+  → Parsing 54 source file(s)...
+[04:54:41.754] INF LLM fallback parsed eShopLegacy.Utilities/eShopLegacy.Utilities.csproj (xml): 0 functions, 0 classes
+[04:54:42.431] INF LLM fallback parsed eShopLegacyMVC.sln (sln): 0 functions, 0 classes
+[04:54:43.272] INF LLM fallback parsed src/eShopLegacyMVC/ApplicationInsights.config (xml): 0 functions, 0 classes
+[04:54:43.291] INF Source-code parser handled src/eShopLegacyMVC/Content/Site.css (css): 0 functions, 0 constants
+[04:54:43.315] INF Source-code parser handled src/eShopLegacyMVC/Content/base.css (css): 0 functions, 0 constants
+[04:54:43.333] INF Source-code parser handled src/eShopLegacyMVC/Content/bootstrap-grid.css (css): 0 functions, 0 constants
+[04:54:43.347] INF Source-code parser handled src/eShopLegacyMVC/Content/bootstrap-reboot.css (css): 0 functions, 0 constants
+[04:54:43.370] INF Source-code parser handled src/eShopLegacyMVC/Content/bootstrap.css (css): 0 functions, 0 constants
+[04:54:43.393] INF Source-code parser handled src/eShopLegacyMVC/Content/custom.css (css): 0 functions, 0 constants
+[04:54:43.737] INF Source-code parser handled src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_brand_hilo.Sequence.sql (sql): 0 functions, 0 constants
+[04:54:43.754] INF Source-code parser handled src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_hilo.Sequence.sql (sql): 0 functions, 0 constants
+[04:54:43.771] INF Source-code parser handled src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_type_hilo.Sequence.sql (sql): 0 functions, 0 constants
+[04:54:43.923] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml (razor): 0 functions, 0 constants
+[04:54:43.939] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/Create.cshtml (razor): 0 functions, 0 constants
+[04:54:43.955] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/Delete.cshtml (razor): 0 functions, 0 constants
+[04:54:43.982] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/Details.cshtml (razor): 0 functions, 0 constants
+[04:54:43.999] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/Edit.cshtml (razor): 0 functions, 0 constants
+[04:54:44.015] INF Source-code parser handled src/eShopLegacyMVC/Views/Catalog/Index.cshtml (razor): 0 functions, 0 constants
+[04:54:44.036] INF Source-code parser handled src/eShopLegacyMVC/Views/Shared/Error.cshtml (razor): 0 functions, 0 constants
+[04:54:44.059] INF Source-code parser handled src/eShopLegacyMVC/Views/Shared/_Layout.cshtml (razor): 0 functions, 0 constants
+[04:54:44.082] INF Source-code parser handled src/eShopLegacyMVC/Views/_ViewStart.cshtml (razor): 0 functions, 0 constants
+[04:54:44.728] INF LLM fallback parsed src/eShopLegacyMVC/Web.Debug.config (xml): 0 functions, 0 classes
+[04:54:45.356] INF LLM fallback parsed src/eShopLegacyMVC/Web.Release.config (xml): 0 functions, 0 classes
+[04:55:00.226] INF LLM fallback parsed src/eShopLegacyMVC/eShopLegacyMVC.csproj (xml): 1 functions, 0 classes
+[04:55:01.193] INF LLM fallback parsed src/eShopLegacyMVC/log4Net.xml (xml): 0 functions, 0 classes
+[04:55:11.502] INF LLM fallback parsed src/eShopLegacyMVC/packages.config (xml): 0 functions, 0 classes
+[04:55:11.503] ✓ Parsed 50 source file(s)
+  → Building module graph...
+[04:55:11.557] ✓ Module graph: 50 nodes, 0 edges, 0 cycle(s) — alias-resolved=0, project-relative=0, external-skipped=104
+  → Resolving imports and exports...
+[04:55:11.560] ✓ Resolved 104 imports, 73 exports, 40 external packages
+[04:55:11.560] WRN 7 unresolved import(s)
+  → Extracting routes...
+[04:55:11.569] ✓ Extracted 5 route(s)
+  → Extracting CLI commands...
+[04:55:11.571] ✓ No CLI framework detected — no command surface
+  → Building type index...
+[04:55:11.572] ✓ Type index: 1 types, 0 inheritance relations
+  → Parsed 9 HTML/template file(s) for component extraction
+  → Extracting UI components...
+  → Extracted 9 HTML/template component(s)
+[04:55:11.578] ✓ Extracted 9 UI component(s)
+  → Extracting middleware chains...
+[04:55:11.580] ✓ Built 5 middleware chain(s) (0 global middleware)
+  → Extracting data models...
+[04:55:11.585] ✓ Extracted 4 data model(s)
+  → Extracting configuration...
+[04:55:11.857] ✓ Extracted 0 env var(s), 0 config file(s)
+  → Detecting authentication flows...
+[04:55:11.871] ✓ Detected 0 auth strategy(ies), 0 protected route(s)
+  → Detecting state management...
+  → Detecting state management...
+[04:55:11.879] ✓ Detected 0 state store(s)
+  → Analyzing error handling patterns...
+[04:55:11.885] ✓ Found 0 error handler(s), detected patterns: none
+  → Extracting jobs...
+[04:55:11.887] ✓ Extracted 0 job(s)
+  → Extracting realtime events...
+[04:55:11.888] ✓ Extracted 0 realtime event(s)
+  → Extracting API contracts...
+[04:55:11.890] ✓ Extracted 1 API contract type(s)
+[04:55:11.890] ✓ Static analysis complete
+  → Released rawSource for 50 file(s) to free memory
+✔   ✓ Functions: 83, Classes: 22, Types: 1
+✔   ✓ Routes: 5, Components: 9, Models: 4
+  Completed in 41.2s
+[04:55:11.891] INF Memory after static analysis: RSS=256MB, Heap=78/84MB
+@@FORGE_EVENT@@{"event":"phase-end","phase":"static-analysis","metrics":{"functions":83,"routes":5,"models":4},"timestamp":"2026-10-31T04:55:11.891Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+[Phase 3: Semantic Analysis (AI)]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"semantic-analysis","metrics":{"functions":83},"timestamp":"2026-10-31T04:55:11.891Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Running AI analysis (this may take a while)...
+
+[Phase 3: Semantic Analysis]
+  → Lazy file cache initialized: 36 known file(s), 200-entry LRU window
+  → Preparing function analysis contexts...
+[04:55:12.195] INF Built 83 function context(s)
+[04:55:12.274] INF Built 27 module context(s)
+  → Running LLM analysis in parallel (functions + modules + routes + components + data flows)...
+  → Analyzing 83 function(s) with AI — full semantic pass for every function...
+@@FORGE_EVENT@@{"event":"step","phase":"semantic-analysis","step":"function-analysis","total":83,"detail":"83 functions queued","timestamp":"2026-10-31T04:55:12.276Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:12.297] WRN MvcBuildViews: Source context is partial (31098 characters exceed budget 16000); omitted code is unknown, not absent.
+[04:55:12.298] INF 83 function(s) queued for AI analysis
+[04:55:12.337] INF TPM Scheduler initialized: 333,333 TPM, max 4 concurrent
+  → Classifying 27 module(s)...
+[04:55:12.379] INF TPM Scheduler initialized: 333,333 TPM, max 4 concurrent
+  → Analyzing behavior of 5 route(s)...
+[04:55:12.408] INF TPM Scheduler initialized: 333,333 TPM, max 4 concurrent
+  → Analyzing behavior of 9 component(s)...
+[04:55:12.434] INF TPM Scheduler initialized: 333,333 TPM, max 4 concurrent
+  → Tracing data flows...
+[04:55:12.873] INF Identified 5 data flow candidate(s) to trace
+[04:55:12.873] INF TPM Scheduler initialized: 250,000 TPM, max 2 concurrent
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":5,"total":13,"detail":"3 inflight","timestamp":"2026-10-31T04:55:19.051Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:20.521] WRN LLM structured response unusable (route-behavior:POST:/: Each response requires an explicit valid HTTP status); retry 2/3, output budget 8192.
+[04:55:21.065] WRN LLM structured response unusable (route-behavior:POST:/: Each response requires an explicit valid HTTP status); retry 2/3, output budget 8192.
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":5,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:55:21.841Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":10,"total":13,"detail":"3 inflight","timestamp":"2026-10-31T04:55:22.618Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":13,"total":13,"detail":"0 inflight","timestamp":"2026-10-31T04:55:24.871Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:24.871] ✓ Classified 13 module(s)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":5,"total":5,"detail":"0 inflight","timestamp":"2026-10-31T04:55:28.024Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:28.024] ✓ Analyzed 4 route behavior(s)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":10,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:55:32.047Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":15,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:55:43.199Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":5,"total":9,"detail":"3 inflight","timestamp":"2026-10-31T04:55:49.968Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":5,"total":5,"detail":"0 inflight","timestamp":"2026-10-31T04:55:50.542Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:50.542] ✓ Traced 5 data flow(s); retained 0 unavailable analysis result(s)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":20,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:55:51.826Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:55:58.248] INF   TPM scheduler progress: 25/83 (3 inflight, 57,353 tokens/min)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":25,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:55:58.248Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":30,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:56:08.793Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":9,"total":9,"detail":"0 inflight","timestamp":"2026-10-31T04:56:18.487Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:56:18.487] ✓ Analyzed 9 component behavior(s)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":35,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:56:18.656Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":40,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:56:33.235Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":45,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:56:50.296Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:56:59.384] INF   TPM scheduler progress: 50/83 (3 inflight, 92,430 tokens/min)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":50,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:56:59.384Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":55,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:12.404Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":60,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:21.198Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":65,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:29.335Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":70,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:35.507Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:40.357] INF   TPM scheduler progress: 75/83 (3 inflight, 67,298 tokens/min)
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":75,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:40.358Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:43.158] WRN MvcBuildViews: Source context is partial (31068 characters exceed budget 16000); omitted code is unknown, not absent.
+[04:57:43.167] WRN MvcBuildViews: Source context is partial (31068 characters exceed budget 16000); omitted code is unknown, not absent.
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":80,"total":83,"detail":"3 inflight","timestamp":"2026-10-31T04:57:44.823Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:45.993] WRN MvcBuildViews: Source context is partial (31098 characters exceed budget 16000); omitted code is unknown, not absent.
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":83,"total":83,"detail":"0 inflight","timestamp":"2026-10-31T04:57:49.740Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:49.740] ✓ Analyzed 83 function(s) — 340,002 reported model tokens
+@@FORGE_EVENT@@{"event":"step","phase":"semantic-analysis","step":"function-analysis-complete","current":83,"total":83,"metrics":{"tokens":340002,"resumed":0},"timestamp":"2026-10-31T04:57:49.740Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:49.753] WRN MvcBuildViews: Source context is partial (31098 characters exceed budget 16000); omitted code is unknown, not absent.
+  → Detecting side effects...
+[04:57:49.812] ✓ Detected 2 side effect(s) across 1 categories
+  → Mapping external integrations...
+[04:57:49.836] ✓ Mapped 0 external integration(s)
+  → Enriching data models, types, and project overview with AI...
+[04:57:49.839] INF TPM Scheduler initialized: 1,000,000 TPM, max 2 concurrent
+[04:57:49.840] INF TPM Scheduler initialized: 1,000,000 TPM, max 2 concurrent
+[04:57:50.787] WRN LLM structured response unusable (model-enrich:BrandDTO,CatalogBrand,CatalogItem,CatalogType: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]); retry 2/3, output budget 8192.
+[04:57:51.384] WRN LLM structured response unusable (type-enrich:ICatalogService: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]); retry 2/3, output budget 8192.
+[04:57:52.931] WRN LLM structured response unusable (type-enrich:ICatalogService: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]); retry 3/3, output budget 8192.
+[04:57:53.687] WRN LLM structured response unusable (model-enrich:BrandDTO,CatalogBrand,CatalogItem,CatalogType: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]); retry 3/3, output budget 8192.
+[04:57:54.471] WRN Type enrichment failed for batch: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":1,"total":1,"detail":"0 inflight","timestamp":"2026-10-31T04:57:54.472Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:57:57.017] WRN Model enrichment failed for batch: [
+  {
+    "code": "invalid_type",
+    "expected": "array",
+    "received": "object",
+    "path": [],
+    "message": "Expected array, received object"
+  }
+]
+@@FORGE_EVENT@@{"event":"progress","phase":"semantic-analysis","current":1,"total":1,"detail":"0 inflight","timestamp":"2026-10-31T04:57:57.017Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+[04:58:00.335] ✓ Enriched 0 model(s), 0 type(s), and project overview
+[04:58:00.336] ✓ Semantic analysis complete
+[04:58:00.336] INF LazyFileCache: 36 known files, 36 cached, 198 lookups (81.8% hit rate), max 200 entries
+✔   ✓ Analyzed 83 functions
+✔   ✓ Classified 13 modules
+✔   ✓ Traced 5 data flows
+  Overall confidence: 98.0%
+  Completed in 168.4s
+@@FORGE_EVENT@@{"event":"phase-end","phase":"semantic-analysis","metrics":{"functions":83,"modules":13,"dataFlows":5,"confidence":98},"timestamp":"2026-10-31T04:58:00.336Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+[Phase 4: Specification Generation]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"spec-generation","timestamp":"2026-10-31T04:58:00.336Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Generating YAML specification...
+
+[Phase 4: Specification Generation]
+  → Building spec sections...
+[04:58:00.767] INF Extracted: 11 constants, 0 tools, 0 prompts, 0 events, 0 agents
+[04:58:00.895] ✓ Query extraction: 5 interactions across 3 tables (4 DB-touching functions, 79 non-DB)
+[04:58:00.897] ✓ Invariant analysis: 143 invariants across 28 entities (0 both, 0 DB-only, 143 app-only, 0 implicit)
+[04:58:00.897] WRN 2 critical enforcement gaps detected
+[04:58:00.992] WRN 24 unresolved reference(s) retained as explicit markers; no declarations were fabricated.
+  → Verifying emitted cross-references...
+[04:58:01.019] ✓ All 593 $ref(s) resolved
+[04:58:41.989] INF TPM Scheduler initialized: 250,000 TPM, max 4 concurrent
+[04:58:42.257] INF Behavior context: 38 activities, 38 features, 8 capabilities; 261 unresolved questions and 28 source gaps.
+[04:58:42.257] WRN Behavior context remains unresolved; successful serialization does not establish complete behavioral understanding or runtime proof. See _metadata.unresolvedItems.
+[04:58:42.257] WRN Semantic journey synthesis retained 125 unresolved questions (0 budget). Budget, model/validation failure and inferred-claim review details remain in _metadata.unresolvedItems; they are not semantic success.
+  → Auditing completeness...
+[04:58:42.259] ✓ Transcription completeness: 100.0%
+[04:58:42.259] WRN Nothing was discovered for: commands. The completeness score is silent about these families — it measures transcription of extractor output, not coverage of the system.
+  → Serializing to YAML...
+[04:58:42.735] ✓ Spec written to /data/specsuite/eshop-legacy-mvc-run/spec/spec.yaml (56559 lines)
+  → Validating spec against JSON Schema...
+unknown format "date-time" ignored in schema at path "#/definitions/Project/properties/source/properties/analyzedAt"
+unknown format "date-time" ignored in schema at path "#/definitions/Project/properties/source/properties/analyzedAt"
+unknown format "date-time" ignored in schema at path "#/properties/analysisDate"
+unknown format "date-time" ignored in schema at path "#/properties/analysisDate"
+[04:58:43.051] ✓ Schema validation passed
+✔   ✓ Generated spec.yaml (56559 lines)
+  Behavior context: 38 activities, 38 features, 8 capabilities.
+⚠   ⚠ 261 unresolved behavior questions; 28 source gaps. Generation is not complete behavioral understanding; review _metadata.unresolvedItems.
+⚠   ⚠ Semantic synthesis left 125 unresolved questions (0 budget); budget/failure and inferred-claim review details remain in the unresolved ledger.
+  Completed in 42.8s
+@@FORGE_EVENT@@{"event":"phase-end","phase":"spec-generation","timestamp":"2026-10-31T04:58:43.114Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+[Phases 4b–5e: Post-Generation Artifacts (parallel)]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"post-generation","timestamp":"2026-10-31T04:58:43.839Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Generating attach manifest, diagrams, knowledge graph, evaluation harness, gap analysis, parity tests...
+
+[Phase 5: Diagram Generation]
+  → Generating architecture overview...
+
+[Knowledge Graph Generation]
+
+[Evaluation Harness Generation]
+  → Generating API contract tests…
+  → Generating data model tests…
+  → Generating business logic tests…
+  → Generating middleware behavior tests…
+  → Generating error handling tests…
+  → Generating data flow tests…
+  → Generating configuration tests…
+  → Generating integration tests…
+  → Generating component tests…
+[04:58:43.848] INF Structural pass produced 394 test(s)
+  → Enriching tests with LLM analysis…
+[04:58:43.848] INF Enriching 227 test(s) in 12 batch(es) — concurrency 8...
+
+[Gap Analysis]
+  → Scanning for spec fidelity gaps...
+
+[Parity Test Generation]
+  → Extracting entities from structural model
+  → Extracting relationships from import graph and call sites
+[04:58:43.903] ✓ Extracted 149 entities and 191 relationships
+  → Enriching knowledge graph with LLM analysis
+[04:58:43.903] INF   KG enrichment: 129 entities in 5 batch(es) — parallel...
+[04:58:44.234] WRN Mermaid CLI is not installed; SVG/PNG rendering is skipped and all .mmd sources are retained. Install mmdc explicitly to enable image rendering.
+  → Generating module dependency graph...
+[04:58:44.267] ✓ Gap analysis: 71 gaps found (0 critical, 4 high, 65 medium, 2 low) — fidelity score: 28%
+  → Generating route map...
+  → Generating component hierarchy...
+  → Generating ER diagram...
+  → Generating data flow diagrams...
+[04:58:44.397] ✓ Generated 596 parity tests across 4 file(s)
+  → Generating sequence diagrams...
+  → Generating combined architecture file...
+[04:58:44.632] ✓ Generated 14 diagram(s)
+[04:59:15.788] INF   KG enrichment progress: 4/5 batches
+[04:59:18.033] INF   KG enrichment progress: 5/5 batches
+[04:59:18.034] ✓ LLM enrichment complete
+  → Writing knowledge graph to disk
+  → Generating interactive knowledge graph visualization...
+[04:59:18.195] ✓ Knowledge graph written (149 entities, 364 relationships)
+[04:59:18.196] ✓ Visualization: knowledge-graph.html (open in browser)
+[04:59:31.425] INF   Enrichment progress: 4/12 batches
+[04:59:45.571] INF   Enrichment progress: 8/12 batches
+[05:00:25.696] INF   Enrichment progress: 12/12 batches
+[05:00:25.696] INF LLM enriched 227 test(s)
+[05:00:25.815] ✓ Evaluation harness written to /data/specsuite/eshop-legacy-mvc-run/spec/evaluation-harness.yaml (605 tests)
+✔   ✓ Attach manifest: 123 entries
+✔   ✓ Diagrams: 14 generated
+✔   ✓ Knowledge graph: 149 entities, 364 relationships
+✔   ✓ Evaluation harness: 605 test cases
+✔   ✓ Gap analysis: 71 gaps — fidelity: 28%
+✔   ✓ Parity tests: 596 tests across 4 file(s)
+  Completed in 102.0s
+@@FORGE_EVENT@@{"event":"phase-end","phase":"post-generation","timestamp":"2026-10-31T05:00:25.816Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+[Phase 6: Validation]
+@@FORGE_EVENT@@{"event":"phase-start","phase":"validation","timestamp":"2026-10-31T05:00:25.816Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+-   Running all validators in parallel...
+  → Validating spec against JSON Schema...
+  → Checking referential integrity...
+[05:00:25.857] ✓ Referential integrity: 593 ref(s) all resolved, no orphans
+  → Auditing completeness...
+[05:00:25.858] ✓ Transcription completeness: 100.0%
+[05:00:25.858] WRN Nothing was discovered for: commands. The completeness score is silent about these families — it measures transcription of extractor output, not coverage of the system.
+  → Checking output determinism...
+[05:00:25.875] INF Output hash: fd162b591c7c42ea... (no previous hash to compare)
+unknown format "date-time" ignored in schema at path "#/definitions/Project/properties/source/properties/analyzedAt"
+unknown format "date-time" ignored in schema at path "#/definitions/Project/properties/source/properties/analyzedAt"
+unknown format "date-time" ignored in schema at path "#/properties/analysisDate"
+unknown format "date-time" ignored in schema at path "#/properties/analysisDate"
+[05:00:26.087] ✓ Schema validation passed
+✔   ✓ Schema valid
+✔   ✓ Referential integrity: 593/593 refs resolved
+✔   ✓ Transcription completeness: 100.0%
+⚠   ⚠ Not measured (nothing discovered): commands
+✔   ✓ Output hash: fd162b591c7c...
+  Completed in 0.3s
+@@FORGE_EVENT@@{"event":"phase-end","phase":"validation","timestamp":"2026-10-31T05:00:26.161Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+@@FORGE_EVENT@@{"event":"metric","metrics":{"llmCalls":153,"llmTokens":687054,"estimatedCost":"$3.44"},"timestamp":"2026-10-31T05:00:26.161Z","runId":"run-c30b7bb2-14e6-42a2-b37a-094ff468a422","attemptId":"attempt-97cba951-8bf9-4434-ad52-f2f81db64c3b"}
+
+Analysis generated with unresolved items in 5m 56s; status: partial
+  Output: /data/specsuite/eshop-legacy-mvc-run/spec/spec.yaml
+  Diagrams: /data/specsuite/eshop-legacy-mvc-run/spec/diagrams/
+  Report: /data/specsuite/eshop-legacy-mvc-run/spec/analysis-report.json
+  Warnings: /data/specsuite/eshop-legacy-mvc-run/spec/warnings.log

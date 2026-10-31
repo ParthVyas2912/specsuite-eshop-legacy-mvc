@@ -1,0 +1,78 @@
+graph TD
+  subgraph "GET /api"
+    F0_S1["Route metadata declares the controlle..."]
+    F0_S2["The [HttpGet] action Index() is selec..."]
+    F0_S1 --> F0_S2
+    F0_S3["The action creates an anonymous objec..."]
+    F0_S2 --> F0_S3
+    F0_S4["The method returns an ActionResult pr..."]
+    F0_S3 --> F0_S4
+  end
+  subgraph "POST /"
+    F1_S1["The POST Create action is selected. A..."]
+    F1_S2["ASP.NET MVC applies the ValidateAntiF..."]
+    F1_S1 --> F1_S2
+    F1_S3["The controller logs the start of proc..."]
+    F1_S2 --> F1_S3
+    F1_S4["The controller checks ModelState.IsVa..."]
+    F1_S3 --> F1_S4
+    F1_S5["If ModelState is valid, the controlle..."]
+    F1_S4 --> F1_S5
+    F1_S6["After the service call on the valid b..."]
+    F1_S5 --> F1_S6
+    F1_S7["If ModelState is invalid, the control..."]
+    F1_S6 --> F1_S7
+    F1_S8["Still on the invalid branch, the cont..."]
+    F1_S7 --> F1_S8
+    F1_S9["On the invalid branch, the controller..."]
+    F1_S8 --> F1_S9
+  end
+  subgraph "POST /"
+    F2_S1["ASP.NET MVC binds request input into ..."]
+    F2_S2["The framework-enforced anti-forgery v..."]
+    F2_S1 --> F2_S2
+    F2_S3["The controller logs the operation, in..."]
+    F2_S2 --> F2_S3
+    F2_S4["The controller checks ModelState.IsVa..."]
+    F2_S3 --> F2_S4
+    F2_S5["If ModelState is valid, the bound Cat..."]
+    F2_S4 --> F2_S5
+    F2_S6["After the service call, the action re..."]
+    F2_S5 --> F2_S6
+    F2_S7["If ModelState is invalid, the control..."]
+    F2_S6 --> F2_S7
+    F2_S8["The controller fetches catalog types ..."]
+    F2_S7 --> F2_S8
+    F2_S9["The action returns the Create view wi..."]
+    F2_S8 --> F2_S9
+  end
+  subgraph "GET /"
+    F3_S1["An HTTP GET request matching the obse..."]
+    F3_S2["The controller logs an informational ..."]
+    F3_S1 --> F3_S2
+    F3_S3["The method validates catalogItemId an..."]
+    F3_S2 --> F3_S3
+    F3_S4["For positive catalogItemId values, th..."]
+    F3_S3 --> F3_S4
+    F3_S5["If the returned item is not null, the..."]
+    F3_S4 --> F3_S5
+    F3_S6["The controller combines the resolved ..."]
+    F3_S5 --> F3_S6
+    F3_S7["The controller extracts the file exte..."]
+    F3_S6 --> F3_S7
+    F3_S8["The controller reads the entire file ..."]
+    F3_S7 --> F3_S8
+    F3_S9["The controller returns the file bytes..."]
+    F3_S8 --> F3_S9
+    F3_S10["If the catalog service returned null,..."]
+    F3_S9 --> F3_S10
+  end
+  subgraph "DELETE /"
+    F4_S1["The ASP.NET Web API framework invokes..."]
+    F4_S2["The controller requests the current c..."]
+    F4_S1 --> F4_S2
+    F4_S3["If no CatalogBrand matched the suppli..."]
+    F4_S2 --> F4_S3
+    F4_S4["If a matching CatalogBrand was found,..."]
+    F4_S3 --> F4_S4
+  end

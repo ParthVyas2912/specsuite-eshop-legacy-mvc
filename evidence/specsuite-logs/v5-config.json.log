@@ -1,0 +1,23 @@
+{
+  "verificationProfile": "/data/specsuite/eshop-legacy-mvc-run/verification-profile.json",
+  "generationProfile": "/data/specsuite/eshop-legacy-mvc-run/generation-guidance.json",
+  "specDir": "/data/specsuite/eshop-legacy-mvc-run/spec",
+  "outputDir": "/data/specsuite/eshop-legacy-mvc-run/out",
+  "target": { "language": "csharp", "framework": "aspnet-core-mvc-razor", "backend": "aspnet-core-mvc", "orm": "ef-core", "database": "sqlite" },
+  "rootNamespace": "eShopModernized",
+  "goal": "working",
+  "bestEffort": true,
+  "constructionPolicyVersion": 5,
+  "constructionPlanVersion": 1,
+  "executionStrategy": "functional-first",
+  "llmTransport": "responses",
+  "journeyGuidance": "mission",
+  "llmProvider": "azure-openai",
+  "llmModel": "gpt-5.4",
+  "specforgeRoot": "/app/specforge",
+  "specInputCacheDir": "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs",
+  "deliveryOutputDir": "/data/specsuite/eshop-legacy-mvc-run/delivery",
+  "experimentCatalogDir": "/data/specsuite/eshop-legacy-mvc-run/smith-ws/experiments",
+  "runTimeoutMs": 36000000,
+  "finalizationReserveMs": 1800000
+}

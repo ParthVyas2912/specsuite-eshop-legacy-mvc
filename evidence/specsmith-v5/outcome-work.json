@@ -1,0 +1,1205 @@
+{
+  "version": 1,
+  "authority": "advisory-outcome-work-not-scope-or-proof",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "acceptedApplicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "activeRequirements": [
+    "req-0bdb0d8c24d5ca25b886f404",
+    "req-136299d3794e630bfd6ea8d7",
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-618d062a78776e490469d44a",
+    "req-6d6fac0a3243119213426832",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-84bf4dc8dcdbecff891c7546",
+    "req-8d8c7eb7bf662eeabb208d87",
+    "req-8fd2eced042610d464379185",
+    "req-9ec1015bfcbe109261de58ed",
+    "req-a6d4ac51fae89d759c4231b5",
+    "req-c21987b0ee71b89ef88757be",
+    "req-de783aa39ab0746cba749774",
+    "req-f185e2769d59ac2e5980f89e"
+  ],
+  "measurementApplicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "outcomes": [
+    {
+      "id": "req-0bdb0d8c24d5ca25b886f404",
+      "title": "postconditions",
+      "specPath": "#/constraints/postconditions"
+    },
+    {
+      "id": "req-136299d3794e630bfd6ea8d7",
+      "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
+      "specPath": "#/project/keyWorkflows/2"
+    },
+    {
+      "id": "req-2f1b83edce0cab5f38185c6f",
+      "title": "POST /",
+      "specPath": "#/routes/api/endpoints/1"
+    },
+    {
+      "id": "req-365fdd71e56af32b239f575f",
+      "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
+      "specPath": "#/project/keyWorkflows/0"
+    },
+    {
+      "id": "req-618d062a78776e490469d44a",
+      "title": "CatalogBrand",
+      "specPath": "#/models/CatalogBrand"
+    },
+    {
+      "id": "req-6d6fac0a3243119213426832",
+      "title": "DELETE /",
+      "specPath": "#/routes/api/endpoints/4"
+    },
+    {
+      "id": "req-78a31f9f11dae81dff7ce131",
+      "title": "CatalogItem",
+      "specPath": "#/models/CatalogItem"
+    },
+    {
+      "id": "req-84bf4dc8dcdbecff891c7546",
+      "title": "GET /",
+      "specPath": "#/routes/api/endpoints/3"
+    },
+    {
+      "id": "req-8d8c7eb7bf662eeabb208d87",
+      "title": "BrandDTO",
+      "specPath": "#/models/BrandDTO"
+    },
+    {
+      "id": "req-8fd2eced042610d464379185",
+      "title": "invariants",
+      "specPath": "#/constraints/invariants"
+    },
+    {
+      "id": "req-9ec1015bfcbe109261de58ed",
+      "title": "POST /",
+      "specPath": "#/routes/api/endpoints/2"
+    },
+    {
+      "id": "req-a6d4ac51fae89d759c4231b5",
+      "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
+      "specPath": "#/project/keyWorkflows/1"
+    },
+    {
+      "id": "req-c21987b0ee71b89ef88757be",
+      "title": "preconditions",
+      "specPath": "#/constraints/preconditions"
+    },
+    {
+      "id": "req-de783aa39ab0746cba749774",
+      "title": "GET /api",
+      "specPath": "#/routes/api/endpoints/0"
+    },
+    {
+      "id": "req-f185e2769d59ac2e5980f89e",
+      "title": "CatalogType",
+      "specPath": "#/models/CatalogType"
+    }
+  ],
+  "prerequisites": [],
+  "relatedWorkflows": [],
+  "contracts": [
+    {
+      "id": "entity-0aa2b8e7afacc26bd436ef28",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Index: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Index/externalCalls/0"
+    },
+    {
+      "id": "entity-0b2e44c8ee0a4791e64773dc",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/1"
+    },
+    {
+      "id": "entity-0bdb0d8c24d5ca25b886f404",
+      "kind": "invariant",
+      "name": "postconditions",
+      "specPath": "#/constraints/postconditions"
+    },
+    {
+      "id": "entity-0c87ffdf47c577afc8ae58cc",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders/sideEffects/0"
+    },
+    {
+      "id": "entity-0ee278050423632cf60cb26c",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: this.Url",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/externalCalls/4"
+    },
+    {
+      "id": "entity-103cce71923be5959b26f85c",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands/sideEffects/1"
+    },
+    {
+      "id": "entity-1544fbba365c2a1ce4f50b45",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile/sideEffects/2"
+    },
+    {
+      "id": "entity-1c9eba7e31c493bb130eea42",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Delete: _log",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Delete/externalCalls/0"
+    },
+    {
+      "id": "entity-26e3a1c23c7ccd6ddfc4a8af",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Dispose: _log",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Dispose/externalCalls/0"
+    },
+    {
+      "id": "entity-28c9f83dfbc07e947c56ac00",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures: filesystem-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sideEffects/2"
+    },
+    {
+      "id": "entity-2931239332b8ae5359c2a008",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sideEffects/0"
+    },
+    {
+      "id": "entity-29baaf848d83697a15434501",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem: database-write",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CreateCatalogItem/sideEffects/1"
+    },
+    {
+      "id": "entity-2b58f27bfafb93acf1bf237f",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/externalCalls/3"
+    },
+    {
+      "id": "entity-2ca47055211cb3853c8f98c9",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile/sideEffects/1"
+    },
+    {
+      "id": "entity-36afcbbbcc05079a38b1395a",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript/sideEffects/0"
+    },
+    {
+      "id": "entity-40fc68d833f3c1cf8921e224",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Details: _log",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Details/externalCalls/0"
+    },
+    {
+      "id": "entity-45a74e6ff22282fc9fe1a49a",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures: filesystem-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sideEffects/4"
+    },
+    {
+      "id": "entity-5134068ef708fc8e7e47c2f8",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/externalCalls/2"
+    },
+    {
+      "id": "entity-53dd3dc9cfe7623364681ddd",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L49_0/externalCalls/1"
+    },
+    {
+      "id": "entity-57697190e7dea4fd7f588c72",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/0"
+    },
+    {
+      "id": "entity-57820533419071acead3fbf1",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/2"
+    },
+    {
+      "id": "entity-58a7cfe7ced3069cd09ce9fb",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile/sideEffects/1"
+    },
+    {
+      "id": "entity-5abbe3fe1df38fcbf4de2275",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems/sideEffects/2"
+    },
+    {
+      "id": "entity-5cf2d4fb5b89082a00bffdde",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated: database-read",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated/sideEffects/0"
+    },
+    {
+      "id": "entity-5f09417a913208a5c9f6d9cb",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Delete: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Delete/externalCalls/1"
+    },
+    {
+      "id": "entity-60835dfae19c7fde674581b4",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile/sideEffects/0"
+    },
+    {
+      "id": "entity-644618d92a6cbf0ebffa7b70",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes/sideEffects/0"
+    },
+    {
+      "id": "entity-66b5c6d727cf2d04c34c87d7",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems/sideEffects/0"
+    },
+    {
+      "id": "entity-6775553cedb533cda2531a97",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/externalCalls/1"
+    },
+    {
+      "id": "entity-6b7358d34f8ca8eb031f670e",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.FindCatalogItem: database-read",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.FindCatalogItem/sideEffects/0"
+    },
+    {
+      "id": "entity-6d9331d023acdbd637bbdfc5",
+      "kind": "state-contract",
+      "name": "controllers/piccontroller.eShopLegacyMVC.Controllers.PicController.Index: filesystem-read",
+      "specPath": "#/modules/controllers~1piccontroller/functions/eShopLegacyMVC.Controllers.PicController.Index/sideEffects/1"
+    },
+    {
+      "id": "entity-7019a5443c3396e4070175fc",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sideEffects/1"
+    },
+    {
+      "id": "entity-76a684f5622446cd4a15f9d7",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: filesystem-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/4"
+    },
+    {
+      "id": "entity-76d6013b5159217507ca89af",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands/sideEffects/0"
+    },
+    {
+      "id": "entity-79aafffdc158778bc993833a",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem: database-write",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem/sideEffects/0"
+    },
+    {
+      "id": "entity-7b319b69a9123e8b3be15134",
+      "kind": "provider-contract",
+      "name": "webapi/brandscontroller.eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L29_1: ICatalogService",
+      "specPath": "#/modules/webapi~1brandscontroller/functions/eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L29_1/externalCalls/0"
+    },
+    {
+      "id": "entity-7b648a18d01b93e789604afb",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem: database-write",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem/sideEffects/0"
+    },
+    {
+      "id": "entity-7d69f0592b689d8e1828d8c2",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile/sideEffects/0"
+    },
+    {
+      "id": "entity-82f03e24f88b62551ec339de",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/2"
+    },
+    {
+      "id": "entity-8338092370c8b3c00ecc3d9a",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Dispose: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Dispose/externalCalls/1"
+    },
+    {
+      "id": "entity-8465abf970c183e66936967d",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder: UrlHelper",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder/externalCalls/0"
+    },
+    {
+      "id": "entity-84f46e72b6083e4832198c26",
+      "kind": "provider-contract",
+      "name": "services/catalogservicemock.eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock: PreconfiguredData",
+      "specPath": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock/externalCalls/0"
+    },
+    {
+      "id": "entity-884bf9a57a089587ea5dff30",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes: database-read",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogTypes/sideEffects/0"
+    },
+    {
+      "id": "entity-88a53c26ece39cb4277de957",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems/sideEffects/1"
+    },
+    {
+      "id": "entity-89b65acff1ef36bb667406c8",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript/sideEffects/1"
+    },
+    {
+      "id": "entity-8fd2eced042610d464379185",
+      "kind": "invariant",
+      "name": "invariants",
+      "specPath": "#/constraints/invariants"
+    },
+    {
+      "id": "entity-911d067e4ca1cd055814fe5e",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile/sideEffects/3"
+    },
+    {
+      "id": "entity-94e276808233b09cf38b240c",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1: _log",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/0"
+    },
+    {
+      "id": "entity-9950a9ea8a8d3e339cbc8960",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0: _log",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/externalCalls/0"
+    },
+    {
+      "id": "entity-a6ba8a6edb48ecccc86b3a63",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L49_0/externalCalls/0"
+    },
+    {
+      "id": "entity-ac6112e68a95b2e715868d77",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: filesystem-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/5"
+    },
+    {
+      "id": "entity-ad235026435e1d8209ed2d1a",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile/sideEffects/0"
+    },
+    {
+      "id": "entity-b1509f3b285b4077cf2f27cb",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile/sideEffects/2"
+    },
+    {
+      "id": "entity-b2b177453cd1818b2f5874d3",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Details: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Details/externalCalls/1"
+    },
+    {
+      "id": "entity-b716bad48efa3bfd7588220f",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands: database-read",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogBrands/sideEffects/0"
+    },
+    {
+      "id": "entity-b8f2d34f16660239cc3e5eab",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/0"
+    },
+    {
+      "id": "entity-bd4bd4277f278c7525abbbb8",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/3"
+    },
+    {
+      "id": "entity-c21987b0ee71b89ef88757be",
+      "kind": "invariant",
+      "name": "preconditions",
+      "specPath": "#/constraints/preconditions"
+    },
+    {
+      "id": "entity-c2c8a84a49186f690c4cbcc4",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence: database-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence/sideEffects/0"
+    },
+    {
+      "id": "entity-cbc70e4508429cda511d3078",
+      "kind": "provider-contract",
+      "name": "webapi/filescontroller.eShopLegacyMVC.Controllers.WebApi.FilesController.Get: ICatalogService",
+      "specPath": "#/modules/webapi~1filescontroller/functions/eShopLegacyMVC.Controllers.WebApi.FilesController.Get/externalCalls/0"
+    },
+    {
+      "id": "entity-d1c996784c18d60786732c74",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/1"
+    },
+    {
+      "id": "entity-d59e4f776b89f8f3b1234a17",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sideEffects/3"
+    },
+    {
+      "id": "entity-d85310f6ca742d2a91d7122e",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem: database-write",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem/sideEffects/1"
+    },
+    {
+      "id": "entity-dbdfeed309d955c1cfc6da7c",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/1"
+    },
+    {
+      "id": "entity-dbe47524a8109af1e8ad27f0",
+      "kind": "provider-contract",
+      "name": "webapi/brandscontroller.eShopLegacyMVC.Controllers.WebApi.BrandsController.Delete: ICatalogService",
+      "specPath": "#/modules/webapi~1brandscontroller/functions/eShopLegacyMVC.Controllers.WebApi.BrandsController.Delete/externalCalls/0"
+    },
+    {
+      "id": "entity-dc5d482414fd288d8a66dac7",
+      "kind": "provider-contract",
+      "name": "controllers/piccontroller.eShopLegacyMVC.Controllers.PicController.Index: ICatalogService",
+      "specPath": "#/modules/controllers~1piccontroller/functions/eShopLegacyMVC.Controllers.PicController.Index/externalCalls/0"
+    },
+    {
+      "id": "entity-e33a4954a8f568b81d5ea1a3",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes/sideEffects/1"
+    },
+    {
+      "id": "entity-e69278b8e284ed0757b84a94",
+      "kind": "provider-contract",
+      "name": "services/catalogservicemock.eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands: PreconfiguredData",
+      "specPath": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands/externalCalls/0"
+    },
+    {
+      "id": "entity-e7bf1f0573d0ac91e96fa434",
+      "kind": "provider-contract",
+      "name": "controllers/catalogcontroller.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1: service",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/2"
+    },
+    {
+      "id": "entity-e876ba119666a482516939f5",
+      "kind": "state-contract",
+      "name": "models/catalogitemhilogenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue: database-read",
+      "specPath": "#/modules/models~1catalogitemhilogenerator/functions/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue/sideEffects/0"
+    },
+    {
+      "id": "entity-e8eaf7b2c25096bd248c0e3e",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sideEffects/3"
+    },
+    {
+      "id": "entity-e9584e08927cbce29d5776f3",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem: database-write",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CreateCatalogItem/sideEffects/0"
+    },
+    {
+      "id": "entity-eb8999a31d6b8008982a943d",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes: database-write",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes/sideEffects/2"
+    },
+    {
+      "id": "entity-f501655e17deeb20dfd9c831",
+      "kind": "state-contract",
+      "name": "infrastructure/catalogdbinitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile: filesystem-read",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile/sideEffects/1"
+    },
+    {
+      "id": "entity-f620d9d408bbac12fb33b0bd",
+      "kind": "provider-contract",
+      "name": "webapi/brandscontroller.eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L22_0: ICatalogService",
+      "specPath": "#/modules/webapi~1brandscontroller/functions/eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L22_0/externalCalls/0"
+    },
+    {
+      "id": "entity-f892abb53c46a4e7c282f836",
+      "kind": "state-contract",
+      "name": "services/catalogservice.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated: database-read",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated/sideEffects/1"
+    }
+  ],
+  "targetBindings": [
+    {
+      "requirementId": "req-0bdb0d8c24d5ca25b886f404",
+      "files": [
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/eShopModernized.csproj"
+      ]
+    },
+    {
+      "requirementId": "req-136299d3794e630bfd6ea8d7",
+      "files": [
+        "src/eShopModernized/Controllers/PicController.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-2f1b83edce0cab5f38185c6f",
+      "files": [
+        "src/eShopModernized/Controllers/CatalogController.cs",
+        "src/eShopModernized/Services/CatalogService.cs",
+        "src/eShopModernized/Services/ICatalogService.cs",
+        "src/eShopModernized/Views/Catalog/Create.cshtml",
+        "src/eShopModernized/Views/Catalog/Delete.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-365fdd71e56af32b239f575f",
+      "files": [
+        "src/eShopModernized/Controllers/CatalogController.cs",
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogBrand.cs",
+        "src/eShopModernized/Models/CatalogItem.cs",
+        "src/eShopModernized/Models/CatalogType.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
+        "src/eShopModernized/Services/CatalogService.cs",
+        "src/eShopModernized/Services/ICatalogService.cs",
+        "src/eShopModernized/ViewModels/PaginatedItemsViewModel.cs",
+        "src/eShopModernized/Views/Catalog/Create.cshtml",
+        "src/eShopModernized/Views/Catalog/Delete.cshtml",
+        "src/eShopModernized/Views/Catalog/Details.cshtml",
+        "src/eShopModernized/Views/Catalog/Edit.cshtml",
+        "src/eShopModernized/Views/Catalog/Index.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-618d062a78776e490469d44a",
+      "files": [
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogBrand.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
+      ]
+    },
+    {
+      "requirementId": "req-6d6fac0a3243119213426832",
+      "files": [
+        "src/eShopModernized/Controllers/BrandsController.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-78a31f9f11dae81dff7ce131",
+      "files": [
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogItem.cs",
+        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
+      ]
+    },
+    {
+      "requirementId": "req-84bf4dc8dcdbecff891c7546",
+      "files": [
+        "src/eShopModernized/Controllers/PicController.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-8d8c7eb7bf662eeabb208d87",
+      "files": [
+        "src/eShopModernized/Controllers/FilesController.cs",
+        "src/eShopModernized/Models/BrandExportDto.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-8fd2eced042610d464379185",
+      "files": [
+        "src/eShopModernized/Services/CatalogItemIdGenerator.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
+      ]
+    },
+    {
+      "requirementId": "req-9ec1015bfcbe109261de58ed",
+      "files": [
+        "src/eShopModernized/Controllers/CatalogController.cs",
+        "src/eShopModernized/Services/CatalogService.cs",
+        "src/eShopModernized/Services/ICatalogService.cs",
+        "src/eShopModernized/Views/Catalog/Edit.cshtml",
+        "tests/eShopModernized.Tests/CatalogFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-a6d4ac51fae89d759c4231b5",
+      "files": [
+        "src/eShopModernized/Controllers/ApiController.cs",
+        "src/eShopModernized/Controllers/BrandsController.cs",
+        "src/eShopModernized/Controllers/FilesController.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-c21987b0ee71b89ef88757be",
+      "files": [
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Program.cs",
+        "src/eShopModernized/eShopModernized.csproj"
+      ]
+    },
+    {
+      "requirementId": "req-de783aa39ab0746cba749774",
+      "files": [
+        "src/eShopModernized/Controllers/ApiController.cs",
+        "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs"
+      ]
+    },
+    {
+      "requirementId": "req-f185e2769d59ac2e5980f89e",
+      "files": [
+        "src/eShopModernized/Data/CatalogContext.cs",
+        "src/eShopModernized/Data/CatalogSeedData.cs",
+        "src/eShopModernized/Models/CatalogType.cs",
+        "src/eShopModernized/Services/CatalogService.cs"
+      ]
+    }
+  ],
+  "sourceScenarios": [],
+  "causalFailures": [],
+  "unresolved": [
+    {
+      "entityId": "entity-0830511b70506688b0590200",
+      "reference": "array<string>"
+    },
+    {
+      "entityId": "entity-0830511b70506688b0590200",
+      "reference": "string[]"
+    },
+    {
+      "entityId": "entity-09930c15c5b85489c5f54866",
+      "reference": "PaginatedItemsViewModel<CatalogItem>"
+    },
+    {
+      "entityId": "entity-0a60125cf851f9a6ebafbabe",
+      "reference": "unresolved<EntityTypeConfiguration>"
+    },
+    {
+      "entityId": "entity-0ce8262cd21d0a1e55265574",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-180a419d9b41d89415516cd8",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-1a9e166b9a6303ff59a66147",
+      "reference": "$ref:constants/HttpStatusCode.NotFound"
+    },
+    {
+      "entityId": "entity-1a9e166b9a6303ff59a66147",
+      "reference": "$ref:constants/HttpStatusCode.OK"
+    },
+    {
+      "entityId": "entity-1a9e166b9a6303ff59a66147",
+      "reference": "IHttpActionResult"
+    },
+    {
+      "entityId": "entity-1d9ad65bee92bb4abb648a7f",
+      "reference": "System.Collections.Generic.List<CatalogItem>"
+    },
+    {
+      "entityId": "entity-1ebb7790e51b3daf18602981",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogItems"
+    },
+    {
+      "entityId": "entity-202c668328c61adc3931d59c",
+      "reference": "IEnumerable<CatalogType>"
+    },
+    {
+      "entityId": "entity-21b3b0748fc689f74a410c26",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-21ed1b336ba88d344f447320",
+      "reference": "IEnumerable<CatalogBrand>"
+    },
+    {
+      "entityId": "entity-22304881112cb5fc354e3e9e",
+      "reference": "PaginatedItemsViewModel<TEntity>"
+    },
+    {
+      "entityId": "entity-22304881112cb5fc354e3e9e",
+      "reference": "unresolved<IEnumerable>"
+    },
+    {
+      "entityId": "entity-22304881112cb5fc354e3e9e",
+      "reference": "unresolved<long>"
+    },
+    {
+      "entityId": "entity-396bcd63b7e22d862769b8c1",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-3fc6db3a7db6f7f1cb22e7bc",
+      "reference": "PicController"
+    },
+    {
+      "entityId": "entity-41e3364190683a32771e87f9",
+      "reference": "$ref:constants/HiLoIncrement"
+    },
+    {
+      "entityId": "entity-41e3364190683a32771e87f9",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-42ab757c18954724d4522b22",
+      "reference": "unresolved<IEnumerable>"
+    },
+    {
+      "entityId": "entity-45620fda36889b16dc666be8",
+      "reference": "unresolved<CatalogItemHiLoGenerator>"
+    },
+    {
+      "entityId": "entity-4630b580713c55d75e1e6f24",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-4630b580713c55d75e1e6f24",
+      "reference": "optional<integer>"
+    },
+    {
+      "entityId": "entity-4b84a0e769c8b7d0740643af",
+      "reference": "Stream"
+    },
+    {
+      "entityId": "entity-4f01e27612c5d599247a4ac3",
+      "reference": "IEnumerable<CatalogType>"
+    },
+    {
+      "entityId": "entity-559fc4a498015281b1acb978",
+      "reference": "$ref:constants/DBCatalogSequenceName"
+    },
+    {
+      "entityId": "entity-559fc4a498015281b1acb978",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogTypes"
+    },
+    {
+      "entityId": "entity-559fc4a498015281b1acb978",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-568c810e20bd8df7bbaa50a2",
+      "reference": "List<CatalogItem>"
+    },
+    {
+      "entityId": "entity-568c810e20bd8df7bbaa50a2",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogBrands"
+    },
+    {
+      "entityId": "entity-568c810e20bd8df7bbaa50a2",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogTypes"
+    },
+    {
+      "entityId": "entity-568c810e20bd8df7bbaa50a2",
+      "reference": "array<$ref: '#/models/CatalogItem'>"
+    },
+    {
+      "entityId": "entity-578d3df06cc9906d82e22460",
+      "reference": "$ref:constants/PicController.GetPicRouteName"
+    },
+    {
+      "entityId": "entity-5e8461f99d88fd46b8f77266",
+      "reference": "function"
+    },
+    {
+      "entityId": "entity-61d5451ce85bfefea90c0e8c",
+      "reference": "unresolved<EntityTypeConfiguration>"
+    },
+    {
+      "entityId": "entity-62e1ceac7c15d30d74a28b4f",
+      "reference": "unresolved<DbModelBuilder>"
+    },
+    {
+      "entityId": "entity-63a0233e04168bd98976accb",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-64d75679230c6339e8305f80",
+      "reference": "eShopLegacyMVC.Controllers.CatalogController"
+    },
+    {
+      "entityId": "entity-66ac0f2dbc21df33bf8a4c9a",
+      "reference": "$ref:constants/HttpStatusCode.BadRequest"
+    },
+    {
+      "entityId": "entity-66ac0f2dbc21df33bf8a4c9a",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-66ac0f2dbc21df33bf8a4c9a",
+      "reference": "optional<integer>"
+    },
+    {
+      "entityId": "entity-6d6fac0a3243119213426832",
+      "reference": "unresolved<HttpDelete>"
+    },
+    {
+      "entityId": "entity-6dd27b75bd4d28b06fbadd5c",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-713e29d4088291f11d1d7225",
+      "reference": "IEnumerable<Models.CatalogBrand>"
+    },
+    {
+      "entityId": "entity-74e2a24b5acc0b33bb545fd4",
+      "reference": "IEnumerable<CatalogType>"
+    },
+    {
+      "entityId": "entity-75ce0180de5a1f230459630a",
+      "reference": "unresolved<GlobalFilterCollection>"
+    },
+    {
+      "entityId": "entity-7825e3362d93e1a3574d5419",
+      "reference": "$ref:constants/HttpStatusCode.BadRequest"
+    },
+    {
+      "entityId": "entity-7825e3362d93e1a3574d5419",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-7825e3362d93e1a3574d5419",
+      "reference": "optional<integer>"
+    },
+    {
+      "entityId": "entity-786ae62469b59d56e8894563",
+      "reference": "unresolved<BundleCollection>"
+    },
+    {
+      "entityId": "entity-7f1ea016c32254317789d589",
+      "reference": "$ref:constants/HttpStatusCode.OK"
+    },
+    {
+      "entityId": "entity-7f1ea016c32254317789d589",
+      "reference": "HttpResponseMessage"
+    },
+    {
+      "entityId": "entity-8441683ed0d22fe3acb922d9",
+      "reference": "unresolved<ContainerBuilder>"
+    },
+    {
+      "entityId": "entity-920b2c7882c6b162003e85df",
+      "reference": "System.Web.Mvc.ActionResult"
+    },
+    {
+      "entityId": "entity-941e66f5587ce6686a44d526",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-941e66f5587ce6686a44d526",
+      "reference": "unresolved<CatalogItemHiLoGenerator>"
+    },
+    {
+      "entityId": "entity-96b3b9e122c5fe11cd5be7c6",
+      "reference": "$ref:constants/DefaultPictureName"
+    },
+    {
+      "entityId": "entity-9990c421062860d7be5dbf06",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-9db11b1b95fc6563b85aa913",
+      "reference": "PaginatedItemsViewModel<CatalogItem>"
+    },
+    {
+      "entityId": "entity-a225ed8fc36a64c9e500aa94",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-a4fc92620ed388938bee69fb",
+      "reference": "$ref:constants/UrlParameter.Optional"
+    },
+    {
+      "entityId": "entity-a4fc92620ed388938bee69fb",
+      "reference": "unresolved<RouteCollection>"
+    },
+    {
+      "entityId": "entity-a9a5488b3485bca72c120485",
+      "reference": "IEnumerable<CatalogType>"
+    },
+    {
+      "entityId": "entity-afc9cccd56c7279442da954c",
+      "reference": "IEnumerable<CatalogBrand>"
+    },
+    {
+      "entityId": "entity-b083530dcab5b879dd61481f",
+      "reference": "CatalogDBContext"
+    },
+    {
+      "entityId": "entity-bbf3e42634b993f9f71e7cf2",
+      "reference": "IEnumerable<CatalogBrand>"
+    },
+    {
+      "entityId": "entity-bbf3e42634b993f9f71e7cf2",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogBrands"
+    },
+    {
+      "entityId": "entity-bc580aee06708c556eede871",
+      "reference": "System.IO.Stream"
+    },
+    {
+      "entityId": "entity-bfac849d3f4a0d451ee69409",
+      "reference": "IHttpActionResult"
+    },
+    {
+      "entityId": "entity-c1e58d8339940382968c5f3c",
+      "reference": "IEnumerable<CatalogBrand>"
+    },
+    {
+      "entityId": "entity-c5a6f9590c1f3781c02bc401",
+      "reference": "$ref:constants/DatabaseGeneratedOption.None"
+    },
+    {
+      "entityId": "entity-c5a6f9590c1f3781c02bc401",
+      "reference": "unresolved<EntityTypeConfiguration>"
+    },
+    {
+      "entityId": "entity-cb85fdafb2120c4fcca19bf6",
+      "reference": "IEnumerable<CatalogItem>"
+    },
+    {
+      "entityId": "entity-cb85fdafb2120c4fcca19bf6",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogItems"
+    },
+    {
+      "entityId": "entity-cb85fdafb2120c4fcca19bf6",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-d036539ebe34404780a6d7ab",
+      "reference": "unresolved<CatalogDBContext>"
+    },
+    {
+      "entityId": "entity-d5bf3e8aa41b5a6488342f78",
+      "reference": "System.Web.Mvc.ActionResult"
+    },
+    {
+      "entityId": "entity-d960978c05c8dbe17ddb695b",
+      "reference": "IEnumerable<CatalogType>"
+    },
+    {
+      "entityId": "entity-d960978c05c8dbe17ddb695b",
+      "reference": "PreconfiguredData.GetPreconfiguredCatalogTypes"
+    },
+    {
+      "entityId": "entity-e06a5707dfc3c468d12a9b97",
+      "reference": "array<string>"
+    },
+    {
+      "entityId": "entity-e06a5707dfc3c468d12a9b97",
+      "reference": "map<string, integer>"
+    },
+    {
+      "entityId": "entity-e51cff7faded8d8f738fa600",
+      "reference": "ActionResult"
+    },
+    {
+      "entityId": "entity-e939467e740b17bd89d1eda0",
+      "reference": "$ref:constants/RouteParameter.Optional"
+    },
+    {
+      "entityId": "entity-e939467e740b17bd89d1eda0",
+      "reference": "unresolved<HttpConfiguration>"
+    },
+    {
+      "entityId": "entity-f8e07dda55e4db6442eb9d1f",
+      "reference": "IEnumerable<CatalogBrand>"
+    },
+    {
+      "entityId": "entity-fe692d38536ff03c5bda36f9",
+      "reference": "PaginatedItemsViewModel<CatalogItem>"
+    }
+  ],
+  "nextAction": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+  "completionConditions": [
+    "The app boots with ASPNETCORE_URLS/--urls and GET /health returns 200.",
+    "Catalog index shows paginated items from SQLite with brand/type loaded and picture URIs generated from the item id route.",
+    "Create/Edit invalid submissions re-render with populated brand/type selections; valid submissions persist and redirect to Index.",
+    "Details/Delete pages return bad request/not found behaviors matching source-facing outcomes and delete confirmation removes the item then redirects."
+  ],
+  "policy": "Keep parent outcomes and acceptance obligations while implementing bounded causal subgoals. Fix prerequisite failures before downstream blocked steps. No new mandatory mission update, writer, requirement or acceptance exemption is introduced.",
+  "globalLaunchPrerequisites": {
+    "version": 1,
+    "authority": "execution-prerequisites-not-behavior-proof",
+    "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+    "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "runtimeHash": "f0266fc57c12e8a3b3fc8300eb0fc702fe2eb5ed36f95fef63d5a4e66f6bccfe",
+    "policyHash": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
+    "items": [
+      {
+        "id": "launch-e8b815d31699bd485cf1",
+        "expected": {
+          "method": "GET",
+          "path": "/health",
+          "status": 200
+        },
+        "requirementIds": [],
+        "policyRef": "policy:verificationProfile#/runtime",
+        "state": "passed",
+        "detail": "GET /health: expected 200; observed 200. Operator/runtime execution prerequisite only; no normative requirement was invented.",
+        "observation": {
+          "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+          "current": true,
+          "check": {
+            "id": "runtime",
+            "kind": "runtime",
+            "state": "passed",
+            "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {232fa20b-1f52-48ba-a7d2-91e1c3cd3237} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:33147\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-UKG83c/specforge-http-95hC2n/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":77,\"elapsedMs\":2115,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-hfxwOI/27c14bee-4e9a-4435-95e5-b57661feee40/runtime-result.json",
+            "evidenceHash": "eb1c7ad09a4b8184e363f8fcc7b9c8b9e28208c9511f3bea40fbf3262a4b62e0",
+            "startup": {
+              "version": 1,
+              "kind": "ready",
+              "expected": {
+                "method": "GET",
+                "path": "/health",
+                "status": 200
+              },
+              "attempts": 77,
+              "elapsedMs": 2115,
+              "budgetMs": 60000,
+              "response": {
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              "connection": {
+                "kind": "connection-failed",
+                "detail": "fetch failed",
+                "code": "ECONNREFUSED"
+              },
+              "process": {
+                "state": "running",
+                "exitCode": null,
+                "signal": null
+              },
+              "cleanShutdown": true
+            },
+            "runtimePaths": [
+              {
+                "path": "/health",
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              {
+                "path": "/",
+                "status": 200,
+                "contentType": "text/html; charset=utf-8"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "launch-919eab9cec9a9a554419",
+        "expected": {
+          "method": "GET",
+          "path": "/"
+        },
+        "requirementIds": [
+          "req-84bf4dc8dcdbecff891c7546"
+        ],
+        "policyRef": "policy:verificationProfile#/runtime",
+        "state": "passed",
+        "detail": "GET /: expected a 200-399 readiness response; observed 200.",
+        "observation": {
+          "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+          "current": true,
+          "check": {
+            "id": "runtime",
+            "kind": "runtime",
+            "state": "passed",
+            "detail": "{\"version\":1,\"kind\":\"runtime-observation\",\"modality\":\"http\",\"started\":true,\"cleanShutdown\":true,\"passed\":true,\"paths\":[{\"path\":\"/health\",\"status\":200,\"contentType\":\"text/plain\"},{\"path\":\"/\",\"status\":200,\"contentType\":\"text/html; charset=utf-8\"}],\"output\":\"\\nWelcome to .NET 9.0!\\n---------------------\\nSDK Version: 9.0.320\\n\\n----------------\\nInstalled an ASP.NET Core HTTPS development certificate.\\nTo trust the certificate, run 'dotnet dev-certs https --trust'\\nLearn about HTTPS: https://aka.ms/dotnet-https\\n\\n----------------\\nWrite your first app: https://aka.ms/dotnet-hello-world\\nFind out what's new: https://aka.ms/dotnet-whats-new\\nExplore documentation: https://aka.ms/dotnet-docs\\nReport issues and find source on GitHub: https://github.com/dotnet/core\\nUse 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli\\n--------------------------------------------------------------------------------------\\nAn issue was encountered verifying workloads. For more information, run \\\"dotnet workload update\\\".\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      PRAGMA journal_mode = 'wal';\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogBrand\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogBrand\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Brand\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"CatalogType\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_CatalogType\\\" PRIMARY KEY AUTOINCREMENT,\\n          \\\"Type\\\" TEXT NOT NULL\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE TABLE \\\"Catalog\\\" (\\n          \\\"Id\\\" INTEGER NOT NULL CONSTRAINT \\\"PK_Catalog\\\" PRIMARY KEY,\\n          \\\"Name\\\" TEXT NOT NULL,\\n          \\\"Description\\\" TEXT NOT NULL,\\n          \\\"Price\\\" TEXT NOT NULL,\\n          \\\"PictureFileName\\\" TEXT NOT NULL,\\n          \\\"CatalogTypeId\\\" INTEGER NOT NULL,\\n          \\\"CatalogBrandId\\\" INTEGER NOT NULL,\\n          \\\"AvailableStock\\\" INTEGER NOT NULL,\\n          \\\"RestockThreshold\\\" INTEGER NOT NULL,\\n          \\\"MaxStockThreshold\\\" INTEGER NOT NULL,\\n          \\\"OnReorder\\\" INTEGER NOT NULL,\\n          CONSTRAINT \\\"FK_Catalog_CatalogBrand_CatalogBrandId\\\" FOREIGN KEY (\\\"CatalogBrandId\\\") REFERENCES \\\"CatalogBrand\\\" (\\\"Id\\\") ON DELETE CASCADE,\\n          CONSTRAINT \\\"FK_Catalog_CatalogType_CatalogTypeId\\\" FOREIGN KEY (\\\"CatalogTypeId\\\") REFERENCES \\\"CatalogType\\\" (\\\"Id\\\") ON DELETE CASCADE\\n      );\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogBrandId\\\" ON \\\"Catalog\\\" (\\\"CatalogBrandId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      CREATE INDEX \\\"IX_Catalog_CatalogTypeId\\\" ON \\\"Catalog\\\" (\\\"CatalogTypeId\\\");\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT EXISTS (\\n          SELECT 1\\n          FROM \\\"CatalogBrand\\\" AS \\\"c\\\")\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 8)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogBrand\\\" (\\\"Id\\\", \\\"Brand\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 3)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 7)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"CatalogType\\\" (\\\"Id\\\", \\\"Type\\\")\\n      VALUES (@p0, @p1);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 16), @p5='?' (DbType = Int32), @p6='?' (Size = 8), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (Size = 11), @p5='?' (DbType = Int32), @p6='?' (Size = 13), @p7='?' (DbType = Boolean), @p8='?' (Size = 9), @p9='?' (DbType = Decimal), @p10='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      INSERT INTO \\\"Catalog\\\" (\\\"Id\\\", \\\"AvailableStock\\\", \\\"CatalogBrandId\\\", \\\"CatalogTypeId\\\", \\\"Description\\\", \\\"MaxStockThreshold\\\", \\\"Name\\\", \\\"OnReorder\\\", \\\"PictureFileName\\\", \\\"Price\\\", \\\"RestockThreshold\\\")\\n      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);\\nwarn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]\\n      No XML encryptor configured. Key {232fa20b-1f52-48ba-a7d2-91e1c3cd3237} may be persisted to storage in unencrypted form.\\ninfo: Microsoft.Hosting.Lifetime[14]\\n      Now listening on: http://127.0.0.1:33147\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application started. Press Ctrl+C to shut down.\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Hosting environment: Development\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Content root path: /tmp/specsuite-run/.ss-t-UKG83c/specforge-http-95hC2n/application/src/eShopModernized\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']\\n      SELECT COUNT(*)\\n      FROM \\\"Catalog\\\" AS \\\"c\\\"\\ninfo: Microsoft.EntityFrameworkCore.Database.Command[20101]\\n      Executed DbCommand (0ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']\\n      SELECT \\\"t\\\".\\\"Id\\\", \\\"t\\\".\\\"AvailableStock\\\", \\\"t\\\".\\\"CatalogBrandId\\\", \\\"t\\\".\\\"CatalogTypeId\\\", \\\"t\\\".\\\"Description\\\", \\\"t\\\".\\\"MaxStockThreshold\\\", \\\"t\\\".\\\"Name\\\", \\\"t\\\".\\\"OnReorder\\\", \\\"t\\\".\\\"PictureFileName\\\", \\\"t\\\".\\\"Price\\\", \\\"t\\\".\\\"RestockThreshold\\\", \\\"c0\\\".\\\"Id\\\", \\\"c0\\\".\\\"Brand\\\", \\\"c1\\\".\\\"Id\\\", \\\"c1\\\".\\\"Type\\\"\\n      FROM (\\n          SELECT \\\"c\\\".\\\"Id\\\", \\\"c\\\".\\\"AvailableStock\\\", \\\"c\\\".\\\"CatalogBrandId\\\", \\\"c\\\".\\\"CatalogTypeId\\\", \\\"c\\\".\\\"Description\\\", \\\"c\\\".\\\"MaxStockThreshold\\\", \\\"c\\\".\\\"Name\\\", \\\"c\\\".\\\"OnReorder\\\", \\\"c\\\".\\\"PictureFileName\\\", \\\"c\\\".\\\"Price\\\", \\\"c\\\".\\\"RestockThreshold\\\"\\n          FROM \\\"Catalog\\\" AS \\\"c\\\"\\n          ORDER BY \\\"c\\\".\\\"Id\\\"\\n          LIMIT @__p_1 OFFSET @__p_0\\n      ) AS \\\"t\\\"\\n      INNER JOIN \\\"CatalogBrand\\\" AS \\\"c0\\\" ON \\\"t\\\".\\\"CatalogBrandId\\\" = \\\"c0\\\".\\\"Id\\\"\\n      INNER JOIN \\\"CatalogType\\\" AS \\\"c1\\\" ON \\\"t\\\".\\\"CatalogTypeId\\\" = \\\"c1\\\".\\\"Id\\\"\\n      ORDER BY \\\"t\\\".\\\"Id\\\"\\ninfo: Microsoft.Hosting.Lifetime[0]\\n      Application is shutting down...\\n\",\"startup\":{\"version\":1,\"kind\":\"ready\",\"expected\":{\"method\":\"GET\",\"path\":\"/health\",\"status\":200},\"attempts\":77,\"elapsedMs\":2115,\"budgetMs\":60000,\"response\":{\"status\":200,\"contentType\":\"text/plain\"},\"connection\":{\"kind\":\"connection-failed\",\"detail\":\"fetch failed\",\"code\":\"ECONNREFUSED\"},\"process\":{\"state\":\"running\",\"exitCode\":null,\"signal\":null},\"cleanShutdown\":true},\"assurance\":\"startup-and-declared-route-readiness-not-source-parity\"}",
+            "evidence": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/isolated-verification/out.v5-measure-hfxwOI/27c14bee-4e9a-4435-95e5-b57661feee40/runtime-result.json",
+            "evidenceHash": "eb1c7ad09a4b8184e363f8fcc7b9c8b9e28208c9511f3bea40fbf3262a4b62e0",
+            "startup": {
+              "version": 1,
+              "kind": "ready",
+              "expected": {
+                "method": "GET",
+                "path": "/health",
+                "status": 200
+              },
+              "attempts": 77,
+              "elapsedMs": 2115,
+              "budgetMs": 60000,
+              "response": {
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              "connection": {
+                "kind": "connection-failed",
+                "detail": "fetch failed",
+                "code": "ECONNREFUSED"
+              },
+              "process": {
+                "state": "running",
+                "exitCode": null,
+                "signal": null
+              },
+              "cleanShutdown": true
+            },
+            "runtimePaths": [
+              {
+                "path": "/health",
+                "status": 200,
+                "contentType": "text/plain"
+              },
+              {
+                "path": "/",
+                "status": 200,
+                "contentType": "text/html; charset=utf-8"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "repairFocus": []
+}

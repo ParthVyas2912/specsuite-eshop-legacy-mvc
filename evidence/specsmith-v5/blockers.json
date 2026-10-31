@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "authority": "operational-routing-not-completion",
+  "items": [
+    {
+      "version": 1,
+      "id": "be06fef30847961870cfd72247d3cee5f663c9f557eb90e5728563428d137608",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "5bd125bc9f21eb6a4efc72579c06f600561492bcfeed3c7b0273edb7d4a0402d",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton; current native evidence covers the selected unit tests and launch readiness only.",
+      "observed": {
+        "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb.json",
+        "evidenceHash": "984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "906bac2bf1d1dec810b10b18b18e9ccfd95146740628d263fcf03bf79c519933",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "8ed57509c24d83806ed063179b7e801dfdc9256cc7b66fde8bce74fcb4499256",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton and the newly implemented picture/API unit; current native evidence covers solution tests only.",
+      "observed": {
+        "applicationHash": "9198bc2785d35a1018b2987ecdb08ed5cc301b09e35bf7256d4b49900cddd3fa",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/997eab111eb990be23d51f8c0d91c8147e0bf481844fa0966a665c4968a95c54.json",
+        "evidenceHash": "997eab111eb990be23d51f8c0d91c8147e0bf481844fa0966a665c4968a95c54"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "b8f4249f1c53f25da28ad16075c0b7f3a3dc531c5bf148ab2c36656596813218",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "eb10cd4a29a111a8c70c3d82e0ea697c8edec88a8a471a7eb8db9be4ec18bd02",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent runtime and source-reference qualification remain outstanding; current native evidence for the retained walking skeleton and picture/API unit is limited to build-tests demonstrations.",
+      "observed": {
+        "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/c506f9141dfe221dfb9f0995fe8a4c2ee1aa308eb401e2bd45ae29d57e5d4a8d.json",
+        "evidenceHash": "c506f9141dfe221dfb9f0995fe8a4c2ee1aa308eb401e2bd45ae29d57e5d4a8d"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "18fda673a492b72d4b7db93d215993f8319553982463576ffdb48ae1b8b7e3f3",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "a7cd92202486deb7d94eaa4e133d9b98de56bfb0953ace2a4fa098ef22c968a4",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton and picture/API capability; the current native evidence covers solution tests only.",
+      "observed": {
+        "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/02e2437690c8efc92a4d88b0968f17222cc3198c9774a8217e8ae0b7708d3ffd.json",
+        "evidenceHash": "02e2437690c8efc92a4d88b0968f17222cc3198c9774a8217e8ae0b7708d3ffd"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "371a1540b2ee8c99ac66ca1c5fe9771fe6743644b72b19b8693c02ada54c32e3",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "2cd1e0fe51b4e5c2d170a24854f750865abb1d48c865d80d059178c327807e39",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding; this send repaired measured launch mechanics and preserved the walking skeleton but does not claim full application completion.",
+      "observed": {
+        "applicationHash": "e945765d3ef0357e9da355bbf7d4f0bee665e5fa5ea4da3fde0109963ae39345",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/6dd23ad01351b32f0d7f651bebf9cb8c46b846d06505c38516771c381e866f8c.json",
+        "evidenceHash": "6dd23ad01351b32f0d7f651bebf9cb8c46b846d06505c38516771c381e866f8c"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "3ca17d2f9e0c4a3e1a949c273a55f5b851295bbd86ec9ec32bb47876c4b0a05d",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "eb58c1c017b0cb8dd70c873046718a42136dcc537af52b4d17f4409b358cf8b8",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding; this checkpoint only preserves and tightens the walking skeleton behavior.",
+      "observed": {
+        "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/ce0686a6ff53d73323ec04c5330ac43710ab04a15a6437f89c307cb5c68fb7cd.json",
+        "evidenceHash": "ce0686a6ff53d73323ec04c5330ac43710ab04a15a6437f89c307cb5c68fb7cd"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "80abca5fd590c75efc4e2d0615ec5431ce3fefc0b05b779dbb2ccc47700eb1df",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "fb18338fd7ee46525a9dd98d171a01a6d010546bbf5a37320f0a58b321f67c1b",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding; this checkpoint preserves the walking skeleton behavior only.",
+      "observed": {
+        "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/16e7b7e488396b04c310f557fbef9597816ef048e710223445707dc27ba7a255.json",
+        "evidenceHash": "16e7b7e488396b04c310f557fbef9597816ef048e710223445707dc27ba7a255"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "2f1e7186fd4161ae4a9393aae93d31578d054858ea7b82f1af5a8faa0ba1ba16",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "98e5ce6b37de770e624f5a31293233da1e96d2b1061dcdeef9ff9719cee31e4f",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference remains unavailable for this checkpoint, so the saved handoff only certifies native build/test and launch readiness for the walking skeleton.",
+      "observed": {
+        "applicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/37ba23def95e8b7b6c62bebf46ca1882c9c39cca5f05b53037ecf0377847e1cf.json",
+        "evidenceHash": "37ba23def95e8b7b6c62bebf46ca1882c9c39cca5f05b53037ecf0377847e1cf"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "a1981c8f0581815e5e37b5dbdf438947817792317fe6f45d51db0afb74561e3c",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "6aa905f4447810f57d219ed968262fdccbb1284bbd9f9326e115a0634af12811",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "The protected file tests/eShopModernized.Tests/eShopModernized.Tests.csproj had to be restored to its accepted net8.0 bytes, but that leaves a target-framework/package mismatch with the net9.0 web project now required for successful launch probing. Please provide either authorized testCorrections for that protected test project or direction to retarget the application/runtime differently while preserving protected test bytes.",
+      "observed": {
+        "applicationHash": "202a5deabdaf1ae8c0cf4a4ad588468c7e9c98fab5c62e3c696716a2cb0b5600",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/3a286cb7e508f065fc91f06690f5b07320a785bc859a839a848f39239a64985d.json",
+        "evidenceHash": "3a286cb7e508f065fc91f06690f5b07320a785bc859a839a848f39239a64985d"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "4e936e2297344d4def0a814e753171c3734a56240098f1a99c9347c9a15f9150",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "d3243341cc59c7803ad2902bb2ae4abd7e205252cc0058df53c8110cb76db718",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "No fresh independent launch receipt was recorded in this send; `/health` was exercised through integration tests, but a direct launch/readiness measurement remains for controller-side qualification.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/4e42328ee5da3170d569971a3138ccad6dc0572f58edab27418f8a0bc96450e8.json",
+        "evidenceHash": "4e42328ee5da3170d569971a3138ccad6dc0572f58edab27418f8a0bc96450e8"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "d833a014823651f0c02e21d1ec2ab49222e2c8b14f4009c4f97963dca7180a70",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "8f328c6d45327fa4674f663ef966d69d220004fb5f032a9e12eb65c80a8802d0",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Checkpoint note only: the selected unit unit-skeleton-catalog-flow is already implemented in the current accepted source after reconciliation with the source-grounded contract and fresh native verification. Next attention should move to unit-picture-and-api.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/dc97bb311c1125f0edc9876b01c6fcc1335a2523d410f3b2e412f14d579b7bfe.json",
+        "evidenceHash": "dc97bb311c1125f0edc9876b01c6fcc1335a2523d410f3b2e412f14d579b7bfe"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "804407b278205fba3e1e35be720f421bb2e92087554bfb6f6d729db19671c14b",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "8c036b9cf554aaa2c03511d6d7af6d06969ea9150664534278e2848712fa5272",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Current unchanged source has passing build-tests receipt e51b4f86-57c0-4e7b-b288-b6293aee9842 for dotnet test eShopModernized.sln and passing launch receipt 0757d56c-4de1-4461-9fce-0fba018b29f3 covering startup and /health readiness.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/dc97bb311c1125f0edc9876b01c6fcc1335a2523d410f3b2e412f14d579b7bfe.json",
+        "evidenceHash": "dc97bb311c1125f0edc9876b01c6fcc1335a2523d410f3b2e412f14d579b7bfe"
+      },
+      "status": "superseded",
+      "resolver": "owner",
+      "disposition": "repair",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "1f11071a3d6f8f17ffc61d2747129013920bcc2a03489ca6eea4f9bca1306bde",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "5aacfbe926a85c0174145717b88eab43e41619560756ca9a9a536e4fd69eef7a",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source replay/parity evidence remains unavailable in the retained inner receipts; full source-parity qualification is not claimed from these checks.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/ff4a0f28bb42e334dff6ae9e3a9d6e71ca8fd129b4d31c211aa01301786ae12e.json",
+        "evidenceHash": "ff4a0f28bb42e334dff6ae9e3a9d6e71ca8fd129b4d31c211aa01301786ae12e"
+      },
+      "status": "superseded",
+      "resolver": "owner",
+      "disposition": "repair",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "dfaed8f3b063d693c3f2b8032286f48f6444d54126e1551ebdff504afb5927ba",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "f8ed112a1a6197392376c9a0e8110eb7f193057eabb447b60fc473234b18642e",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "req-365fdd71e56af32b239f575f remains broader than the exact unit handoff closure because later picture/API/export/runtime/import surfaces are mapped separately in the plan and proposal bindings; this send only retains the walking-skeleton catalog CRUD closure for the unchanged source.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/ff4a0f28bb42e334dff6ae9e3a9d6e71ca8fd129b4d31c211aa01301786ae12e.json",
+        "evidenceHash": "ff4a0f28bb42e334dff6ae9e3a9d6e71ca8fd129b4d31c211aa01301786ae12e"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "30e0bd3da64970ec78b1016a599d55e9c6acb1ee358174eee7aef9a6bcd0d4b3",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "ec1f9b9e57cb1626ca2dc2d9ced7731cf9137c85b8e7b1b8f1ffc84b5e910920",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source replay/parity evidence remains unavailable in the retained receipts, so full source-parity qualification is not claimed from this checkpoint.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/05dfa137b1b8e9d9dd0112fe860b2c43c9ade4c25312866b26970db960f4ca6c.json",
+        "evidenceHash": "05dfa137b1b8e9d9dd0112fe860b2c43c9ade4c25312866b26970db960f4ca6c"
+      },
+      "status": "superseded",
+      "resolver": "owner",
+      "disposition": "repair",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "6d93481da1648294c4b9710cc4502649c33e56d1bae194c542e3b3519cc48476",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "0a7338e57d8be449d268c3fc57de6f56a58eb26753001ad34679e1c031cacf56",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "The broader catalog requirement remains only partially closed here because picture/API/export/runtime/import behaviors are mapped to later planned units.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/05dfa137b1b8e9d9dd0112fe860b2c43c9ade4c25312866b26970db960f4ca6c.json",
+        "evidenceHash": "05dfa137b1b8e9d9dd0112fe860b2c43c9ade4c25312866b26970db960f4ca6c"
+      },
+      "status": "superseded",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "98409146d21894c9773afce8faf82352e0a04499dc1c42ca10cead1b1396f56e",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "994f6d0697c74b6f34d613a682afc27263ee1f8e550215ea94f7421239aca004",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source replay/parity evidence remains unavailable in the retained native receipts, so this checkpoint does not claim full source-parity qualification.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/c21df9266fc7b02870fa2e3d2d77e228cb0cdf6ce562357b494fd3e9be55bb13.json",
+        "evidenceHash": "c21df9266fc7b02870fa2e3d2d77e228cb0cdf6ce562357b494fd3e9be55bb13"
+      },
+      "status": "open",
+      "resolver": "owner",
+      "disposition": "repair",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    },
+    {
+      "version": 1,
+      "id": "a577eed69c44d85a7ab20b27692a2e103edaee25b75071b7e69ee0d3e5cb805a",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "21336ac73985583a06c524faedb6cd1fee00c9fef8c0ca2f0e74bf71aa15c74f",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "The broader req-365fdd71e56af32b239f575f requirement still includes later picture/API/export/runtime/import surfaces already mapped to subsequent implementation units and not claimed complete in this handoff.",
+      "observed": {
+        "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/c21df9266fc7b02870fa2e3d2d77e228cb0cdf6ce562357b494fd3e9be55bb13.json",
+        "evidenceHash": "c21df9266fc7b02870fa2e3d2d77e228cb0cdf6ce562357b494fd3e9be55bb13"
+      },
+      "status": "waiting",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    }
+  ]
+}

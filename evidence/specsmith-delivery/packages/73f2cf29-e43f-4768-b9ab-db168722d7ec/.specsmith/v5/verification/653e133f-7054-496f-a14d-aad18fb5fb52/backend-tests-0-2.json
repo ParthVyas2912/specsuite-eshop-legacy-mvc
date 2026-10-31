@@ -1,0 +1,69 @@
+{
+  "id": "backend-tests-0",
+  "executable": "dotnet",
+  "args": [
+    "test",
+    "eShopModernized.sln",
+    "--no-restore",
+    "--nologo",
+    "--logger",
+    "trx;LogFileName=/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/.specsmith/v5/verification/653e133f-7054-496f-a14d-aad18fb5fb52/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx"
+  ],
+  "cwd": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec",
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "output": "  eShopModernized -> /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/src/eShopModernized/bin/Debug/eShopModernized.dll\n  eShopModernized.Tests -> /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll\nTest run for /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/tests/eShopModernized.Tests/bin/Debug/net8.0/eShopModernized.Tests.dll (.NETCoreApp,Version=v8.0)\nA total of 1 test files matched the specified pattern.\nResults File: /data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/.specsmith/v5/verification/653e133f-7054-496f-a14d-aad18fb5fb52/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx\n\nPassed!  - Failed:     0, Passed:    11, Skipped:     0, Total:    11, Duration: 3 s - eShopModernized.Tests.dll (net8.0)\n",
+  "durationMs": 9602,
+  "nativeReport": {
+    "path": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec/.specsmith/v5/verification/653e133f-7054-496f-a14d-aad18fb5fb52/6640e3e451c1a2df3a76ddf0a42be9a210f4ad1aec20f3b77ed85e9b9ba7f435-2.trx",
+    "sha256": "f64aebeba69476e8ba7f2bfa99cbe3adc33bc73fca235b072da06f2933c7c6fd"
+  },
+  "nativeReportOrigin": "unknown",
+  "testCases": [
+    {
+      "id": "eShopModernized.Tests.CatalogFlowTests.Health_ReturnsOk",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.PictureAndApiFlowTests.Files_Export_ReturnsBinarySerializedBrands",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.RouteDebugTests.Debug_Pic_Probe_Shows_Item_And_Filename",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.CatalogFlowTests.ValidCreateEditDelete_PathsReturnSuccessfulResponses",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.CatalogFlowTests.Details_And_Delete_HandleBadRequestAndNotFound",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.RouteDebugTests.Debug_Catalog_Item_Ids_Shows_Seeded_State",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.CatalogFlowTests.Index_RendersCatalogPageWithPictureRoute",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.PictureAndApiFlowTests.Brand_Delete_Demo_ReturnsNotFoundOrOk_WithoutDeletingData",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.PictureAndApiFlowTests.Picture_Endpoint_ReturnsExpectedStatusCodes_And_FileBytes",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.CatalogFlowTests.InvalidCreate_ReRendersWithSelectLists",
+      "state": "passed"
+    },
+    {
+      "id": "eShopModernized.Tests.PictureAndApiFlowTests.Api_ReturnsHelloWorldJson",
+      "state": "passed"
+    }
+  ]
+}

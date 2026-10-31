@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "authority": "outstanding-closeout-not-implementation-or-independent-proof",
+  "runId": "v5-b707e0a4-4a84-4a1c-a7b5-360fcb335e00",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
+  "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "acceptedRevision": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "requirements": [
+    {
+      "requirementId": "req-0bdb0d8c24d5ca25b886f404",
+      "title": "postconditions",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-136299d3794e630bfd6ea8d7",
+      "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-2f1b83edce0cab5f38185c6f",
+      "title": "POST /",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-365fdd71e56af32b239f575f",
+      "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-618d062a78776e490469d44a",
+      "title": "CatalogBrand",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-6d6fac0a3243119213426832",
+      "title": "DELETE /",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-78a31f9f11dae81dff7ce131",
+      "title": "CatalogItem",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-84bf4dc8dcdbecff891c7546",
+      "title": "GET /",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-8d8c7eb7bf662eeabb208d87",
+      "title": "BrandDTO",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-8fd2eced042610d464379185",
+      "title": "invariants",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-9ec1015bfcbe109261de58ed",
+      "title": "POST /",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-a6d4ac51fae89d759c4231b5",
+      "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-c21987b0ee71b89ef88757be",
+      "title": "preconditions",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-de783aa39ab0746cba749774",
+      "title": "GET /api",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    },
+    {
+      "requirementId": "req-f185e2769d59ac2e5980f89e",
+      "title": "CatalogType",
+      "claim": "partial",
+      "assessment": "missing",
+      "remainingImplementation": null,
+      "evidenceGaps": null,
+      "requiredReview": false
+    }
+  ],
+  "requestedRequirements": [],
+  "missingReviews": [],
+  "envelope": {
+    "ownerSendAllowed": false,
+    "candidateRemaining": 1,
+    "remainingMs": 1658450,
+    "reviewOnly": false
+  },
+  "identity": "648e7c059ee7dec9d014b4b798e3f4b2ff40bf0753df5741c5ebec1586b2f3d5"
+}

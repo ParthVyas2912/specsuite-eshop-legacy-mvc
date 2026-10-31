@@ -1,0 +1,17 @@
+{
+  "root": "C:\\Users\\partvyas\\AppData\\Local\\Temp\\modfinal\\modernized",
+  "buildEntry": "\\eShopModernized.sln",
+  "buildExit": 0,
+  "buildWarnings": "0",
+  "buildErrors": "0",
+  "testProjects": [
+    "\\tests\\eShopModernized.Tests\\eShopModernized.Tests.csproj"
+  ],
+  "testExit": 0,
+  "testsFailed": 0.0,
+  "testsPassed": 11.0,
+  "webProject": "\\src\\eShopModernized\\eShopModernized.csproj",
+  "started": true,
+  "probePassed": 7,
+  "probeTotal": 17
+}

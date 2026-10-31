@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "policyVersion": 4,
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "implementation": {
+    "total": 15,
+    "assessedFunctional": 3,
+    "remaining": 12
+  },
+  "functionality": {
+    "state": "unverified",
+    "outcomes": []
+  },
+  "compatibility": {
+    "state": "unmeasured",
+    "workflows": {
+      "passed": 0,
+      "total": 0
+    }
+  },
+  "assurance": {
+    "state": "qualified",
+    "checks": [
+      {
+        "id": "generation-guidance",
+        "state": "passed",
+        "detail": "3/3 required guidance checks verified. Profile contoso-dotnet-standards@2026-10-31.2 (957ad5810c61aafe145ed2e79cd92b1aff6f7b7598106f5e3d8147decfaf0658). dotnet.layout.one-project-per-folder: unverified: No mechanical check was supplied; model compliance is not independent evidence",
+        "excluded": false
+      }
+    ]
+  },
+  "nextWork": [
+    "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+    "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
+    "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target."
+  ]
+}

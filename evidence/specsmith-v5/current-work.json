@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "basedOnApplication": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "implementation": {
+    "revision": "befb5a2e21225c4a56600e8cbc516253da21b14c441c465f2075a1796fc2b4ba",
+    "summary": "Build an ASP.NET Core MVC + SQLite catalog application that preserves the legacy app’s core browsing/admin CRUD, picture delivery, simple API surfaces, brand export serialization, strict catalog seed/import behavior, and startup/routing infrastructure using EF Core, Razor views, and a target-idiomatic runtime model.",
+    "activeUnit": "unit-skeleton-catalog-flow",
+    "sourceCoverage": {
+      "total": 514,
+      "mapped": 514,
+      "unmapped": 0
+    },
+    "units": [
+      {
+        "id": "unit-skeleton-catalog-flow",
+        "outcome": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+        "requirements": [
+          "req-365fdd71e56af32b239f575f",
+          "req-2f1b83edce0cab5f38185c6f",
+          "req-9ec1015bfcbe109261de58ed",
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-c21987b0ee71b89ef88757be",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185"
+        ],
+        "dependsOn": [],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "/health returns 200",
+          "catalog index/detail/create/edit/delete flow via MVC integration tests"
+        ],
+        "state": "implemented"
+      },
+      {
+        "id": "unit-picture-and-api",
+        "outcome": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+        "requirements": [
+          "req-136299d3794e630bfd6ea8d7",
+          "req-84bf4dc8dcdbecff891c7546",
+          "req-a6d4ac51fae89d759c4231b5",
+          "req-6d6fac0a3243119213426832",
+          "req-de783aa39ab0746cba749774",
+          "req-8d8c7eb7bf662eeabb208d87",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-skeleton-catalog-flow"
+        ],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "picture endpoint integration tests",
+          "API/export integration tests"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-runtime-and-seed-infrastructure",
+        "outcome": "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
+        "requirements": [
+          "req-78a31f9f11dae81dff7ce131",
+          "req-618d062a78776e490469d44a",
+          "req-f185e2769d59ac2e5980f89e",
+          "req-c21987b0ee71b89ef88757be",
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185"
+        ],
+        "dependsOn": [],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "launch health/readiness checks"
+        ],
+        "state": "planned"
+      },
+      {
+        "id": "unit-strict-seed-import",
+        "outcome": "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target.",
+        "requirements": [
+          "req-0bdb0d8c24d5ca25b886f404",
+          "req-8fd2eced042610d464379185",
+          "req-c21987b0ee71b89ef88757be"
+        ],
+        "dependsOn": [
+          "unit-runtime-and-seed-infrastructure",
+          "unit-skeleton-catalog-flow"
+        ],
+        "checks": [
+          "dotnet test eShopModernized.sln",
+          "seed/import unit+integration tests"
+        ],
+        "state": "planned"
+      }
+    ]
+  },
+  "workItems": [
+    {
+      "category": "evidence",
+      "requirements": [
+        "req-365fdd71e56af32b239f575f",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-618d062a78776e490469d44a",
+        "req-f185e2769d59ac2e5980f89e",
+        "req-c21987b0ee71b89ef88757be",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185"
+      ],
+      "detail": "A usable walking skeleton serves the catalog list/details/create/edit/delete journey backed by SQLite with seeded brands/types/items and computed picture URIs.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-136299d3794e630bfd6ea8d7",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-6d6fac0a3243119213426832",
+        "req-de783aa39ab0746cba749774",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Picture delivery and the lightweight API/export surfaces behave end-to-end against the same catalog data source.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-78a31f9f11dae81dff7ce131",
+        "req-618d062a78776e490469d44a",
+        "req-f185e2769d59ac2e5980f89e",
+        "req-c21987b0ee71b89ef88757be",
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185"
+      ],
+      "detail": "Target startup, routing, DI, database configuration, and seeded data/picture asset preparation are fully wired for the modernized application runtime.",
+      "disposition": "implement"
+    },
+    {
+      "category": "implementation",
+      "requirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-8fd2eced042610d464379185",
+        "req-c21987b0ee71b89ef88757be"
+      ],
+      "detail": "Catalog import and item ID generation reproduce the source’s strict parsing and allocation rules closely enough for the modernized target.",
+      "disposition": "implement"
+    }
+  ],
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "source": "accepted",
+  "acceptedBaseline": {
+    "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+    "functionalRequirements": [
+      "req-2f1b83edce0cab5f38185c6f",
+      "req-365fdd71e56af32b239f575f",
+      "req-9ec1015bfcbe109261de58ed"
+    ]
+  },
+  "functionalRequirements": [
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-9ec1015bfcbe109261de58ed"
+  ],
+  "constructionRequirements": [
+    "req-0bdb0d8c24d5ca25b886f404",
+    "req-136299d3794e630bfd6ea8d7",
+    "req-618d062a78776e490469d44a",
+    "req-6d6fac0a3243119213426832",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-84bf4dc8dcdbecff891c7546",
+    "req-8d8c7eb7bf662eeabb208d87",
+    "req-8fd2eced042610d464379185",
+    "req-a6d4ac51fae89d759c4231b5",
+    "req-c21987b0ee71b89ef88757be",
+    "req-de783aa39ab0746cba749774",
+    "req-f185e2769d59ac2e5980f89e"
+  ],
+  "convergenceRequirements": [
+    "req-0bdb0d8c24d5ca25b886f404",
+    "req-136299d3794e630bfd6ea8d7",
+    "req-2f1b83edce0cab5f38185c6f",
+    "req-365fdd71e56af32b239f575f",
+    "req-618d062a78776e490469d44a",
+    "req-6d6fac0a3243119213426832",
+    "req-78a31f9f11dae81dff7ce131",
+    "req-84bf4dc8dcdbecff891c7546",
+    "req-8d8c7eb7bf662eeabb208d87",
+    "req-8fd2eced042610d464379185",
+    "req-9ec1015bfcbe109261de58ed",
+    "req-a6d4ac51fae89d759c4231b5",
+    "req-c21987b0ee71b89ef88757be",
+    "req-de783aa39ab0746cba749774",
+    "req-f185e2769d59ac2e5980f89e"
+  ],
+  "functionalGaps": {},
+  "development": {
+    "sourceFiles": 29,
+    "buildPassed": true,
+    "localTestsPassed": 11
+  }
+}

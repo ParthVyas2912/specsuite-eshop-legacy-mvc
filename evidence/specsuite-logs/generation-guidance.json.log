@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "name": "contoso-dotnet-standards",
+  "revision": "2026-10-31.2",
+  "layers": [
+    {
+      "name": "contoso-dotnet-standards",
+      "revision": "2026-10-31.2",
+      "level": "organization",
+      "rules": [
+        {
+          "id": "layout-solution",
+          "key": "dotnet.layout.solution",
+          "strength": "required",
+          "text": "Create one solution file eShopModernized.sln at the application root that references the web project src/eShopModernized/eShopModernized.csproj and every test project.",
+          "check": {
+            "kind": "file",
+            "file": "eShopModernized.sln"
+          }
+        },
+        {
+          "id": "layout-one-project-per-folder",
+          "key": "dotnet.layout.one-project-per-folder",
+          "strength": "preferred",
+          "text": "Each .csproj lives in its own directory. Never add another .csproj (console verifiers, tools or tests) inside src/eShopModernized or any of its subfolders, because SDK-style projects glob every .cs file below their directory."
+        },
+        {
+          "id": "tests-xunit",
+          "key": "dotnet.tests.framework",
+          "strength": "required",
+          "text": "Write automated verification as xUnit tests in tests/eShopModernized.Tests/eShopModernized.Tests.csproj (Microsoft.NET.Test.Sdk, xunit, xunit.runner.visualstudio, Microsoft.AspNetCore.Mvc.Testing) referencing the web project, runnable with `dotnet test eShopModernized.sln`. Seeding, data access and HTTP behaviour checks use WebApplicationFactory or an in-memory/temporary SQLite database; do not write ad-hoc console verification programs.",
+          "check": {
+            "kind": "file",
+            "file": "tests/eShopModernized.Tests/eShopModernized.Tests.csproj",
+            "contains": "xunit"
+          }
+        },
+        {
+          "id": "web-health",
+          "key": "dotnet.web.health",
+          "strength": "required",
+          "text": "The web app exposes GET /health returning 200 and listens on the URLs given by --urls / ASPNETCORE_URLS; do not force HTTPS redirection in Development.",
+          "check": {
+            "kind": "file",
+            "file": "src/eShopModernized/Program.cs",
+            "contains": "/health"
+          }
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

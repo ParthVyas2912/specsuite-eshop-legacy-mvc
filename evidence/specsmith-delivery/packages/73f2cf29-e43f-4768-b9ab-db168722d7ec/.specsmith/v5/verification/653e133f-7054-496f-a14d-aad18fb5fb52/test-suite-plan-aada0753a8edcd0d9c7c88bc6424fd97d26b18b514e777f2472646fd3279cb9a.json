@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "commands": [
+    {
+      "id": "backend-tests-0",
+      "kind": "tests",
+      "executable": "dotnet",
+      "args": [
+        "test",
+        "eShopModernized.sln",
+        "--no-restore",
+        "--nologo",
+        "--logger",
+        "trx;LogFileName={report}"
+      ],
+      "cwd": ".",
+      "report": "trx"
+    }
+  ],
+  "composites": [],
+  "diagnostics": [
+    "backend-tests-0: native report/case population remains independently measured"
+  ],
+  "independentOnly": [
+    "backend-tests-0"
+  ]
+}

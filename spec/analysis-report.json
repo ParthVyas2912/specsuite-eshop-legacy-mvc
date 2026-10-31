@@ -1,0 +1,73 @@
+{
+  "status": "partial",
+  "buildReady": true,
+  "schemaValid": true,
+  "schemaErrors": [],
+  "reconstructionEvidence": {
+    "version": 1,
+    "manifest": ".specforge/evidence/manifest.json",
+    "sourceTreeHash": "9b7bc595f8651cf5e754be197bfe5ecfaa3c10b705016527b5157b5b5ac768ad",
+    "files": 58,
+    "unavailable": 0
+  },
+  "behaviorDiagnostics": {
+    "activities": 38,
+    "features": 38,
+    "capabilities": 8,
+    "unresolvedQuestions": 261,
+    "sourceGaps": 28,
+    "synthesisQuestions": 125,
+    "synthesisBudgetQuestions": 0
+  },
+  "referentialIntegrity": {
+    "totalRefs": 593,
+    "resolvedRefs": 593,
+    "brokenRefs": []
+  },
+  "completeness": {
+    "score": 100,
+    "measures": "transcription-of-extractor-output",
+    "blindSpots": [
+      "commands"
+    ],
+    "coverage": {
+      "functions": {
+        "total": 83,
+        "captured": 83
+      },
+      "routes": {
+        "total": 5,
+        "captured": 5
+      },
+      "commands": {
+        "total": 0,
+        "captured": 0
+      },
+      "components": {
+        "total": 9,
+        "captured": 9
+      },
+      "models": {
+        "total": 4,
+        "captured": 4
+      },
+      "types": {
+        "total": 1,
+        "captured": 1
+      }
+    },
+    "missingEntities": []
+  },
+  "confidenceDistribution": {
+    "high (>0.9)": "98%",
+    "medium (0.7-0.9)": "1%",
+    "low (<0.7)": "1%"
+  },
+  "llm": {
+    "provider": "azure-openai",
+    "model": "gpt-5.4",
+    "totalCalls": 153,
+    "totalTokens": 687054,
+    "scope": "analysis-through-final-validation"
+  }
+}

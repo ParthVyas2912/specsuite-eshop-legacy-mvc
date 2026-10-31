@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "hash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "files": {
+    "eShopModernized.sln": {
+      "blob": "b79958b70766d6eda7860743af9bed1995b9573f2f20afb76cf7592eee13c442",
+      "bytes": 1517,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/ApiController.cs": {
+      "blob": "23e3101e856ef9fd9b67a16393c22d1d9ab2e6a522acd2037992914a0df3582b",
+      "bytes": 246,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/BrandsController.cs": {
+      "blob": "72ed5855b3cadd3904e355315101cf38842610564039b4b8b6352f15f6231905",
+      "bytes": 929,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/CatalogController.cs": {
+      "blob": "fd6e1737346cf5d3a44adc7daaf5ca4a5b8626f14cddb524063a44bb5a16e3f2",
+      "bytes": 3991,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/FilesController.cs": {
+      "blob": "d1d26de11afd29d61a85a7f002483bcfaffd7105fe0f8e78a60d0cd895c0905a",
+      "bytes": 1008,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/PicController.cs": {
+      "blob": "d5d361aea1e63d7b326ac81a6b2e5891ce66f63b19afd52d6df9f67f085e334c",
+      "bytes": 2557,
+      "mode": 420
+    },
+    "src/eShopModernized/Controllers/RouteDebugController.cs": {
+      "blob": "7acdc7e9ccb4bcfef951a41146745794408422595be0fe439a053aee763778d0",
+      "bytes": 949,
+      "mode": 420
+    },
+    "src/eShopModernized/Data/CatalogContext.cs": {
+      "blob": "290a074ec04e5344cc135a43da377833d081170f6e0fb186705976d5d3f0ce80",
+      "bytes": 1881,
+      "mode": 420
+    },
+    "src/eShopModernized/Data/CatalogSeedData.cs": {
+      "blob": "a0cd01d87895a72376d56fd139fe380ea392a3bf25e5105f3508ee305928e0cb",
+      "bytes": 1872,
+      "mode": 420
+    },
+    "src/eShopModernized/Infrastructure/BinaryObjectSerializer.cs": {
+      "blob": "91176e550c281ab4932162dd8e2d017c6e499ee410fac62e3f1fc713d5ada54f",
+      "bytes": 688,
+      "mode": 420
+    },
+    "src/eShopModernized/Models/BrandExportDto.cs": {
+      "blob": "ab6e2de9fab2ad31be8bb7990a961ada58201f4cbc6a20986b1432ecd2c0e765",
+      "bytes": 206,
+      "mode": 420
+    },
+    "src/eShopModernized/Models/CatalogBrand.cs": {
+      "blob": "49dde901cca6bb08159df1335da6f20709796413a790c90e30cab7b78b8e570d",
+      "bytes": 234,
+      "mode": 420
+    },
+    "src/eShopModernized/Models/CatalogItem.cs": {
+      "blob": "a932383b9d1414f68c355f1b07b568854dff2f9cac438269318369b2a2eca768",
+      "bytes": 1089,
+      "mode": 420
+    },
+    "src/eShopModernized/Models/CatalogType.cs": {
+      "blob": "5be6d1634a758949edb57cc020641edc29f27418f19888127cc536bca6f635ad",
+      "bytes": 232,
+      "mode": 420
+    },
+    "src/eShopModernized/Program.cs": {
+      "blob": "f528ca4dcaf13f916c52c6898e212bb8da2903e0e3e819e06fc4f586ddeb0e5e",
+      "bytes": 1408,
+      "mode": 420
+    },
+    "src/eShopModernized/Services/CatalogItemIdGenerator.cs": {
+      "blob": "e3b7c48c1c71318c4b7821f20092f569e4047d1dd395083cfabec8154f8d7d62",
+      "bytes": 511,
+      "mode": 420
+    },
+    "src/eShopModernized/Services/CatalogService.cs": {
+      "blob": "39c2e52b14f9e556ee5f78098a70c2a2836923c90b4aace88c6c14f800e6b7de",
+      "bytes": 1809,
+      "mode": 420
+    },
+    "src/eShopModernized/Services/ICatalogService.cs": {
+      "blob": "c0d33cec2dba035bd0e65ef9c63d01724330b7c4329ecc0f55a7c3580be05189",
+      "bytes": 549,
+      "mode": 420
+    },
+    "src/eShopModernized/ViewModels/PaginatedItemsViewModel.cs": {
+      "blob": "3dd004c6bdd8da6b620921762165fecbbb0b9f75fb53500ad3ff31f5ef050d14",
+      "bytes": 597,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/Catalog/Create.cshtml": {
+      "blob": "5cfdb0a70a3a97caadff9dba6b769d29e181fc00b4bc010437d834befc8ae448",
+      "bytes": 1187,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/Catalog/Delete.cshtml": {
+      "blob": "0db7e5a6cc915aead1b007e5b101edfd9fb4cc91545e00a9e37551c4f89fa97b",
+      "bytes": 265,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/Catalog/Details.cshtml": {
+      "blob": "f14870883727fa99b66d38939ecffbb38366fd62135fa0830bacb23aa5bba4d5",
+      "bytes": 276,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/Catalog/Edit.cshtml": {
+      "blob": "db9a8adc3e1d11f9a87cdc4ee60cdfd787d0c30496b2e119c9c4bcea4f44c6ef",
+      "bytes": 1222,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/Catalog/Index.cshtml": {
+      "blob": "b9223f7f5f7715184cb4d390965ed1dda223da59c049e70d8a495b6e06d4632f",
+      "bytes": 935,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/_ViewImports.cshtml": {
+      "blob": "480bc766bc363ca031a32fad0a8d66d98896c80c2189a38177db62186b281a4b",
+      "bytes": 140,
+      "mode": 420
+    },
+    "src/eShopModernized/Views/_ViewStart.cshtml": {
+      "blob": "12c56c2a938f995b79693cabf85733f9cab089ab8669427885696f60cb4aee5c",
+      "bytes": 24,
+      "mode": 420
+    },
+    "src/eShopModernized/appsettings.json": {
+      "blob": "7362a6fa130624f71b60692d0eca21dc42bd67d326e3f6ef3d19f07345bb678a",
+      "bytes": 197,
+      "mode": 420
+    },
+    "src/eShopModernized/eShopModernized.csproj": {
+      "blob": "877feef130c22f4a8b3ff260df37c2ac7f93e750fa61950c664534adcfdb5b56",
+      "bytes": 964,
+      "mode": 420
+    },
+    "src/eShopModernized/wwwroot/Pics/dummy.png": {
+      "blob": "22dfec740b5f1b0336620f53c6f15838f42ed3768d43c7307cd9dc957578fece",
+      "bytes": 27,
+      "mode": 420
+    },
+    "tests/eShopModernized.Tests/CatalogFlowTests.cs": {
+      "blob": "6bf6b872759b26c062c67d4273d097fa74f91747222874e0c7b2774dd233110c",
+      "bytes": 5977,
+      "mode": 420
+    },
+    "tests/eShopModernized.Tests/CustomWebApplicationFactory.cs": {
+      "blob": "60d1a1e85717863f75344b11878c3c9221ae4b1312571a2fba9c2f70460be0a3",
+      "bytes": 314,
+      "mode": 420
+    },
+    "tests/eShopModernized.Tests/PictureAndApiFlowTests.cs": {
+      "blob": "99c47f8d7a6d60f361cbf221c7cd1ff616dfc6d5c43f801e81f3c16649cd3829",
+      "bytes": 3585,
+      "mode": 420
+    },
+    "tests/eShopModernized.Tests/RouteDebugTests.cs": {
+      "blob": "1b41bd60e6def69b78ad487496506a7aded3fda2b5a55d0e90dad43e66180486",
+      "bytes": 1101,
+      "mode": 420
+    },
+    "tests/eShopModernized.Tests/eShopModernized.Tests.csproj": {
+      "blob": "a430bb0f613254a91beb30c20c1295f34f3817608f9ebf1cf37ec0b0a0753393",
+      "bytes": 843,
+      "mode": 420
+    }
+  }
+}

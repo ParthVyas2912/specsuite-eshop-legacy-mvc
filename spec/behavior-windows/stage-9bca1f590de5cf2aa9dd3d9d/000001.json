@@ -1,0 +1,624 @@
+{
+  "version": 2,
+  "authority": "source-analysis-not-runtime-proof",
+  "identityHash": "ab45de70d602d8bd9b4dead29cb3c2c135287dc7325496f0cbc46b0b0bfe6e57",
+  "sourceIdentity": "843cdc17cde6c5ad993b970f57b7acbc3d1a717e220cb7260434dbdd29c3b29b",
+  "stage": "end-to-end-journeys",
+  "sequence": 1,
+  "inputTokens": 128000,
+  "sourceIds": [
+    "#/capabilities/capability-1651a0829f8349e389fc87a8@5b4e1604f6be70243accbfe0090d08384b1abecfaa78fa9071028dfeb82e4c1d",
+    "#/capabilities/capability-1651a0829f8349e389fc87a8/goal@29896c637b69490a0042e8fd5d7f990f78cb8484409ce93cd39465bb21fa2641",
+    "#/capabilities/capability-30e4b7950fcf7bbc66db5337@89306ea2ea60e0e4235602d87fcd0fc95e0238b56c64aa0190f5a3700a8a6475",
+    "#/capabilities/capability-30e4b7950fcf7bbc66db5337/goal@5324e34d688a1f79b56da08d0013a9c83d2878238cfced8b7d091d5ed087e6c6",
+    "#/capabilities/capability-d6f328a2b9c4c1735207ab85@476eba3a2b6d6c2392cbd294035940ab9a30917af2b2acd8bc2fc457fdae3235",
+    "#/capabilities/capability-d6f328a2b9c4c1735207ab85/goal@b94e7445ddeb4a146f232d959022c86e894dcbc1e494da27dd010de4390330ff",
+    "#/capabilities/inferred-capability-0b65ed6d1d7b9cebbf93@defdc0ea7499b5c7d71d63dd48e542d10de5aed7e232651eaa9ae07d2b78708a",
+    "#/capabilities/inferred-capability-0b65ed6d1d7b9cebbf93/goal@15a17c92b8ec46aa09650433bb86037904ccc642d47588d17dfc921d9bd6c3da",
+    "#/capabilities/inferred-capability-6b0c4145d0c45c612da2@2c608d59b90837695635d85a48d561c1945190a3841e9436d886734e788d2c74",
+    "#/capabilities/inferred-capability-6b0c4145d0c45c612da2/goal@72bd11635adb711a806cda4b031ac78e34d7856977f55616cfb2f33efc4b4fc5",
+    "#/capabilities/inferred-capability-d9c7d839212b8d8d229a@680a68660ba775ff7b97f3eba528061edac48ac4cc50f445c3f6971f9e33f521",
+    "#/capabilities/inferred-capability-d9c7d839212b8d8d229a/goal@2a906fd31e93461022a6e3b1913d3312d36bde8f3f9b5996b80aa8b4498883c2",
+    "#/capabilities/inferred-capability-dfbe12cf1752760495a3@70f7e3346cd526b4ad2b4b2525d4e95c327b389b1735c5ab5e305008b33434c7",
+    "#/capabilities/inferred-capability-dfbe12cf1752760495a3/goal@e63e32b3f052c96243aceb49de9b1fe9da9632035e377a5a3fc3b36542cd6639",
+    "#/capabilities/inferred-capability-ea2beb8496d420e38f91@3d564b3ddfd9446b0157c9b8d10d74b3d93f5492e8f3de6b15e4f946c38a1eb1",
+    "#/capabilities/inferred-capability-ea2beb8496d420e38f91/goal@a57a9ad90d130c53cfd4da9953dec0169ba83503068ebe22f0c0d1eda45a34e7",
+    "#/features/feature-179ceae5d93c0baf6bb6ae5b@21fd943436001429e765a6240063e8b5811d79d78645411c8b02b826ba565036",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b@e64e3bfa58342cfc587bee80c82b2d930fa0a9e93b47c62e9a08ea14bac791b2",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b/trigger@7630fdd3c357fce7da60c5b2846b208e3968fbc694da5433f980a11fd898c49a",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b/effects/0@a154e4a0500adcd7dc94be2e8a899dd091809de190c062a22ceb90c76b69e4fb",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b/effects/1@142c75d96537446cae1eef5439aac37a00cce213c7537e62bf9cfb0b343988d0",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b/effects/2@41d6257147953a7c54fedfacaa6aac069b1af116b5ed0013f575c338c3a9bd7d",
+    "#/activities/activity-179ceae5d93c0baf6bb6ae5b/effects/3@5a49133ac31cddce13baaab550093c8a3f2de4c08200d86b9d9a22d1c15affac",
+    "#/features/feature-36084a4b84b15657e6438484@86a978a864795c6fb3fdacd77bf1af6fd0503c04b68e922909975b49cc1b5842",
+    "#/activities/activity-36084a4b84b15657e6438484@afae11e24fb7bd83726a3bcf2faaff2ac3a3f1badd3c71a936a1e242e90ab1f5",
+    "#/activities/activity-36084a4b84b15657e6438484/trigger@7b478a4274524e5b8e3a5fcc8ed473a0dfbe6986d0d2d6399f9073cffc2e5196",
+    "#/activities/activity-36084a4b84b15657e6438484/outcomes/0@5949037c96052c24c66999e55fce7d873ec871a3768a5eb08e10744fd78c5103",
+    "#/activities/activity-36084a4b84b15657e6438484/effects/0@c2295a8f326f68eec431e9292654704add2bedf510b0dad75987773c48f053b8",
+    "#/features/feature-48ba8ecc0686fc3f78c2d600@8100e1fcba1d9e060ed977cc57992809486dc17b308ac93971f276ef52ade661",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600@6cc612a90610985bf4de4debf6f0bd925dfbfcd490a4ec143809fcd2794781ac",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600/trigger@a70fb460addda6e71dd7ee30b72820bdca8dd73a3edc7e075f8cd795052befb1",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600/effects/0@3aa2611b7b4271ad98dc9971dd7b75098f279aabab49f5ff3b5934354cd12621",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600/effects/1@3bd92b20ef7b5b0b8a5656f1c8800a152aaebd1f9c7861b73f0a94a9c846d94b",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600/effects/2@f0b088dd2e2263999488eecb984d67fc913d91305ebcd9ab27d99f12337cf1de",
+    "#/activities/activity-48ba8ecc0686fc3f78c2d600/effects/3@7ed35b5f0fe51af7fd0c67d82d12fb0c2d3e9b8b560e337992260b537d3057e4",
+    "#/features/feature-5754f7e853c344b1b6e02689@c9e4f590b6616e3821db19ebd76624872b078dbee22bbc588479879ebe8b4073",
+    "#/activities/activity-5754f7e853c344b1b6e02689@f5c205e8b8793bb1a0303558ea40a1f371244ac64c60e9505a7734bb040d405f",
+    "#/activities/activity-5754f7e853c344b1b6e02689/trigger@af2c7158510c60fcedd1ac22645c228d10edfb4b8a9c036a3d4818f071223a6f",
+    "#/activities/activity-5754f7e853c344b1b6e02689/effects/0@a45a4b9f267bdf74f1905896497841fe0eecc014c2d231b355c637d504989475",
+    "#/activities/activity-5754f7e853c344b1b6e02689/effects/1@7ba1eedaa9b785bb840498464af9873c96dc9ba65ad71fc8be93257b5ab5bd49",
+    "#/activities/activity-5754f7e853c344b1b6e02689/effects/2@ca830c3f09250ca38d1f4d9fb9096caf6ea3b893fc1d0ed879f078c82e4a971c",
+    "#/features/feature-6cadf228e58d4f4fd22f037a@4870fb32f25e952f24fad2d7f8e002e7e8171950f950d8f9be023f53dab79f98",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a@e312403b00f47e9c527c98a7c0eb65c50ff246730d455f71a2ff3cad109254c8",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a/trigger@ef6d86ae954822af2e0f2196fd33c2a62d11caa0611e80467a22f49efdccba96",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a/effects/0@555e26cf61e1c3b35135c96abd6b6ee68745394113966ff36b53bd447787ed4e",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a/effects/1@f450ca9430cc8d338d77623713f2001bf5b565df9b171db5b23a9225a40a6842",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a/effects/2@bf7a581f68b9cdf88f608745a6616df70bfe032292aa673b73274871a5196833",
+    "#/activities/activity-6cadf228e58d4f4fd22f037a/effects/3@96b0cbf7111277c8d7edfde16d64bf201f0a9ed2f277060e9f78c7a899526faf",
+    "#/features/feature-7ddb5255ffa1d4f3de5a7793@2dadabf42a0a894732ca93f649c4a98193a7629e5b10c408d3479839103b611f",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793@26c268839a33351992a0f588f64cacf8670e248c916b4027dbaa33f2322f5aee",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/trigger@a4db18787e438f93b9c920d3039d5f39ed16de56350be9e115fea4d1e5f3b4be",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/0@a8cc8f708113c6cada5f57f7d4eda2417f395f6dbc4be5f48a89e28fa878c8a2",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/1@f9c104099d1ef67d5577ae54a251674fdf4dcafbe0654937570e6bb41a76c755",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/2@422bd0e21cef422fc92c30a452c8c3956867534aae82932f1ea68de33e4ac99e",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/3@edff0a2d100c02a658ccddb31b2f701e20fc21e1fab8dbeeae3bd03070793a7c",
+    "#/features/feature-8d6cf5207fb9c061c10c386f@309b66fb848b827961a8526c57c46612bf57abf5845aabdebe78b419d9eac55d",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f@63f8dca5f6abb3eb42f8694235e7a7321d61858ef50b5da913f46360e092ef04",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/trigger@bcb4b78c86af30c1e0116106adccef75cb73875234d744010b15ec08209611f2",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/effects/0@15b4accff488da3a8b00520b9a9d3d3944de751bffb6cb5bab92d2b2d2cb256e",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/effects/1@64101ce95c214913de549a4fdcc64608790521904156fd2c5f1fa3749b7874f6",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/effects/2@5d9de28436299f3c6b1f821c83de28b79deb55ba07faeb24709ab4188a786e95",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/effects/3@95311b49a58cf5a0ae31444e1d0f322f8d61fc68564321fbef9c4ec409b7dfee",
+    "#/activities/activity-8d6cf5207fb9c061c10c386f/effects/4@ef53b91dda344dec6a5efd1649a27ba3d3f8f4cc5ab17b347ac52664c7d02871",
+    "#/features/feature-8dc5f116d892a882993c7d12@a96d480be15950cc9e83f6847695bf5691b5eb7efebfc276587961c46365f2a0",
+    "#/activities/activity-8dc5f116d892a882993c7d12@483385f8c69422b09a538d0d44bb24463c2e49ec443ed55f5464e62d71fa8c11",
+    "#/activities/activity-8dc5f116d892a882993c7d12/trigger@cdff9b613c0137cb29c9c72eaa1717e9a45a4ce6ea1d4784a8f7f803d6744887",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/0@402b84dc5cc531e1b5baa03eaccd6b588445707880376936c2629940b8f676b4",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/1@ce855e5f1b08622b08c6a0e8b65ed08515399cb60e8341c22f148d143588e7ce",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/2@4676c950968b3a6ab0cf1f2397afd5fc05d54a16b5a417789a774590b3eb0e1d",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/3@aee1c0ca97bdda06d307514d8bc7ad633f81cc1a93e51ede5d00d8c7745e275b",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/4@6ab9022bd03f19281c2113e3e420d2091e23a87d39dbf77e3b61321c96003717",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/5@b9b3ffeacf0672063741d42842f37554ab57aa8e5083f588d32de2603bdbabac",
+    "#/features/feature-a0c49618fb7d69e9f9b9ad60@524fc622caa0109a3ae981e0cd342b3cfdf1ce0cebd947b1497d49aa8b192f76",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60@47c37e05dc71c49e6d35d4b5a2d11f82e0f5aa0f7cad0522fd99ed16d59d9cba",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/trigger@7c8dd37cf3f50d120eced0b2639a61ea4a260efd3463caa9ddf6dee2ab542a09",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/0@6406db164bfe68c7b6545e892ba04f82289528c85d838d3fb7f969226dc4f463",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/1@dae4b4902b0f331325e734cc69fde1f199b9db30b83febb3b1d82111c87cd20b",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/2@5794e644aff0592419f2897fada99e7096888abbc2dd2f83e9051f7671a40172",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/3@96534138317ff7b38074ac3c5762ecd9cf1db482474901385a7c4f2190fbf6b6",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/4@99b1873432e2d6e591b93d89ab042b39ae48141ff3c085b44bb2473c95363386",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/5@369cfde0937e5fe9879dc70c161e9e4777c89f3fe45ac2151d58f862f24d1c3c",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/6@7946ca95cc8544f8797933e6788f0248d6c91b9f21d6d78c1cde3a4125ed9f79",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/7@ea50a8946a2a37751b0145f6615093e0301dd12ab259b032b943df409c7df5e9",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/8@e031eec44f930f5a71e2cd253e1005cc281147dce88690afbf26783a95d8eb57",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/9@8ffca2fd05ce514ef1b6c634c231b8dd1a34756361c0244e7c239ab28cbf14b2",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/10@4e9bf52e9a945f7908e464bed6274ef25146e18915902638f4a6df80d0ae99d8",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/11@da54bef8a0a4ac9eed75f547529e09b5e380b26f920c2ad8b4b12d671c39ce9b",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/12@dd026feeae0b6d088705650f0adf889bff50ebbc2ebdc20c63c770ad6a8ebeb4",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/13@930a8dd935477fde16d5ae1cff64564290feb43063812f325347fc9ad8881dea",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/14@392bb8a76bab02682bd461586a6223806186abb63ba0518daf96a015fb1eeda8",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/15@37a9003ccdf93fce91fbf9c78f2abafb985abc0a41db2291b925c8d8779b6181",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/inputs/0@4710eb025dc7db80bec720dd6c8a0107f77d59b0a2bb9eb7f283b2a05cb71d65",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/outcomes/0@1c7b2512e266f1f14abc97fdea97addf8391a7568e58a7062f8d16c4ffda277a",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/outcomes/1@f6ccabbae92104524e124d2872e356645e28b9725212e4fd0c21ed5e240f5714",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/0@1af51aa7964da28a9d86f9546409f120a1ef427f94d3e88caf8a4d3a7b880541",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/1@c7635be10e8f4701197bdebf9e3307da19b300827bbf57fc0ea699580b3b8144",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/2@00c4d05f21b48a2292c6eb04fa5ef151cad8403810c450e082710d912ced7d19",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/3@3e2bc3ca8bd7d8561c46d91c9a3a900f6562a8fa4fbd5875f1545a95210d0c21",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/4@94416a1b86d27fc2a610c580cccf5b443e474bebd713d3260b82d3607224ca60",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/5@aaede6cb78a13d05aca47aed5df1dfb7b0a272087cf7abb673f0955a81e2a591",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/6@6bc07228a987218a45e606e04ffe28b5f6280c315394118feae32950ed929a9e",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/failures/0@da8c1be203db00d5c94f15fc8e7bfe5fb78ca6211389eb1edf929815d36b0e21",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/failures/1@836747ffa4b963759378c5ff8697b9912e6178ac1edf8b2e1e61f03235b434cb",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/failures/2@2667b994c36caa52414b362d9f0f010a529930d9adb1f79e86f2ad9e8776057d",
+    "#/features/feature-a7d9a5f8a967bcb5124bd675@afeba132232abb8e5e1c66c6648f63fc9b0be7db909e6c31ddc1f761e85369c2",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675@c7212dd2ac22ac6621bd01f48dc9293cb68575a767ee90914f1508b7f7650d5e",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/trigger@631924632e6f0a879a3aee649b78f2ea3ccc5b79b47210708c8131e79d9c175f",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/preconditions/0@527f701cbbb9d502716bfa7a8ede38abd5127494c7c3a769088f4f6a0a68fdc5",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/preconditions/1@d0165056062bdffede0e82a014a46410425c50ec72cb4df679a84cdf648273e9",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/preconditions/2@94024877d2677fb914689e09a9981827b6d406fd503ac1ebe8a43c75102f74a0",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/preconditions/3@6e09d2e0b9d379427e1213f74b7c481e867aeff4d664f2a61ae21350499134d1",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/outcomes/0@8d9f749e1f57b5478b7efa158045447a15df1e88edaebf96cc06e730c97e4c6f",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/effects/0@f10eb84046d4c9083afc340fdd9545dc39d12cc11edba957f2b1dc435ec9d56f",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/effects/1@60c82f3c26df0dc140302b95c14e3840f095fb9477555f2a6d8ec5c8317908ae",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/effects/2@52e09853c2c019893dea62a302575806306dd894fcd3d013ae924d2750e56833",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/effects/3@5379dc33570c432b52ddaaeb6c14ba970edbc048458605f80b25ba9e56868d52",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/0@5e6be137b1f525157baf3affe93ee7d4e69aab20d591faae894c923409932f33",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/1@79919a17c1d8739835b814cac889abb88631821924cbe90b4639c822d8447c92",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/2@2f3849ed8268bf703b543aac676bc7fd56b30ffd77931ddd6ba45af2fc9218aa",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/3@7ca73339bffe7d6c13d236e95e435d1c51cd02a67a8e9ebba03a35cffe4d549c",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/4@fe9a45749a438244998774a8d15059b80bca0e9f19c2075a8c62a4bce08f5e2d",
+    "#/activities/activity-a7d9a5f8a967bcb5124bd675/failures/5@d07bc1d373a63f909a64e3b29ec2fdd91001a5f7797eda6916e1d595ede78e92",
+    "#/features/feature-b15235fc08b4c475321da54d@9645850342fe644d9fec6af68056bb68e700e272fe9753c905cc5cc051a2c8cf",
+    "#/activities/activity-b15235fc08b4c475321da54d@ef7d79716a0d12c060e4f81500ceaabcff54f4a19a642e9ef1230f28f1aed6ac",
+    "#/activities/activity-b15235fc08b4c475321da54d/trigger@b8d7a29224d8c1afe8ea77cc968226be71eb13612e14896009be6117109f595f",
+    "#/activities/activity-b15235fc08b4c475321da54d/outcomes/0@e4b9456f40de863e5838581e60821a35f12f91e1d4eadee5018567af1b604d62",
+    "#/activities/activity-b15235fc08b4c475321da54d/failures/0@85f00d17302d1402339e356c3cdf4f15a443b891ba53fde83db337216805387f",
+    "#/features/feature-b40a4948345aa7d81190cb4f@561d275a64b190d7d950d9e8b18a4b64b6f97f5d9fc28955102395a5fa09d299",
+    "#/activities/activity-b40a4948345aa7d81190cb4f@46e0477034e1ad59411f5997f97e383ab77053a4e3bf8f9d78ce472e050adf1d",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/trigger@c555581b27f327c6e98066b5a71e7d8b0a4887d0173f7bb6ca666c0a626e6686",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/0@0ca3562cfbdf6273bb16f97b853b62a3f968648b9b0a0faec617ee0ebd867e5b",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/1@4852b3fcde9a538ba0549c1ce5e2217a74d47209dc72af6afdecf3ce7cac0624",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/2@226a49ce1dfe82e995251ef4331444f7f6853fb90f29558c979cbe83396ef46c",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/3@7dd61b42366e41f4112254754697620be1c090980a608dd9880787747d479a3b",
+    "#/features/feature-c154f46f2304d36b8362a2dc@2d60afb7d0e97ae44e93b1745a2899b21830925885e97feaa1e4e0f295efa42f",
+    "#/activities/activity-c154f46f2304d36b8362a2dc@2270bfd9f3ab12e46e2df052965134b3bcad3376705b7d705ace1d90d7f30289",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/trigger@646e4c47aaefdba9ff093d82f2bdddb0db461a7c10371954687c9b31e8b913d0",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/0@291528938826d249dfea83ebc762524e3ced277a8683a276148a54a6c6f96907",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/1@38d6ac33ef80fafc75bed634408fb5f6db951772d52ad04589cf03230d2a284d",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/2@852fc8c572c43eea0ca741a1ac9233eb7605e9e08fe211acb78e9f40283cd341",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/3@3717666e5d0d1d80e3681ab2ccd97946536b5b42c45e0604f6b3f2e57cc1976b",
+    "#/features/feature-d61701731d7d76c5f9344d8c@59a51c14bac8e7be45aabad8b1558a4d0a4604f153a6aa2c910833a5c02c98f4",
+    "#/activities/activity-d61701731d7d76c5f9344d8c@c860d347c1283c946869b96b116a2b439793435bed31bb25a9912c7ddeccc58f",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/trigger@3bb27e0a76d7b95cf31f17bc5defb6ac32ad3329e4af90bb3ef5e606af4d4848",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/0@2c5c4cf1a0cdbbe384b1fa03891d44bcfbff63975bf74123293ae37a2e26ef4c",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/1@448b6e68f59a17238906ac6c86202f0f9e4cca9bd6db3cc2cb32745a6e07ac93",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/2@8e4747b8f52331b94a88882b1b19deaa10ef4e1c1bac218a0b5f259a28547949",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/3@c99d4b58f8b0ed2df8040da8cb2bd775af52bd29654c02a97bf3fba44cf5a5c1",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/4@e375167b76c17cb371ea98585f55b6dc671115a67401e47fa2a9532dd4966bfa",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/5@a392d980f944346ea2dc6c0c7a67b840cf94cb7c784e117882e41a71c741ca4a",
+    "#/activities/activity-d61701731d7d76c5f9344d8c/effects/6@c7ee5360ecc0c2da216f27b4a45327a4a797e646137d3054ed7517d7c10a3bfe",
+    "#/features/feature-e10c28d860a9107d6b835df1@fc4da101f971a212088c538e86eba1c757d5ce8ea101fdc1659e1a596b01883f",
+    "#/activities/activity-e10c28d860a9107d6b835df1@efe575e3aa15733f6203b34a2120a6f13e6bba2c71782785d72eb88f40ec3734",
+    "#/activities/activity-e10c28d860a9107d6b835df1/trigger@fbee91a5686eb751ccf61a77852cf347d05e618875f5ddfb578fc4be889ff130",
+    "#/activities/activity-e10c28d860a9107d6b835df1/effects/0@c8904ad0dc0c9a59852b1b6e0d0942823c403fb390f57c235c06561708dfda87",
+    "#/activities/activity-e10c28d860a9107d6b835df1/effects/1@bf1a0246442f632e4eaf415e0450bf8bee6141ddaa40b1fd37cfbb47d88a3a46",
+    "#/activities/activity-e10c28d860a9107d6b835df1/effects/2@a673bafc75ca1fa724740a0ccdb17f7b2159b769a4b66ade70618ce10354c890",
+    "#/features/feature-e1842791348a6a16c8a4631e@1e348211842e52cc929fb651b1dfa09de01827754a883279976555df16b3e95f",
+    "#/activities/activity-e1842791348a6a16c8a4631e@f14668d8ddd874bda7b8ec9a63b0882f261eafb0e9378d81b8f77546c26da93b",
+    "#/activities/activity-e1842791348a6a16c8a4631e/trigger@eaa210244c8571dcde99b3e0cf0b5e7ce27e6641a0fa06612e867863c04c1a3d",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/0@599365f4bbc71c934c6816dc70f147a842c2204df904bd8eb051d7a3235f5799",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/1@ab48e3a7c1e9009dcede0e790adece57b3ca80ba7a583070175589b5d49764b6",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/2@7becc1ceb35bcee0010779abb3a2b4358b7e8e0c2fca3794d7fe190904c16f30",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/3@39f310c1dbd7d7df56c5f52463035f452fd3f1c3137d9c2d0b50f098c1906430",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/4@430000084242c04e94e71714243a5bf960a890b79cfa8671fd8b2ca8beeae554",
+    "#/features/feature-ea45ba6a703576df9a7acbf5@f9c8d5de7e1e2008b612ac122e85e6bc17df9923eef22b2bc67c43574bca9a9d",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5@f63f6f89238a425a5f315bfef410da14cb323d0b0877d549a24cbd50910a1c17",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/trigger@39b98ec59d9f7c94d54933f92a7ec7505c678f842f6bd635d351ade093b0ec01",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/0@c3fc8eefce3ac15dc313f78e45f10d04c3105841b924f66b56c9d99beaf153ff",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/1@8967a4a3049a585c356224f6194f10b3f8190119c065abbfe73be05e74b5c200",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/2@74fda68d2f7a2f40c3be68830513b8a9b44f1289bbe15067e6706584d9f8782e",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/3@149666cfc53c53efe8419369053d83b8a4434a2110cb6e9f04dde372c45dbbee",
+    "#/features/feature-ebfabef6c7e5ede15d5f44d8@83e4162af442c0718a78350da9f356ac0262c5734fe2333308d615d66a9b7d59",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8@94c72759a4e99ff01b40cbc91579076572fa1a2f75a5e74ec20e292cad601adf",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8/trigger@56dbd6ca6e7f6a197fe445fe705aad9e49673bc25edcb1826c081ccf8f704809",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8/effects/0@d5b3fd6b6775f04610660218305419c78c19e129014a4bc4a26414f1a0e32004",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8/effects/1@35d1f3b8f35618d24d9e84b322e688bc2854de8b07f363b8a4ecdfd4eb9f0446",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8/effects/2@3267e49589ef10aa3fb392871f0d9d692ab2f902b29fc76e4310119037fcbce4",
+    "#/activities/activity-ebfabef6c7e5ede15d5f44d8/effects/3@cef7d58ff2c7a3feb53207df70dcda4c3af909c2f7d0b7077e0904e49756df37",
+    "#/features/feature-fbd17131ef99f16afd3238d3@80ff904013fdb8228fd033b4f8192e30d7e3838f8fd2c64e5bb9a8e6aa894bf9",
+    "#/activities/activity-fbd17131ef99f16afd3238d3@7360ce3a242f8c5f0a1652dc25f7a4d52644f2a666d02ab7494eac117cfd5911",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/trigger@ee4f9e9b1bf6401cf5affba1e31d2548c5d263b94ca650bfb868d91170546755",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/0@70441240e3eccdec8c24cc26ebc160a3b58859d1e511dc995c7df950f1eb6460",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/1@50e70d45baac138f79c0ed07bec07c42a8ee297e79b1e63b58e54f5abadcf662",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/2@4226eb0bafdffb8fc79310a11b44f099c663330db7b7ca25df9021bbd9614f5b",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/3@232ecceb6abb7d3e95f0e9e004a07c09cf2fded74c35079cfe0dc94f1dc850b8",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/4@b8d51c18e32a0e2e8315dca110e2b089e900dca5e026e95c3db5d2ff446aa999",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/5@da4b9db327539ecc10d9315e872624609947cb875eadc13fc101b5d153a4ab57",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/6@b7148eb5962190df651b98a700f2d94b9fb69a181921d469aaa3ad2c295775a2",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/inputs/0@f9bd8e469bf68b8669a2b21ee912259ff314572704b469f833bef4e0a4a30cae",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/outcomes/0@2ff2328df803dba576292fe97f9e09703399d2cd082bb448264b064dfb210fd2",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/outcomes/1@113a2b386bdef7479362bed59b9eb5648b8d5f5919760de5c06a7cc5b67c97e3",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/0@f854bf76960ecf180860a8dd3510f785a6b61b56d3e929e0bc7ec520069c05dd",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/1@38920e909c17a762d498729d56de129b2b0b8ecac852f679b43b959871e0ab67",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/2@0e740e8d960e456dfe960b0500fda4f1f5860842eafbc1eba120f2937e7db074",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/3@fd0a7931aa119246019e388533b417b7f32da9680d6b6bded020f5ebafcb527a",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/4@763e87343c29ee95cac1b9e100d0206f8225d509019590f6a5fc0e7717059b31",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/5@1cf49ff25b14343cfac676747380d86f46b7076b16c59a21627340c7d6988e77",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/0@83e1e3b61dd2732f711f2235aad8092785ca1282e7c91890a02fdb218ceb5bb8",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/1@0ef5ef10d22010c5092e0fb43f8d417dce7b73b929dc14a290ae488c503ae72a",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/2@c8d1caee2f192b6d13fe4007d553db9212f7523c7bb78d46d2ab1c472f202c47",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/3@e4f47a8546bb3ea022f45b55b32a21fdefe1109de6f1ab2211c097618068fd05"
+  ],
+  "priorIds": [],
+  "phase": "source",
+  "requestHash": "888bf886c714560c457da23fbcac148c91f77dbd99d201f0ca4ba15aa92e67b9",
+  "outputHash": "def5ed7f1e52c08fa30e4f4c083e816e3f3e49a1a1cea752b7ea11474e69199e",
+  "output": {
+    "journeys": [
+      {
+        "title": "Create a catalog item and return to the catalog index",
+        "goal": {
+          "text": "Move from the catalog list to creating a CatalogItem, submit the CatalogItem form, and observe completion when the server redirects to the Index action; if validation fails, the submitted CatalogItem is shown again with repopulated CatalogBrandId and CatalogTypeId select lists instead of reaching the index.",
+          "refs": [
+            "#/components/pages/Catalog/interactions/0",
+            "#/components/pages/Create/interactions/4",
+            "#/routes/api/endpoints/1/responses/200",
+            "#/routes/api/endpoints/1/responses/302"
+          ]
+        },
+        "actor": null,
+        "capabilityIds": [
+          "inferred-capability-ea2beb8496d420e38f91",
+          "inferred-capability-dfbe12cf1752760495a3"
+        ],
+        "transitions": [
+          {
+            "text": "After navigating to the Catalog controller's Index route, a user can potentially continue to the Create action for CatalogItem creation, but the supplied facts do not directly observe this page-to-page handoff.",
+            "refs": [
+              "#/components/pages/Layout/interactions/0",
+              "#/components/pages/Catalog/interactions/0"
+            ],
+            "from": "activity-ebfabef6c7e5ede15d5f44d8",
+            "to": "activity-179ceae5d93c0baf6bb6ae5b",
+            "kind": "association"
+          },
+          {
+            "text": "The create page is loaded, then the browser can submit the CatalogItem form values and anti-forgery token for server-side processing.",
+            "refs": [
+              "#/components/pages/Catalog/interactions/0/steps/2",
+              "#/components/pages/Create/interactions/4"
+            ],
+            "from": "activity-179ceae5d93c0baf6bb6ae5b",
+            "to": "activity-8d6cf5207fb9c061c10c386f",
+            "kind": "sequence"
+          },
+          {
+            "text": "Browser form submission hands the CatalogItem payload to the POST handler, where anti-forgery and model-state checks govern whether creation proceeds.",
+            "refs": [
+              "#/components/pages/Create/interactions/4/steps/3",
+              "#/routes/api/endpoints/1",
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/1",
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/3"
+            ],
+            "from": "activity-8d6cf5207fb9c061c10c386f",
+            "to": "activity-fbd17131ef99f16afd3238d3",
+            "kind": "handoff"
+          },
+          {
+            "text": "On the observed success path, the server delegates CatalogItem creation and redirects to the Index action, making return to the catalog index the observable completion condition.",
+            "refs": [
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sideEffects/1",
+              "#/routes/api/endpoints/1/responses/302",
+              "#/components/pages/Layout/interactions/0"
+            ],
+            "from": "activity-fbd17131ef99f16afd3238d3",
+            "to": "activity-ebfabef6c7e5ede15d5f44d8",
+            "kind": "state"
+          },
+          {
+            "text": "If model state is invalid, the submitted CatalogItem is returned with repopulated CatalogBrandId and CatalogTypeId select lists instead of reaching the index, so creation is not yet completed.",
+            "refs": [
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/errorCases/0",
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sideEffects/2",
+              "#/routes/api/endpoints/1/responses/200"
+            ],
+            "from": "activity-fbd17131ef99f16afd3238d3",
+            "to": "activity-179ceae5d93c0baf6bb6ae5b",
+            "kind": "recovery"
+          },
+          {
+            "text": "From the create page, the user may cancel and navigate back to the Index action without submitting the CatalogItem form.",
+            "refs": [
+              "#/components/pages/Catalog/interactions/0",
+              "#/components/pages/Create/interactions/3"
+            ],
+            "from": "activity-179ceae5d93c0baf6bb6ae5b",
+            "to": "activity-e10c28d860a9107d6b835df1",
+            "kind": "association"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity shows the catalog list page itself rendering the Create New entry point before a1 begins?",
+            "refs": [
+              "#/components/pages/Catalog/interactions/0",
+              "#/components/pages/Layout/interactions/0"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Review a catalog item, edit it, and observe either the saved redirect or the returned edit state",
+        "goal": {
+          "text": "Navigate from a selected catalog item in the list to its edit interface, review and change CatalogItem values, submit the edited CatalogItem, and observe completion either when the server redirects to the Index action after updating the catalog item or when the edit view is returned with the submitted CatalogItem and repopulated select lists if validation fails.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/0",
+            "#/components/pages/Edit/interactions/0",
+            "#/components/pages/Edit/interactions/6",
+            "#/routes/api/endpoints/2/responses/200",
+            "#/routes/api/endpoints/2/responses/302"
+          ]
+        },
+        "actor": null,
+        "capabilityIds": [
+          "inferred-capability-6b0c4145d0c45c612da2",
+          "inferred-capability-d9c7d839212b8d8d229a",
+          "inferred-capability-dfbe12cf1752760495a3"
+        ],
+        "transitions": [
+          {
+            "text": "After navigating to the selected CatalogItem details view, the user can continue to the edit page for that same CatalogItem via the Edit link.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Details/interactions/0",
+              "#/components/pages/Details/interactions/0/steps/1"
+            ],
+            "from": "activity-c154f46f2304d36b8362a2dc",
+            "to": "activity-6cadf228e58d4f4fd22f037a",
+            "kind": "sequence"
+          },
+          {
+            "text": "Navigation to the edit page leads to the edit interface being rendered with the CatalogItem model, PictureUri image, and CatalogBrandId/CatalogTypeId select-list data.",
+            "refs": [
+              "#/components/pages/Details/interactions/0",
+              "#/components/pages/Details/interactions/0/steps/2",
+              "#/components/pages/Edit/interactions/0",
+              "#/components/pages/Edit/interactions/0/steps/1",
+              "#/components/pages/Edit/interactions/0/steps/3"
+            ],
+            "from": "activity-6cadf228e58d4f4fd22f037a",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "sequence"
+          },
+          {
+            "text": "Once the populated edit interface is visible, the user can submit edited CatalogItem values, hidden id, readonly PictureFileName, selected values, and anti-forgery token.",
+            "refs": [
+              "#/components/pages/Edit/interactions/0",
+              "#/components/pages/Edit/interactions/6",
+              "#/components/pages/Edit/interactions/6/steps/1",
+              "#/components/pages/Edit/interactions/6/steps/2"
+            ],
+            "from": "activity-8dc5f116d892a882993c7d12",
+            "to": "activity-d61701731d7d76c5f9344d8c",
+            "kind": "sequence"
+          },
+          {
+            "text": "The browser's edit form submission hands the reconstructed CatalogItem payload to the POST edit handler for validation and possible persistence.",
+            "refs": [
+              "#/components/pages/Edit/interactions/6/steps/2",
+              "#/routes/api/endpoints/2",
+              "#/routes/api/endpoints/2/requestBody"
+            ],
+            "from": "activity-d61701731d7d76c5f9344d8c",
+            "to": "activity-a0c49618fb7d69e9f9b9ad60",
+            "kind": "handoff"
+          },
+          {
+            "text": "If validation succeeds, the server updates the CatalogItem through the service and redirects to the Index action, making the catalog index the observable saved-state destination.",
+            "refs": [
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sideEffects/1",
+              "#/routes/api/endpoints/2/responses/302",
+              "#/components/pages/Layout/interactions/0"
+            ],
+            "from": "activity-a0c49618fb7d69e9f9b9ad60",
+            "to": "activity-ebfabef6c7e5ede15d5f44d8",
+            "kind": "state"
+          },
+          {
+            "text": "If ModelState.IsValid is false, the edit view is returned with the submitted CatalogItem and repopulated CatalogBrandId and CatalogTypeId select lists, so the user observes the unsaved edit state rather than the index.",
+            "refs": [
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/errorCases/0",
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sideEffects/2",
+              "#/routes/api/endpoints/2/responses/200"
+            ],
+            "from": "activity-a0c49618fb7d69e9f9b9ad60",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "recovery"
+          },
+          {
+            "text": "From the edit interface, the user may cancel and navigate to the Index action instead of submitting changes.",
+            "refs": [
+              "#/components/pages/Edit/interactions/0",
+              "#/components/pages/Edit/interactions/5"
+            ],
+            "from": "activity-8dc5f116d892a882993c7d12",
+            "to": "activity-5754f7e853c344b1b6e02689",
+            "kind": "association"
+          },
+          {
+            "text": "From the details view, the user may return to the catalog index via Back to List instead of continuing to edit.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Details/interactions/1"
+            ],
+            "from": "activity-c154f46f2304d36b8362a2dc",
+            "to": "activity-48ba8ecc0686fc3f78c2d600",
+            "kind": "association"
+          },
+          {
+            "text": "The supplied facts also support reaching the same edit interface directly from a CatalogItem row in the list, but this is an alternative entry path rather than an observed continuation from details.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/0",
+              "#/components/pages/Edit/interactions/0"
+            ],
+            "from": "activity-7ddb5255ffa1d4f3de5a7793",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "association"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity shows the details view rendering the CatalogItem fields being inspected before the Edit link is chosen?",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Details/interactions/0"
+            ]
+          },
+          {
+            "text": "Which supplied activity explicitly shows the catalog index/list page from which the row-level Details or Edit links are chosen?",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/0",
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Layout/interactions/0"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Open delete confirmation for a catalog item and either submit deletion handling or cancel back to the index",
+        "goal": {
+          "text": "Navigate from the catalog list to a delete confirmation flow for a selected catalog item, then either submit the delete confirmation form for server-side handling or cancel back to the Index action.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/2",
+            "#/components/pages/Delete/interactions/1",
+            "#/components/pages/Delete/interactions/0"
+          ]
+        },
+        "actor": null,
+        "capabilityIds": [
+          "inferred-capability-0b65ed6d1d7b9cebbf93",
+          "inferred-capability-dfbe12cf1752760495a3"
+        ],
+        "transitions": [
+          {
+            "text": "After reaching the Catalog controller's Index route, a user can potentially choose Delete for a selected CatalogItem row, but the supplied facts do not directly observe the list page rendering that row action.",
+            "refs": [
+              "#/components/pages/Layout/interactions/0",
+              "#/components/pages/CatalogTable/interactions/2"
+            ],
+            "from": "activity-ebfabef6c7e5ede15d5f44d8",
+            "to": "activity-ea45ba6a703576df9a7acbf5",
+            "kind": "association"
+          },
+          {
+            "text": "Navigation to the selected CatalogItem delete flow leads to a confirmation page where the delete form can be submitted to the current MVC route/action.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/2",
+              "#/components/pages/CatalogTable/interactions/2/steps/2",
+              "#/components/pages/Delete/interactions/1",
+              "#/components/pages/Delete/interactions/1/steps/2"
+            ],
+            "from": "activity-ea45ba6a703576df9a7acbf5",
+            "to": "activity-e1842791348a6a16c8a4631e",
+            "kind": "sequence"
+          },
+          {
+            "text": "From the delete confirmation page, the user may cancel and navigate back to the Index action without submitting the delete form.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/2",
+              "#/components/pages/Delete/interactions/0",
+              "#/components/pages/Delete/interactions/0/steps/2"
+            ],
+            "from": "activity-ea45ba6a703576df9a7acbf5",
+            "to": "activity-b40a4948345aa7d81190cb4f",
+            "kind": "association"
+          },
+          {
+            "text": "Server-side delete handling is expected outside the view, but the supplied facts do not include the resulting MVC delete outcome or whether completion returns to the catalog index.",
+            "refs": [
+              "#/components/pages/Delete/interactions/1",
+              "#/components/pages/Delete/interactions/1/steps/3",
+              "#/components/pages/Layout/interactions/0"
+            ],
+            "from": "activity-e1842791348a6a16c8a4631e",
+            "to": "activity-ebfabef6c7e5ede15d5f44d8",
+            "kind": "association"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity captures the server-side MVC delete result after the delete confirmation form submission from a16?",
+            "refs": [
+              "#/components/pages/Delete/interactions/1",
+              "#/components/pages/Delete/interactions/1/steps/3"
+            ]
+          },
+          {
+            "text": "Does successful MVC deletion redirect to the catalog index, return another view, or expose validation/failure states? No supplied activity shows that outcome.",
+            "refs": [
+              "#/components/pages/Delete/interactions/1",
+              "#/components/pages/Delete/interactions/0",
+              "#/components/pages/Layout/interactions/0"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Inspect a catalog item's picture while reviewing or editing that item",
+        "goal": {
+          "text": "Inspect the picture content for a CatalogItem by reaching an item review or edit interface that references the item's PictureUri, then requesting the binary image resource resolved from that CatalogItem's PictureFileName.",
+          "refs": [
+            "#/components/pages/Edit/interactions/0",
+            "#/components/pages/Edit/interactions/0/steps/1",
+            "#/project/keyWorkflows/2",
+            "#/routes/api/endpoints/3",
+            "#/routes/api/endpoints/3/responses/200"
+          ]
+        },
+        "actor": null,
+        "capabilityIds": [
+          "capability-d6f328a2b9c4c1735207ab85",
+          "inferred-capability-6b0c4145d0c45c612da2",
+          "inferred-capability-d9c7d839212b8d8d229a"
+        ],
+        "transitions": [
+          {
+            "text": "A user reviewing a selected CatalogItem's details may continue toward editing that same CatalogItem, where the supplied facts explicitly show PictureUri rendering; the details page itself is an inspection context but its picture rendering is not supplied here.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Details/interactions/0",
+              "#/components/pages/Details/interactions/0/steps/1",
+              "#/components/pages/Edit/interactions/0"
+            ],
+            "from": "activity-c154f46f2304d36b8362a2dc",
+            "to": "activity-6cadf228e58d4f4fd22f037a",
+            "kind": "association"
+          },
+          {
+            "text": "Opening the edit page results in an edit interface that renders an image from Model.PictureUri for the CatalogItem being changed.",
+            "refs": [
+              "#/components/pages/Details/interactions/0",
+              "#/components/pages/Edit/interactions/0",
+              "#/components/pages/Edit/interactions/0/steps/1"
+            ],
+            "from": "activity-6cadf228e58d4f4fd22f037a",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "sequence"
+          },
+          {
+            "text": "The rendered PictureUri can lead the browser to request the picture endpoint, which resolves the CatalogItem by id and returns binary file content from the ~/Pics directory using item.PictureFileName.",
+            "refs": [
+              "#/components/pages/Edit/interactions/0/steps/1",
+              "#/routes/api/endpoints/3",
+              "#/modules/controllers~1piccontroller/functions/eShopLegacyMVC.Controllers.PicController.Index/externalCalls/0",
+              "#/routes/api/endpoints/3/responses/200"
+            ],
+            "from": "activity-8dc5f116d892a882993c7d12",
+            "to": "activity-a7d9a5f8a967bcb5124bd675",
+            "kind": "handoff"
+          },
+          {
+            "text": "When the picture request succeeds, the observable completion condition is that binary image content for the CatalogItem is returned for display within the already rendered edit interface.",
+            "refs": [
+              "#/routes/api/endpoints/3/responses/200",
+              "#/components/pages/Edit/interactions/0",
+              "#/components/pages/Edit/interactions/0/steps/1"
+            ],
+            "from": "activity-a7d9a5f8a967bcb5124bd675",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "state"
+          },
+          {
+            "text": "If the picture request uses a non-positive catalogItemId or the CatalogItem cannot be found, the endpoint returns HTTP 400 or 404, so the image content is not obtained for the interface.",
+            "refs": [
+              "#/routes/api/endpoints/3/responses/400",
+              "#/routes/api/endpoints/3/responses/404",
+              "#/components/pages/Edit/interactions/0"
+            ],
+            "from": "activity-a7d9a5f8a967bcb5124bd675",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "recovery"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity shows the exact PictureUri request being initiated from the browser after the edit page renders the image element?",
+            "refs": [
+              "#/components/pages/Edit/interactions/0/steps/1",
+              "#/routes/api/endpoints/3"
+            ]
+          },
+          {
+            "text": "Is the same picture endpoint also used from the details page or catalog list thumbnails? The supplied facts only explicitly show PictureUri rendering in the edit interface.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/Edit/interactions/0",
+              "#/routes/api/endpoints/3"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

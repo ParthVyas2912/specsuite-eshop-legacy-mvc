@@ -1,0 +1,7 @@
+{
+  "certificatePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/certificates/73f2cf29-e43f-4768-b9ab-db168722d7ec.json",
+  "packageRoot": "/data/specsuite/eshop-legacy-mvc-run/delivery/packages/73f2cf29-e43f-4768-b9ab-db168722d7ec",
+  "packageHash": "b81646ad08460803af04dd80a003e07ef25768e18b274ed30340bc75b2e36fa9",
+  "applicationHash": "719d947e70f4d22cb81880de18100763891041a6510f2da2542fcca8b8eb577a",
+  "goalMet": false
+}

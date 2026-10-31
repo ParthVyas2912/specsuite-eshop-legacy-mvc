@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "authority": "completion-declaration-not-application-proof",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
+  "targetHash": "e46ee7cdb5680bfb52a72d18d243ed49eb2eb5c6fdb0ecfb862bc024c225888d",
+  "goal": "working",
+  "policyPins": {
+    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761-verificationProfile.json": "388768c079d03f8d72e798642a85ad5c1376d7d4af6730821030f51e49e4b761",
+    "/data/specsuite/eshop-legacy-mvc-run/smith-ws/frozen-inputs/policies/0d51ba89b362805ddccf1109a5fe4b443d916331c38570dde2ec4dd71f91e02c-generationProfile.json": "0d51ba89b362805ddccf1109a5fe4b443d916331c38570dde2ec4dd71f91e02c"
+  },
+  "sourceReferenceHash": null,
+  "stagnationPolicy": "review",
+  "milestones": [],
+  "sourceReplicates": 2,
+  "testReplicates": 2,
+  "requirements": [
+    {
+      "id": "req-0bdb0d8c24d5ca25b886f404",
+      "kind": "invariant",
+      "title": "postconditions",
+      "specPath": "#/constraints/postconditions",
+      "contentHash": "6737a930fe57c8452c339d3e08d3c30edff0199892ba30421d3bd15073d021a0",
+      "dependencies": [
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ]
+    },
+    {
+      "id": "req-136299d3794e630bfd6ea8d7",
+      "kind": "workflow",
+      "title": "Catalog image delivery by resolving a catalog item and returning picture content from the site's image folder.",
+      "specPath": "#/project/keyWorkflows/2",
+      "contentHash": "972fc0b13193917a03f12a535e2e21b68e02ac1f886d7c822fdc1cbebfd62da1",
+      "dependencies": [
+        "req-84bf4dc8dcdbecff891c7546"
+      ]
+    },
+    {
+      "id": "req-2f1b83edce0cab5f38185c6f",
+      "kind": "api",
+      "title": "POST /",
+      "specPath": "#/routes/api/endpoints/1",
+      "contentHash": "78cb06dd616835ad01d105b51be55919406eb66c93251d226d1407a43c40af96",
+      "dependencies": [
+        "req-78a31f9f11dae81dff7ce131"
+      ]
+    },
+    {
+      "id": "req-365fdd71e56af32b239f575f",
+      "kind": "workflow",
+      "title": "Catalog item listing and maintenance through MVC actions backed by ICatalogService, including create, edit, view, and delete flows.",
+      "specPath": "#/project/keyWorkflows/0",
+      "contentHash": "4fca9b6f6670983d403adca1f7f8e4dcb3f985714f8ecb5751e2955f75c8541a",
+      "dependencies": [
+        "req-6d6fac0a3243119213426832",
+        "req-84bf4dc8dcdbecff891c7546"
+      ]
+    },
+    {
+      "id": "req-618d062a78776e490469d44a",
+      "kind": "data",
+      "title": "CatalogBrand",
+      "specPath": "#/models/CatalogBrand",
+      "contentHash": "0eb933005bfc045da4308fb54239dd0e1af939e8b6c67c901d47859bae879714",
+      "dependencies": []
+    },
+    {
+      "id": "req-6d6fac0a3243119213426832",
+      "kind": "api",
+      "title": "DELETE /",
+      "specPath": "#/routes/api/endpoints/4",
+      "contentHash": "07c22ec51c89c2d49b5cf89abbe46cc5b4752c6f453fa9cb6e5bf02568963a2b",
+      "dependencies": []
+    },
+    {
+      "id": "req-78a31f9f11dae81dff7ce131",
+      "kind": "data",
+      "title": "CatalogItem",
+      "specPath": "#/models/CatalogItem",
+      "contentHash": "de8da440d79b27a0de369e946c6b3bf8f799bc964485fb5240abcb696c499359",
+      "dependencies": [
+        "req-618d062a78776e490469d44a",
+        "req-f185e2769d59ac2e5980f89e"
+      ]
+    },
+    {
+      "id": "req-84bf4dc8dcdbecff891c7546",
+      "kind": "api",
+      "title": "GET /",
+      "specPath": "#/routes/api/endpoints/3",
+      "contentHash": "ed7561e9e604384820e0aa21b84ecdcb6defe37e6e9090419b6e486e34fec7e7",
+      "dependencies": []
+    },
+    {
+      "id": "req-8d8c7eb7bf662eeabb208d87",
+      "kind": "data",
+      "title": "BrandDTO",
+      "specPath": "#/models/BrandDTO",
+      "contentHash": "2cd1a8f1718e24452128a3d31e38b1c30bc586d058de53087479c4532908f4e9",
+      "dependencies": []
+    },
+    {
+      "id": "req-8fd2eced042610d464379185",
+      "kind": "invariant",
+      "title": "invariants",
+      "specPath": "#/constraints/invariants",
+      "contentHash": "2a07fd52809d081eeb14eb486d856bfb6309b1266f5ec9be4ed5286ef6ae7424",
+      "dependencies": [
+        "req-618d062a78776e490469d44a",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-f185e2769d59ac2e5980f89e"
+      ]
+    },
+    {
+      "id": "req-9ec1015bfcbe109261de58ed",
+      "kind": "api",
+      "title": "POST /",
+      "specPath": "#/routes/api/endpoints/2",
+      "contentHash": "5c48662bec4b6eb5d0e0f2d7059bdff53a5e1f0844d3dd4b24af696996eb39c5",
+      "dependencies": [
+        "req-78a31f9f11dae81dff7ce131"
+      ]
+    },
+    {
+      "id": "req-a6d4ac51fae89d759c4231b5",
+      "kind": "workflow",
+      "title": "Catalog brand access and export through API/Web API controllers, including brand retrieval and binary serialization of brand DTO data.",
+      "specPath": "#/project/keyWorkflows/1",
+      "contentHash": "ca0538876a138dd99a5754cfc160797b261b0f64444305f92ec637e1fdbdea2e",
+      "dependencies": [
+        "req-de783aa39ab0746cba749774"
+      ]
+    },
+    {
+      "id": "req-c21987b0ee71b89ef88757be",
+      "kind": "invariant",
+      "title": "preconditions",
+      "specPath": "#/constraints/preconditions",
+      "contentHash": "d30b8941295639a780e5453c5a82ea3041c6e7a63426a3ca6bfb882e2e667199",
+      "dependencies": [
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ]
+    },
+    {
+      "id": "req-de783aa39ab0746cba749774",
+      "kind": "api",
+      "title": "GET /api",
+      "specPath": "#/routes/api/endpoints/0",
+      "contentHash": "ec2a6d2042db0f95cac5c1ab7f4babacaf3ec98c341f821af27f7f98bd40836e",
+      "dependencies": []
+    },
+    {
+      "id": "req-f185e2769d59ac2e5980f89e",
+      "kind": "data",
+      "title": "CatalogType",
+      "specPath": "#/models/CatalogType",
+      "contentHash": "6184a175221ca3d3d84ee3f33ea67f4761e8e79cde123dbb375b61f2232557a9",
+      "dependencies": []
+    }
+  ],
+  "recordedCaseIds": [],
+  "requiredWorkflows": [],
+  "requiredJourneys": [],
+  "sourceRequests": {
+    "authorityHash": null,
+    "planHash": null,
+    "profiles": [],
+    "budgets": null
+  },
+  "hash": "7435ed4c0b8010874d54e035ec19cc226490230012c603d7d2822b65c1a803ec"
+}

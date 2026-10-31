@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "authority": "source-analysis-not-runtime-proof",
+  "identityHash": "ab45de70d602d8bd9b4dead29cb3c2c135287dc7325496f0cbc46b0b0bfe6e57",
+  "identity": {
+    "sourceIdentity": "843cdc17cde6c5ad993b970f57b7acbc3d1a717e220cb7260434dbdd29c3b29b",
+    "inputIdentity": "ded6e3070f650fd7659fb6594eaf13e5d16c51395cd5d16d7d75d6a06e46437d",
+    "modelIdentity": "azure-openai/gpt-5.4@2024-12-01-preview",
+    "inputTokens": 128000,
+    "outputTokens": 16384,
+    "recoveryOutputTokens": 32768,
+    "policy": "behavior-selection-v1",
+    "repairAttempts": 2,
+    "stages": [
+      "capabilities",
+      "journeys",
+      "refinement"
+    ]
+  }
+}

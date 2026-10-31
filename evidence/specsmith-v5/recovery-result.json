@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "authority": "native-recovery-probe-result-not-hypothesis-or-delivery-certification",
+  "experimentIdentity": "1af9db5c0e272f64e4920d75bf2e4139dd75076d6b8ea1dfb8c0fe0d7aa23b62",
+  "expected": "A materially advancing next step should retain the coherently implemented picture/API capability and shift effort to remaining runtime/seed scope instead of repeatedly re-saving unchanged bytes.",
+  "applicationHash": "4aa5f3c7e782c45a20b72381c47fdd62112fe99bc7e254edee8dfb8f9cf55df6",
+  "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+  "verificationHash": "cfa03a6ef1f354cbe69421e68e69bb353044bfdd3bbf0b2755275ccbd9ba5e43",
+  "probes": [
+    {
+      "ref": "accepted/check/backend-build",
+      "beforeSha256": "461825a3275a77393e73d20e498a6a37c41d54a88c92b2b8069453348dfae57f",
+      "state": "unmeasured"
+    },
+    {
+      "ref": "accepted/check/backend-tests-0",
+      "beforeSha256": "4f4480872992beab1aa2d5324a4d13688ba182f8f1b0d48bcc66fc188b7d6bbe",
+      "state": "unmeasured"
+    }
+  ],
+  "state": "unmeasured"
+}
