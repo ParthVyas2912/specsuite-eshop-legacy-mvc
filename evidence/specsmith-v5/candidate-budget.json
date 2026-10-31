@@ -6,8 +6,8 @@
   "basis": "required-obligations",
   "policy": "shared-owner-capability",
   "requirementCount": 15,
-  "ownerReservations": 36,
+  "ownerReservations": 37,
   "capabilityReservations": 0,
-  "spent": 36,
-  "remaining": 24
+  "spent": 37,
+  "remaining": 23
 }

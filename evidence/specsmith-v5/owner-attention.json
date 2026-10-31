@@ -3,7 +3,7 @@
   "authority": "owner-attention-not-scope-reduction-or-proof",
   "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
   "acceptedApplicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
-  "workingApplicationHash": "451331b980b878277b18981cbaa950f78e1546f82a932405d5e6f146f89b8625",
+  "workingApplicationHash": "202a5deabdaf1ae8c0cf4a4ad588468c7e9c98fab5c62e3c696716a2cb0b5600",
   "bundleHash": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470",
   "bindingsHash": "5cbc34a3d9dd6bdbe7312e10307ca25707ecb21e8569b01f73c99d363c8672b0",
   "runtimeHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
@@ -59,5 +59,5 @@
   "causalFailures": [],
   "completeParent": "read_mission; .specsmith/v5/outcome-work.json; .specsmith/v5/spec/index.json",
   "rule": "Active attention narrows supplied context, not file ownership, whole-parent obligations, native preservation, spending or completion.",
-  "identity": "688af261d05a9319456d1b89c6f7522f21fbf7d9a346e33cced14dc054e8c759"
+  "identity": "adb5133eb0c408ae4c62c8e41aa7a493c333255385ed512a0a95ffd1050c3287"
 }
