@@ -73,6 +73,7 @@ if [[ "$STAGES" == *forge* ]]; then
     --llm-provider azure-openai --llm-model "${SPECFORGE_LLM_MODEL:-gpt-5.4}" > "$WORK/logs/specforge.log" 2>&1
   RC=$?
   log "SpecForge analyze exit=$RC seconds=$(( $(date +%s) - START ))"
+  [ $RC -ne 0 ] && tail -n 80 "$WORK/logs/specforge.log"
   echo "{\"stage\":\"specforge\",\"exit\":$RC,\"seconds\":$(( $(date +%s) - START ))}" > "$WORK/logs/specforge-result.json.log"
   publish "SpecForge: specification of legacy/ (exit $RC)"
   if [ $RC -ne 0 ] && [ ! -f "$WORK/spec/spec.yaml" ]; then log "SpecForge failed without a spec"; kill $SNAP; exit 3; fi
