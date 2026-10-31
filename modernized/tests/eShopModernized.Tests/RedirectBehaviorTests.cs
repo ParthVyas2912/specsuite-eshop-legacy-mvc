@@ -4,17 +4,17 @@ using Xunit;
 
 namespace eShopModernized.Tests;
 
-public class RedirectBehaviorTests : IClassFixture<WebApplicationFactory<Program>>
+public class RedirectBehaviorTests : IClassFixture<CustomWebApplicationFactory>
 {
-    private readonly WebApplicationFactory<Program> _factory;
+    private readonly CustomWebApplicationFactory _factory;
 
-    public RedirectBehaviorTests(WebApplicationFactory<Program> factory)
+    public RedirectBehaviorTests(CustomWebApplicationFactory factory)
     {
         _factory = factory;
     }
 
     [Fact]
-    public async Task Create_Post_Redirects_To_Catalog_Index_Path()
+    public async Task Create_Post_Redirects_To_Catalog_Index_Path_And_Persists_Name_On_Index()
     {
         var client = _factory.CreateClient(new WebApplicationFactoryClientOptions { AllowAutoRedirect = false });
         var token = await CatalogFlowTestHelpers.GetRequestVerificationToken(client, "/Catalog/Create");
@@ -36,6 +36,28 @@ public class RedirectBehaviorTests : IClassFixture<WebApplicationFactory<Program
 
         Assert.Equal(HttpStatusCode.Redirect, response.StatusCode);
         Assert.Equal("/Catalog", response.Headers.Location?.OriginalString);
+
+        var afterCreateHtml = await client.GetStringAsync("/Catalog");
+        Assert.Contains("Redirect Check Item", afterCreateHtml);
+
+        var createdId = ExtractCatalogItemId(afterCreateHtml, "Redirect Check Item");
+        var detailsHtml = await client.GetStringAsync($"/Catalog/Details/{createdId}");
+        Assert.Contains($"/Catalog/Edit/{createdId}", detailsHtml);
+        Assert.Contains($"Name:", detailsHtml);
+        Assert.Contains("Blue Mug", detailsHtml);
+        Assert.DoesNotContain("Redirect Check Item", detailsHtml);
+    }
+
+    private static int ExtractCatalogItemId(string html, string itemName)
+    {
+        var escapedName = System.Text.RegularExpressions.Regex.Escape(itemName);
+        var match = System.Text.RegularExpressions.Regex.Match(
+            html,
+            $"/Catalog/Details/(?<id>\\d+)[\\s\\S]*?{escapedName}",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+        Assert.True(match.Success, $"Could not find catalog item id for {itemName}");
+        return int.Parse(match.Groups["id"].Value);
     }
 }
 
