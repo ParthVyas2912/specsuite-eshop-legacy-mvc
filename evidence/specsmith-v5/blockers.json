@@ -1,5 +1,46 @@
 {
   "version": 1,
   "authority": "operational-routing-not-completion",
-  "items": []
+  "items": [
+    {
+      "version": 1,
+      "id": "be06fef30847961870cfd72247d3cee5f663c9f557eb90e5728563428d137608",
+      "specHash": "714ff0e305291cd5ad154bdb064fc62f8cc0769560fe8ccbf9d6d13ec61e69ff",
+      "source": "owner-need",
+      "key": "5bd125bc9f21eb6a4efc72579c06f600561492bcfeed3c7b0273edb7d4a0402d",
+      "requirements": [],
+      "affectedRequirements": [
+        "req-0bdb0d8c24d5ca25b886f404",
+        "req-136299d3794e630bfd6ea8d7",
+        "req-2f1b83edce0cab5f38185c6f",
+        "req-365fdd71e56af32b239f575f",
+        "req-618d062a78776e490469d44a",
+        "req-6d6fac0a3243119213426832",
+        "req-78a31f9f11dae81dff7ce131",
+        "req-84bf4dc8dcdbecff891c7546",
+        "req-8d8c7eb7bf662eeabb208d87",
+        "req-8fd2eced042610d464379185",
+        "req-9ec1015bfcbe109261de58ed",
+        "req-a6d4ac51fae89d759c4231b5",
+        "req-c21987b0ee71b89ef88757be",
+        "req-de783aa39ab0746cba749774",
+        "req-f185e2769d59ac2e5980f89e"
+      ],
+      "detail": "Independent source-reference and later-unit qualification remain outstanding beyond the retained walking skeleton; current native evidence covers the selected unit tests and launch readiness only.",
+      "observed": {
+        "applicationHash": "e3a0f4646b21bf15b93b3534fa8469d7fa2253981af35d73af4dc4a8e41e7539",
+        "evidencePath": "/data/specsuite/eshop-legacy-mvc-run/out/.specsmith/v5/blocker-observations/984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb.json",
+        "evidenceHash": "984d993bc79413814fe66246bb48014ad0b29598f9c824e67b0872ab5f6957fb"
+      },
+      "status": "waiting",
+      "resolver": "operator",
+      "disposition": "request-input",
+      "holdsWork": false,
+      "reopen": {
+        "kind": "changed-inputs",
+        "identity": "02dc5355bf3acd48ad33905c17aea04493e76c09181ac625b4fd203002fc5470"
+      },
+      "attempts": []
+    }
+  ]
 }
