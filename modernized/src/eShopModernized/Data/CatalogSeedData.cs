@@ -53,7 +53,22 @@ public static class CatalogSeedData
         {
             var catalogItems = useCustomizationData
                 ? await GetCatalogItemsFromFileAsync(dbContext, contentRootPath, cancellationToken).ConfigureAwait(false)
-                : GetPreconfiguredCatalogItems();
+                : GetPreconfiguredCatalogItems()
+                    .Select(item => new CatalogItem
+                    {
+                        CatalogTypeId = item.CatalogTypeId,
+                        CatalogBrandId = item.CatalogBrandId,
+                        AvailableStock = item.AvailableStock,
+                        Description = item.Description,
+                        Name = item.Name,
+                        Price = item.Price,
+                        PictureFileName = item.PictureFileName,
+                        PictureUri = item.PictureUri,
+                        RestockThreshold = item.RestockThreshold,
+                        MaxStockThreshold = item.MaxStockThreshold,
+                        OnReorder = item.OnReorder,
+                    })
+                    .ToArray();
 
             dbContext.ChangeTracker.Clear();
 
@@ -62,10 +77,16 @@ public static class CatalogSeedData
                 item.Id = await idGenerator.GetNextIdAsync(dbContext, cancellationToken).ConfigureAwait(false);
                 item.CatalogBrand = null!;
                 item.CatalogType = null!;
-                dbContext.CatalogItems.Add(item);
-                await dbContext.SaveChangesAsync(cancellationToken).ConfigureAwait(false);
-                dbContext.ChangeTracker.Clear();
+                item.PictureUri = string.Empty;
+                await dbContext.Database.ExecuteSqlRawAsync(
+                    "INSERT INTO \"Catalog\" (\"Id\", \"AvailableStock\", \"CatalogBrandId\", \"CatalogTypeId\", \"Description\", \"MaxStockThreshold\", \"Name\", \"OnReorder\", \"PictureFileName\", \"Price\", \"RestockThreshold\") VALUES ({0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}, {9}, {10});",
+                    [item.Id, item.AvailableStock, item.CatalogBrandId, item.CatalogTypeId, item.Description, item.MaxStockThreshold, item.Name, item.OnReorder, item.PictureFileName, item.Price, item.RestockThreshold],
+                    cancellationToken)
+                    .ConfigureAwait(false);
             }
+
+            dbContext.ChangeTracker.Clear();
+
         }
 
         await MaterializeCatalogPicturesAsync(contentRootPath, useCustomizationData, cancellationToken).ConfigureAwait(false);
