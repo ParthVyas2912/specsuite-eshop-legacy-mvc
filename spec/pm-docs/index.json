@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-03T20:30:27.009Z",
+  "generator": {
+    "tool": "specforge-pm-docs",
+    "version": "0.1.0"
+  },
+  "apps": [
+    {
+      "id": "eShopLegacyMVC",
+      "name": "eShopLegacyMVC",
+      "archetype": "service",
+      "substrate_path": "eShopLegacyMVC/pm-report-data.json",
+      "report_path": "eShopLegacyMVC/Report_PM.md",
+      "partial": false,
+      "structural_only": false
+    }
+  ]
+}

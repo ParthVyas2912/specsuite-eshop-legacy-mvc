@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-03T20:30:27.009Z",
+  "generator": {
+    "tool": "specforge-pm-docs",
+    "version": "0.1.0"
+  },
+  "adapter": {
+    "id": "service",
+    "version": "1.0+46bf204",
+    "archetype": "service"
+  },
+  "pipeline": {
+    "file": "kg-projection/pm-docs-generation",
+    "content_hash": "ff4acd5ce4d4bf8425e0671f5cc7ebf0754764c38e0cb81fd7746154d3fad469"
+  },
+  "lexicon": {
+    "id": "service",
+    "version": "0",
+    "content_hash": "63f160cf5f44090bc0eea1b173dd1512cdb5d71fe2cb8ca4debcbfc7d86d52c4"
+  },
+  "model": {
+    "provider": "azure-openai",
+    "model": "gpt-4.1",
+    "temperature": 0
+  },
+  "app": {
+    "id": "eShopLegacyMVC",
+    "name": "eShopLegacyMVC",
+    "archetype": "service",
+    "source_context": {
+      "structural_only": false,
+      "reason": null,
+      "total_llm_calls": 136,
+      "overall_confidence": 0.98,
+      "semantic_coverage": 0.69,
+      "total_functions": 83,
+      "generic_function_descriptions": 0,
+      "generic_function_description_ratio": 0,
+      "evidence": []
+    },
+    "archetype_provenance": {
+      "source": "kg-projection-project-archetype",
+      "profile": "project-archetype",
+      "projection_template": "project-archetype.default.v0",
+      "result_path": "project-archetype/archetype-result.json",
+      "result_sha256": "111d6601a0351e0e022d58279b24c13a1e12854e7c541eb7de2c5563b5182918",
+      "legacy_archetype": "service",
+      "override_applied": false
+    },
+    "description": "The observed application is a legacy full-stack e-commerce catalog site built as an ASP.NET MVC 5 and Web API application on .NET Framework 4.7.2, with Entity Framework for persistence and Autofac for dependency injection. Its main runtime behavior centers on catalog item browsing and administration through MVC controllers, plus a small set of API-style endpoints for brand retrieval, a demo API response, and binary export of brand data. The core domain model consists of catalog items, brands, and types stored through a CatalogDBContext, with service-layer access abstracted behind ICatalogService and implemented either against the database or a mock in-memory source. MVC controllers orchestrate CRUD-style item flows, populate brand/type selections, and generate picture URIs, while a dedicated picture controller serves image bytes from a site folder based on catalog item data. Startup configuration in App_Start wires routes, bundles, filters, and Web API behavior, and an Autofac module assembles service, database, initializer, and ID-generation dependencies. The codebase also includes database initialization and seed-loading infrastructure that can populate catalog data from CSV/ZIP customization files or fallback preconfigured data, including extraction of item pictures. A small shared utilities assembly provides binary serialization helpers used by the web application's file-oriented API behavior, indicating some low-level transport or export support within the legacy system.",
+    "units": [
+      {
+        "id": "root",
+        "name": "root",
+        "unitKind": "endpoint",
+        "raw": {
+          "features": [
+            {
+              "id": "EP-DELETE",
+              "name": "DELETE /",
+              "intent": "delete record",
+              "functions": [
+                {
+                  "id": "FN-unresolved-HttpDelete",
+                  "section": "routes",
+                  "diff": "Handles `DELETE /`",
+                  "cc": 0
+                }
+              ],
+              "sourceSections": [
+                "routes"
+              ],
+              "personas": [
+                "API Consumer"
+              ]
+            },
+            {
+              "id": "EP-GET",
+              "name": "GET /",
+              "intent": "review available record",
+              "functions": [
+                {
+                  "id": "FN-Index",
+                  "section": "routes",
+                  "diff": "Handles `GET /`",
+                  "cc": 0
+                }
+              ],
+              "sourceSections": [
+                "routes"
+              ],
+              "personas": [
+                "API Consumer"
+              ]
+            },
+            {
+              "id": "EP-GET-api",
+              "name": "GET /api",
+              "intent": "review available api",
+              "functions": [
+                {
+                  "id": "FN-Index",
+                  "section": "routes",
+                  "diff": "Handles `GET /api`",
+                  "cc": 0
+                }
+              ],
+              "sourceSections": [
+                "routes"
+              ],
+              "personas": [
+                "API Consumer"
+              ]
+            },
+            {
+              "id": "EP-POST",
+              "name": "POST /",
+              "intent": "create or submit record",
+              "functions": [
+                {
+                  "id": "FN-Create__L60_1",
+                  "section": "routes",
+                  "diff": "Handles `POST /`",
+                  "cc": 0
+                }
+              ],
+              "sourceSections": [
+                "routes"
+              ],
+              "personas": [
+                "API Consumer"
+              ]
+            },
+            {
+              "id": "EP-POST",
+              "name": "POST /",
+              "intent": "create or submit record",
+              "functions": [
+                {
+                  "id": "FN-Edit__L98_1",
+                  "section": "routes",
+                  "diff": "Handles `POST /`",
+                  "cc": 0
+                }
+              ],
+              "sourceSections": [
+                "routes"
+              ],
+              "personas": [
+                "API Consumer"
+              ]
+            }
+          ],
+          "stories": [
+            {
+              "featureId": "EP-DELETE",
+              "featureName": "DELETE /",
+              "persona": "API Consumer",
+              "action": "delete record",
+              "outcome": "the request completes and the expected data or status is returned",
+              "acceptanceCriteria": []
+            },
+            {
+              "featureId": "EP-GET",
+              "featureName": "GET /",
+              "persona": "API Consumer",
+              "action": "review available record",
+              "outcome": "the request completes and the expected data or status is returned",
+              "acceptanceCriteria": []
+            },
+            {
+              "featureId": "EP-GET-api",
+              "featureName": "GET /api",
+              "persona": "API Consumer",
+              "action": "review available api",
+              "outcome": "the request completes and the expected data or status is returned",
+              "acceptanceCriteria": []
+            },
+            {
+              "featureId": "EP-POST",
+              "featureName": "POST /",
+              "persona": "API Consumer",
+              "action": "create or submit record",
+              "outcome": "the request completes and the expected data or status is returned",
+              "acceptanceCriteria": []
+            },
+            {
+              "featureId": "EP-POST",
+              "featureName": "POST /",
+              "persona": "API Consumer",
+              "action": "create or submit record",
+              "outcome": "the request completes and the expected data or status is returned",
+              "acceptanceCriteria": []
+            }
+          ],
+          "requirements": [],
+          "reqDomains": [],
+          "roles": [
+            {
+              "roleId": "API-Consumer",
+              "roleName": "API Consumer"
+            }
+          ],
+          "unitStory": "Endpoint group root (5 endpoints)."
+        },
+        "degradationEvents": [],
+        "step_outputs": {},
+        "carry_final": {
+          "keyFindings": [
+            "This is a single root endpoint group serving the API Consumer persona with create, read, and delete capabilities for records.",
+            "Endpoint behavior is primarily data-centric with no cross-unit relationships identified."
+          ],
+          "sectionSummaries": {
+            "EP-DELETE": "Enables API Consumers to delete a record at the root endpoint.",
+            "EP-GET": "Allows API Consumers to review available records at the root endpoint.",
+            "EP-GET-api": "Provides API Consumers with the ability to review available APIs.",
+            "EP-POST": "Supports API Consumers in creating or submitting records at the root endpoint."
+          },
+          "requirementIds": []
+        },
+        "status": "ok",
+        "rollup_summary": ""
+      }
+    ],
+    "crossUnitGraph": {
+      "edges": [],
+      "bounded": true
+    },
+    "step_outputs": {},
+    "carry_final": {
+      "crossUnitEdgeCount": 0
+    },
+    "epics": [
+      {
+        "id": "E1",
+        "name": "Catalog Record Management",
+        "summary": "Handling CRUD operations for catalog items, including API behavior for record retrieval and export.",
+        "featureIds": [
+          "EP-DELETE",
+          "EP-GET",
+          "EP-GET-api",
+          "EP-POST"
+        ],
+        "phases": [
+          "create",
+          "process",
+          "review",
+          "close"
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "C1",
+        "name": "Catalog Record",
+        "definition": "A catalog record represents an individual item that can be managed through CRUD operations in the application.",
+        "featureIds": [
+          "EP-DELETE",
+          "EP-GET",
+          "EP-POST"
+        ],
+        "personas": [
+          "Administrator",
+          "Catalog Manager"
+        ],
+        "epicId": "E1"
+      },
+      {
+        "id": "C2",
+        "name": "API Catalog Record Retrieval",
+        "definition": "An API endpoint that enables the retrieval of catalog records programmatically.",
+        "featureIds": [
+          "EP-GET-api"
+        ],
+        "personas": [
+          "Developer",
+          "System Integrator"
+        ],
+        "epicId": "E1"
+      },
+      {
+        "id": "C3",
+        "name": "Catalog Record CRUD Operations",
+        "definition": "CRUD operations allow users to create, read, update, and delete catalog records via various application endpoints.",
+        "featureIds": [
+          "EP-DELETE",
+          "EP-GET",
+          "EP-POST"
+        ],
+        "personas": [
+          "Administrator",
+          "Catalog Manager"
+        ],
+        "epicId": "E1"
+      }
+    ],
+    "personaEpicMatrix": [
+      {
+        "persona": "API Consumer",
+        "epicId": "E1",
+        "storyIds": [
+          "EP-DELETE",
+          "EP-GET",
+          "EP-GET-api",
+          "EP-POST",
+          "EP-POST"
+        ]
+      }
+    ],
+    "phaseMap": [
+      {
+        "featureId": "EP-DELETE",
+        "phase": "close",
+        "confidence": 1
+      },
+      {
+        "featureId": "EP-GET",
+        "phase": "review",
+        "confidence": 1
+      },
+      {
+        "featureId": "EP-GET-api",
+        "phase": "review",
+        "confidence": 1
+      },
+      {
+        "featureId": "EP-POST",
+        "phase": "create",
+        "confidence": 1
+      }
+    ],
+    "journeyGroups": [
+      {
+        "id": "JG1",
+        "epicId": "E1",
+        "phase": "create",
+        "persona": "API Consumer",
+        "title": "Submit new catalog records",
+        "action": "create or submit catalog records",
+        "outcome": "the user can submit a new catalog record and receive confirmation of its successful creation",
+        "acceptanceCriteria": [
+          "API accepts valid requests and creates the catalog record in the database.",
+          "API returns a success status and the created record details to the user."
+        ],
+        "coveredFeatureSummary": "Creation and submission of catalog records through the API",
+        "coveredFeatureIds": [
+          "EP-POST"
+        ],
+        "groupingAxis": "action_type",
+        "rationale": "These features involve the process of submitting new catalog records via API endpoints.",
+        "scenarioTitle": "Submitting a new catalog item via API",
+        "scenarioMoments": [
+          {
+            "moment": "User sends a submission request",
+            "systemAction": "The API receives the request with the catalog record details.",
+            "userVisibleOutcome": "The user receives a response indicating that the submission was received."
+          },
+          {
+            "moment": "System processes the record",
+            "systemAction": "The API validates and saves the record to the catalog database.",
+            "userVisibleOutcome": "The user receives a success notification, including the created record's details."
+          }
+        ]
+      },
+      {
+        "id": "JG2",
+        "epicId": "E1",
+        "phase": "review",
+        "persona": "API Consumer",
+        "title": "Review available catalog records",
+        "action": "review catalog records",
+        "outcome": "the user can retrieve and review existing catalog items or APIs for records",
+        "acceptanceCriteria": [
+          "API allows successful retrieval of existing records or endpoints.",
+          "Retrieved data includes expected details based on the user request."
+        ],
+        "coveredFeatureSummary": "Reviewing catalog record and API details through available GET endpoints",
+        "coveredFeatureIds": [
+          "EP-GET",
+          "EP-GET-api"
+        ],
+        "groupingAxis": "capability_family",
+        "rationale": "These features focus on retrieving existing data for user review through GET operations.",
+        "scenarioTitle": "Accessing and reviewing catalog records",
+        "scenarioMoments": [
+          {
+            "moment": "User sends a retrieval request",
+            "systemAction": "The API receives a request to fetch catalog record or endpoint details.",
+            "userVisibleOutcome": "The user sees a response with the requested catalog data or API information."
+          },
+          {
+            "moment": "System validates and processes the request",
+            "systemAction": "The API ensures the request is valid and retrieves data from the database.",
+            "userVisibleOutcome": "The user receives comprehensive details matching their query."
+          }
+        ]
+      },
+      {
+        "id": "JG3",
+        "epicId": "E1",
+        "phase": "close",
+        "persona": "API Consumer",
+        "title": "Delete catalog records",
+        "action": "delete catalog records",
+        "outcome": "the user can remove catalog records and confirm their deletion",
+        "acceptanceCriteria": [
+          "API successfully deletes the specified catalog record from the database.",
+          "API provides a confirmation response to the user indicating the record was deleted."
+        ],
+        "coveredFeatureSummary": "Deletion of catalog records through the API",
+        "coveredFeatureIds": [
+          "EP-DELETE"
+        ],
+        "groupingAxis": "action_type",
+        "rationale": "This feature involves closing or removing a catalog record through an API DELETE operation.",
+        "scenarioTitle": "Removing a catalog record",
+        "scenarioMoments": [
+          {
+            "moment": "User sends a deletion request",
+            "systemAction": "The API receives the request to delete a specific catalog record.",
+            "userVisibleOutcome": "The user sees a response acknowledging receipt of the request."
+          },
+          {
+            "moment": "System processes the deletion",
+            "systemAction": "The API deletes the specified record from the catalog database.",
+            "userVisibleOutcome": "The user receives a success response confirming the record was deleted."
+          }
+        ]
+      }
+    ],
+    "capabilityNarratives": [
+      {
+        "id": "CN1",
+        "epicId": "E1",
+        "phase": "create",
+        "title": "Create and submit new catalog records",
+        "narrative": "Enables submission of new catalog records through API endpoints, allowing users to easily add new items to the catalog.",
+        "ontologyAxis": "workflow_stage",
+        "representativeFeatures": [
+          "Submit a new catalog record",
+          "Receive confirmation of successful creation"
+        ],
+        "coveredFeatureIds": [
+          "EP-POST"
+        ]
+      },
+      {
+        "id": "CN2",
+        "epicId": "E1",
+        "phase": "review",
+        "title": "Review catalog records and API data",
+        "narrative": "Provides functionality to retrieve and review both catalog records and available API details, ensuring visibility into their content and structure.",
+        "ontologyAxis": "actor_intent",
+        "representativeFeatures": [
+          "Retrieve catalog items",
+          "Review API details for catalog records"
+        ],
+        "coveredFeatureIds": [
+          "EP-GET",
+          "EP-GET-api"
+        ]
+      },
+      {
+        "id": "CN3",
+        "epicId": "E1",
+        "phase": "close",
+        "title": "Delete catalog records",
+        "narrative": "Allows users to delete catalog records via API endpoints and confirm their successful removal, ensuring data management flexibility.",
+        "ontologyAxis": "workflow_stage",
+        "representativeFeatures": [
+          "Delete a catalog record",
+          "Confirm deletion of the record"
+        ],
+        "coveredFeatureIds": [
+          "EP-DELETE"
+        ]
+      }
+    ],
+    "ai_inventory": null,
+    "status": "ok",
+    "cancelled": false
+  }
+}
