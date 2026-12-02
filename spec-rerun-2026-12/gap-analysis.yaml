@@ -1,22 +1,22 @@
 specforge_gap_analysis: 1.0.0
 summary:
-  totalGaps: 72
+  totalGaps: 64
   bySeverity:
     critical: 0
     high: 2
-    medium: 68
+    medium: 60
     low: 2
   byCategory:
     unresolved-type: 1
     missing-algorithm: 1
     incomplete-data-model: 4
-    missing-error-handling: 51
-    missing-side-effects: 13
+    missing-error-handling: 46
+    missing-side-effects: 10
     missing-source-code: 2
-  overallFidelityScore: 30.8
-  remediationEstimate: ~6.2 hours
+  overallFidelityScore: 32
+  remediationEstimate: ~5.6 hours
 gaps:
-  - id: gap-66
+  - id: gap-58
     severity: high
     category: unresolved-type
     entity: components
@@ -25,7 +25,7 @@ gaps:
     impact: Reconstructed components will lack type safety. State shapes, prop contracts, and data flow cannot be validated.
     remediation: Ensure components have explicit TypeScript type annotations on useState<T>() generics and props interfaces.
     confidence: 0
-  - id: gap-49
+  - id: gap-41
     severity: high
     category: missing-algorithm
     entity: eShopLegacyMVC.Services.GetCatalogBrands
@@ -40,7 +40,7 @@ gaps:
     remediation: 'Add algorithm steps for "eShopLegacyMVC.Services.GetCatalogBrands": break down its logic into numbered
       steps describing what happens in sequence.'
     confidence: 0.99
-  - id: gap-67
+  - id: gap-59
     severity: medium
     category: incomplete-data-model
     entity: BrandDTO
@@ -50,7 +50,7 @@ gaps:
     impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
     remediation: Define relations for "BrandDTO" based on its foreign key fields.
     confidence: 0.5
-  - id: gap-68
+  - id: gap-60
     severity: medium
     category: incomplete-data-model
     entity: CatalogBrand
@@ -60,7 +60,7 @@ gaps:
     impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
     remediation: Define relations for "CatalogBrand" based on its foreign key fields.
     confidence: 0.5
-  - id: gap-69
+  - id: gap-61
     severity: medium
     category: incomplete-data-model
     entity: CatalogItem
@@ -70,7 +70,7 @@ gaps:
     impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
     remediation: Define relations for "CatalogItem" based on its foreign key fields.
     confidence: 0.5
-  - id: gap-70
+  - id: gap-62
     severity: medium
     category: incomplete-data-model
     entity: CatalogType
@@ -80,7 +80,7 @@ gaps:
     impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
     remediation: Define relations for "CatalogType" based on its foreign key fields.
     confidence: 0.5
-  - id: gap-61
+  - id: gap-53
     severity: medium
     category: missing-error-handling
     entity: MvcBuildViews
@@ -91,7 +91,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.6
-  - id: gap-63
+  - id: gap-55
     severity: medium
     category: missing-error-handling
     entity: POST /
@@ -101,7 +101,7 @@ gaps:
     impact: Reconstructed endpoint will not handle error cases properly.
     remediation: "Document all error responses for POST /: status codes, error codes, conditions that trigger them."
     confidence: 0.89
-  - id: gap-64
+  - id: gap-56
     severity: medium
     category: missing-error-handling
     entity: POST /
@@ -111,7 +111,7 @@ gaps:
     impact: Reconstructed endpoint will not handle error cases properly.
     remediation: "Document all error responses for POST /: status codes, error codes, conditions that trigger them."
     confidence: 0.89
-  - id: gap-65
+  - id: gap-57
     severity: medium
     category: missing-error-handling
     entity: POST /
@@ -205,7 +205,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.98
-  - id: gap-62
+  - id: gap-54
     severity: medium
     category: missing-error-handling
     entity: GET /api
@@ -589,90 +589,6 @@ gaps:
     confidence: 0.99
   - id: gap-39
     severity: medium
-    category: missing-error-handling
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock" has no error cases documented but
-      appears to handle user input or external calls.
-    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
-    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
-      are handled."
-    confidence: 0.99
-  - id: gap-40
-    severity: medium
-    category: missing-error-handling
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem" has no error cases documented but
-      appears to handle user input or external calls.
-    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
-    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
-      are handled."
-    confidence: 0.99
-  - id: gap-41
-    severity: medium
-    category: missing-side-effects
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" likely has side effects (based on its
-      name/context) but none were captured.
-    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
-    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" and add side effects: database
-      operations, network calls, file I/O, events emitted.'
-    confidence: 0.99
-  - id: gap-42
-    severity: medium
-    category: missing-error-handling
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" has no error cases documented but
-      appears to handle user input or external calls.
-    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
-    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
-      are handled."
-    confidence: 0.99
-  - id: gap-43
-    severity: medium
-    category: missing-side-effects
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" likely has side effects (based on
-      its name/context) but none were captured.
-    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
-    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" and add side effects: database
-      operations, network calls, file I/O, events emitted.'
-    confidence: 0.99
-  - id: gap-44
-    severity: medium
-    category: missing-error-handling
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" has no error cases documented but
-      appears to handle user input or external calls.
-    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
-    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
-      are handled."
-    confidence: 0.99
-  - id: gap-45
-    severity: medium
-    category: missing-error-handling
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem" has no error cases documented but
-      appears to handle user input or external calls.
-    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
-    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
-      are handled."
-    confidence: 0.99
-  - id: gap-47
-    severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.FindCatalogItem
     entityType: function
@@ -683,7 +599,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.FindCatalogItem" and add side effects: database operations, network calls,
       file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-48
+  - id: gap-40
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.FindCatalogItem
@@ -695,7 +611,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-50
+  - id: gap-42
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.GetCatalogBrands
@@ -707,7 +623,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.GetCatalogBrands" and add side effects: database operations, network
       calls, file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-51
+  - id: gap-43
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.GetCatalogBrands
@@ -719,7 +635,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-52
+  - id: gap-44
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.GetCatalogItemsPaginated
@@ -731,7 +647,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.GetCatalogItemsPaginated" and add side effects: database operations,
       network calls, file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-53
+  - id: gap-45
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.GetCatalogItemsPaginated
@@ -743,7 +659,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-54
+  - id: gap-46
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.GetCatalogTypes
@@ -755,7 +671,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.GetCatalogTypes" and add side effects: database operations, network calls,
       file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-55
+  - id: gap-47
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.GetCatalogTypes
@@ -767,7 +683,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-56
+  - id: gap-48
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.CreateCatalogItem
@@ -779,7 +695,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.CreateCatalogItem" and add side effects: database operations, network
       calls, file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-57
+  - id: gap-49
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.CreateCatalogItem
@@ -791,7 +707,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-58
+  - id: gap-50
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.UpdateCatalogItem
@@ -803,7 +719,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.UpdateCatalogItem" and add side effects: database operations, network
       calls, file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-59
+  - id: gap-51
     severity: medium
     category: missing-error-handling
     entity: eShopLegacyMVC.Services.UpdateCatalogItem
@@ -815,7 +731,7 @@ gaps:
     remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
       are handled."
     confidence: 0.99
-  - id: gap-60
+  - id: gap-52
     severity: medium
     category: missing-side-effects
     entity: eShopLegacyMVC.Services.RemoveCatalogItem
@@ -827,19 +743,7 @@ gaps:
     remediation: 'Review "eShopLegacyMVC.Services.RemoveCatalogItem" and add side effects: database operations, network
       calls, file I/O, events emitted.'
     confidence: 0.99
-  - id: gap-46
-    severity: medium
-    category: missing-side-effects
-    entity: eShopLegacyMVC.Services.CatalogServiceMock.Dispose
-    entityType: function
-    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
-    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.Dispose" likely has side effects (based on its
-      name/context) but none were captured.
-    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
-    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.Dispose" and add side effects: database operations,
-      network calls, file I/O, events emitted.'
-    confidence: 1
-  - id: gap-71
+  - id: gap-63
     severity: low
     category: missing-source-code
     entity: eShopLegacy.Utilities/Properties/AssemblyInfo.cs
@@ -851,7 +755,7 @@ gaps:
     remediation: Review "eShopLegacy.Utilities/Properties/AssemblyInfo.cs" to determine if it contains important logic that
       should be in the spec.
     confidence: 0.4
-  - id: gap-72
+  - id: gap-64
     severity: low
     category: missing-source-code
     entity: src/eShopLegacyMVC/Properties/AssemblyInfo.cs

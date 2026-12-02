@@ -1,4 +1,0 @@
-        public CatalogServiceMock()
-        {
-            catalogItems = new List<CatalogItem>(PreconfiguredData.GetPreconfiguredCatalogItems());
-        }

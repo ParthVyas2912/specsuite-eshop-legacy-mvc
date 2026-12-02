@@ -8,14 +8,14 @@
     "ui"
   ],
   "stats": {
-    "nodeCount": 210,
-    "edgeCount": 167,
-    "crossEstateEdgeCount": 43,
+    "nodeCount": 197,
+    "edgeCount": 131,
+    "crossEstateEdgeCount": 38,
     "byEstate": {
-      "app": 164,
+      "app": 152,
       "contracts": 4,
       "db": 8,
-      "requirements": 25,
+      "requirements": 24,
       "ui": 9
     }
   }

@@ -35,7 +35,6 @@
   "src/eShopLegacyMVC/Modules/ApplicationModule.cs": "3d0390276890342082541ad2fa05a77f31fec8f1d5437275e5c591ca2cda91b1",
   "src/eShopLegacyMVC/Properties/AssemblyInfo.cs": "c10af9331d7661a19f916fe80eef4923062c46b9176828f11cb589ea541aaea2",
   "src/eShopLegacyMVC/Services/CatalogService.cs": "7a6ba36e864746083012e82aaae6d060f44b584cfb5f34861c98482d15fc0887",
-  "src/eShopLegacyMVC/Services/CatalogServiceMock.cs": "a07382a70d1038c96ec2d6e5773df979087eb418829d2292a1efe8ae67b366a7",
   "src/eShopLegacyMVC/Services/ICatalogService.cs": "a4d13dd7eaa40cac7297f1be37998e51cbf728d54dc7d7a1c258bef8986d42f9",
   "src/eShopLegacyMVC/Setup/CatalogBrands.csv": "1cce16f7f46ded028c2ea8889fc538fa20eed78c7d86406f72315e0131683008",
   "src/eShopLegacyMVC/Setup/CatalogItems.csv": "24f1a044a03804db985c9080e881a263d00885a3b25d972a1d7f957e11831425",

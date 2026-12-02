@@ -1,4 +1,0 @@
-        public IEnumerable<CatalogType> GetCatalogTypes()
-        {
-            return PreconfiguredData.GetPreconfiguredCatalogTypes();
-        }

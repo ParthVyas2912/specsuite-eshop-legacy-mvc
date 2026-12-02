@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "inputHash": "7b7ad2544f9c3d32ea0d1b648ce1516f7f57a9be7ad6f4bb3d420a64a5707397",
+  "metadataHash": "dc2db7d233e8d0c10a87d9c4ae336b443c1f7824a94aa4248086a28e2c684c09",
+  "metadata": {
+    "analysisDate": "2026-12-02T21:33:49.072Z",
+    "analysisTime": "0.4s",
+    "totalLLMCalls": 9,
+    "totalTokensUsed": 28795,
+    "sourceAnalyzedAt": "2026-12-02T21:33:48.677Z"
+  }
+}

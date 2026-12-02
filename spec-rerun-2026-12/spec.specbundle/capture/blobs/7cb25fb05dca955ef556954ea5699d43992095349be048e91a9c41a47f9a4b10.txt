@@ -1,6 +1,0 @@
-        public void CreateCatalogItem(CatalogItem catalogItem)
-        {
-            var maxId = catalogItems.Max(i => i.Id);
-            catalogItem.Id = ++maxId;
-            catalogItems.Add(catalogItem);
-        }

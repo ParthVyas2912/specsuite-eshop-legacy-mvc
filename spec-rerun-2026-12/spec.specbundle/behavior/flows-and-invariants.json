@@ -2030,135 +2030,7 @@
         "specRef": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CreateCatalogItem"
       },
       {
-        "id": "c-427",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock_invariant",
-        "description": "catalogItems is assigned a new List<CatalogItem> during construction",
-        "expression": "catalogItems is assigned a new List<CatalogItem> during construction",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock"
-      },
-      {
-        "id": "c-436",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_invariant",
-        "description": "Returned page items are ordered by CatalogItem.Id ascending",
-        "expression": "\"Returned page items are ordered by CatalogItem.Id ascending\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated"
-      },
-      {
-        "id": "c-437",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_invariant",
-        "description": "Returned total count is items.Count after composition",
-        "expression": "\"Returned total count is items.Count after composition\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated"
-      },
-      {
-        "id": "c-438",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_invariant",
-        "description": "Page slice uses Skip(pageSize * pageIndex) then Take(pageSize)",
-        "expression": "\"Page slice uses Skip(pageSize * pageIndex) then Take(pageSize)\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated"
-      },
-      {
-        "id": "c-441",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem_invariant",
-        "description": "Returns at most one item",
-        "expression": "\"Returns at most one item\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem"
-      },
-      {
-        "id": "c-442",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem_invariant",
-        "description": "Matches on exact equality of x.Id and id",
-        "expression": "\"Matches on exact equality of x.Id and id\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem"
-      },
-      {
-        "id": "c-443",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem_invariant",
-        "description": "Uses current in-memory catalogItems contents",
-        "expression": "\"Uses current in-memory catalogItems contents\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem"
-      },
-      {
-        "id": "c-445",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes_invariant",
-        "description": "Result comes directly from PreconfiguredData.GetPreconfiguredCatalogTypes().",
-        "expression": "\"Result comes directly from PreconfiguredData.GetPreconfiguredCatalogTypes().\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes"
-      },
-      {
-        "id": "c-447",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands_invariant",
-        "description": "Method performs no local filtering or transformation.",
-        "expression": "\"Method performs no local filtering or transformation.\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands"
-      },
-      {
-        "id": "c-453",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_invariant",
-        "description": "new item Id is one greater than current maximum list Id",
-        "expression": "\"new item Id is one greater than current maximum list Id\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem"
-      },
-      {
-        "id": "c-459",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_invariant",
-        "description": "Only an item with matching Id is eligible for replacement.",
-        "expression": "\"Only an item with matching Id is eligible for replacement.\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem"
-      },
-      {
-        "id": "c-460",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_invariant",
-        "description": "If no item matches modifiedItem.Id, catalogItems remains unchanged.",
-        "expression": "\"If no item matches modifiedItem.Id, catalogItems remains unchanged.\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem"
-      },
-      {
-        "id": "c-464",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.Dispose_invariant",
-        "description": "No resource release is performed by this method.",
-        "expression": "\"No resource release is performed by this method.\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.Dispose"
-      },
-      {
-        "id": "c-474",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_invariant",
-        "description": "Returned list is the same List<CatalogItem> instance passed in",
-        "expression": "Returned list is the same List<CatalogItem> instance passed in",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems"
-      },
-      {
-        "id": "c-475",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_invariant",
-        "description": "Each processed item gets CatalogBrand from matching CatalogBrandId",
-        "expression": "\"Each processed item gets CatalogBrand from matching CatalogBrandId\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems"
-      },
-      {
-        "id": "c-476",
-        "type": "invariant",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_invariant",
-        "description": "Each processed item gets CatalogType from matching CatalogTypeId",
-        "expression": "\"Each processed item gets CatalogType from matching CatalogTypeId\"",
-        "specRef": "#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems"
-      },
-      {
-        "id": "c-477",
+        "id": "c-426",
         "type": "invariant",
         "name": "eShopLegacyMVC.Services.FindCatalogItem_invariant",
         "description": "ICatalogService implementations must provide FindCatalogItem(int id).",
@@ -2166,7 +2038,7 @@
         "specRef": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.FindCatalogItem"
       },
       {
-        "id": "c-478",
+        "id": "c-427",
         "type": "invariant",
         "name": "eShopLegacyMVC.Services.GetCatalogBrands_invariant",
         "description": "Method has no parameters.",
@@ -2174,7 +2046,7 @@
         "specRef": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogBrands"
       },
       {
-        "id": "c-479",
+        "id": "c-428",
         "type": "invariant",
         "name": "eShopLegacyMVC.Services.GetCatalogBrands_invariant",
         "description": "Method returns IEnumerable<CatalogBrand>.",
@@ -2182,7 +2054,7 @@
         "specRef": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogBrands"
       },
       {
-        "id": "c-480",
+        "id": "c-429",
         "type": "invariant",
         "name": "eShopLegacyMVC.Services.GetCatalogTypes_invariant",
         "description": "Method takes no parameters.",
@@ -2190,7 +2062,7 @@
         "specRef": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogTypes"
       },
       {
-        "id": "c-481",
+        "id": "c-430",
         "type": "invariant",
         "name": "eShopLegacyMVC.Services.GetCatalogTypes_invariant",
         "description": "Method contract returns IEnumerable<CatalogType>.",
@@ -2198,7 +2070,7 @@
         "specRef": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogTypes"
       },
       {
-        "id": "c-488",
+        "id": "c-437",
         "type": "invariant",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_invariant",
         "description": "ActualPage equals input pageIndex",
@@ -2206,7 +2078,7 @@
         "specRef": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
       },
       {
-        "id": "c-489",
+        "id": "c-438",
         "type": "invariant",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_invariant",
         "description": "ItemsPerPage equals input pageSize",
@@ -2214,7 +2086,7 @@
         "specRef": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
       },
       {
-        "id": "c-490",
+        "id": "c-439",
         "type": "invariant",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_invariant",
         "description": "TotalItems equals input count",
@@ -2222,7 +2094,7 @@
         "specRef": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
       },
       {
-        "id": "c-491",
+        "id": "c-440",
         "type": "invariant",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_invariant",
         "description": "Data equals input data",
@@ -2230,7 +2102,7 @@
         "specRef": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
       },
       {
-        "id": "c-492",
+        "id": "c-441",
         "type": "invariant",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_invariant",
         "description": "TotalPages equals (int)Math.Ceiling(((decimal)count / pageSize))",
@@ -2238,7 +2110,7 @@
         "specRef": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
       },
       {
-        "id": "c-493",
+        "id": "c-442",
         "type": "invariant",
         "name": "MvcBuildViews_invariant",
         "description": "Project property MvcBuildViews is set to false in this excerpt.",
@@ -3152,127 +3024,7 @@
         "specRef": "$ref: '#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem'"
       },
       {
-        "id": "c-428",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_pageSize_precond",
-        "description": "default 10",
-        "expression": "\"default 10\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-429",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_pageSize_precond",
-        "description": "used in Skip",
-        "expression": "\"used in Skip\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-430",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_pageSize_precond",
-        "description": "used in Take",
-        "expression": "\"used in Take\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
         "id": "c-431",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_pageIndex_precond",
-        "description": "default 0",
-        "expression": "\"default 0\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-432",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_pageIndex_precond",
-        "description": "used in Skip multiplier",
-        "expression": "\"used in Skip multiplier\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-448",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_catalogItem_precond",
-        "description": "must be non-null",
-        "expression": "\"must be non-null\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem'"
-      },
-      {
-        "id": "c-449",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_catalogItem_precond",
-        "description": "list must be non-empty",
-        "expression": "\"list must be non-empty\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem'"
-      },
-      {
-        "id": "c-454",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_modifiedItem_precond",
-        "description": "must have readable Id",
-        "expression": "\"must have readable Id\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem'"
-      },
-      {
-        "id": "c-455",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_modifiedItem_precond",
-        "description": "null not handled",
-        "expression": "\"null not handled\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem'"
-      },
-      {
-        "id": "c-461",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem_catalogItem_precond",
-        "description": "no checks shown",
-        "expression": "\"no checks shown\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem'"
-      },
-      {
-        "id": "c-462",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem_catalogItem_precond",
-        "description": "used directly in Remove",
-        "expression": "\"used directly in Remove\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem'"
-      },
-      {
-        "id": "c-465",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_items_precond",
-        "description": "non-null list expected",
-        "expression": "\"non-null list expected\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-466",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_items_precond",
-        "description": "elements non-null expected",
-        "expression": "\"elements non-null expected\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-467",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_items_precond",
-        "description": "brand id must match",
-        "expression": "\"brand id must match\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-468",
-        "type": "precondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_items_precond",
-        "description": "type id must match",
-        "expression": "\"type id must match\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-482",
         "type": "precondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_pageSize_precond",
         "description": "used as divisor",
@@ -3280,7 +3032,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-483",
+        "id": "c-432",
         "type": "precondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_count_precond",
         "description": "cast to decimal",
@@ -3288,7 +3040,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-484",
+        "id": "c-433",
         "type": "precondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_data_precond",
         "description": "TEntity is class",
@@ -3296,7 +3048,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-494",
+        "id": "c-443",
         "type": "precondition",
         "name": "GET__api_validation",
         "description": "This action accepts no route, query, or body parameters in the supplied code, so no endpoint-specific input validation is performed in this method.",
@@ -3304,7 +3056,7 @@
         "specRef": "#/routes/api/endpoints/0"
       },
       {
-        "id": "c-496",
+        "id": "c-445",
         "type": "precondition",
         "name": "POST___validation",
         "description": "An anti-forgery token is required by the ValidateAntiForgeryToken attribute.",
@@ -3312,7 +3064,7 @@
         "specRef": "#/routes/api/endpoints/1"
       },
       {
-        "id": "c-497",
+        "id": "c-446",
         "type": "precondition",
         "name": "POST___validation",
         "description": "The action parameter is an integer id.",
@@ -3320,7 +3072,7 @@
         "specRef": "#/routes/api/endpoints/1"
       },
       {
-        "id": "c-499",
+        "id": "c-448",
         "type": "precondition",
         "name": "POST___validation",
         "description": "An anti-forgery token is required by the ValidateAntiForgeryToken attribute.",
@@ -3328,7 +3080,7 @@
         "specRef": "#/routes/api/endpoints/2"
       },
       {
-        "id": "c-500",
+        "id": "c-449",
         "type": "precondition",
         "name": "POST___validation",
         "description": "The action parameter is an integer id.",
@@ -3336,7 +3088,7 @@
         "specRef": "#/routes/api/endpoints/2"
       },
       {
-        "id": "c-502",
+        "id": "c-451",
         "type": "precondition",
         "name": "POST___validation",
         "description": "An anti-forgery token is required by the ValidateAntiForgeryToken attribute.",
@@ -3344,7 +3096,7 @@
         "specRef": "#/routes/api/endpoints/3"
       },
       {
-        "id": "c-503",
+        "id": "c-452",
         "type": "precondition",
         "name": "POST___validation",
         "description": "The action parameter is an integer id.",
@@ -3352,7 +3104,7 @@
         "specRef": "#/routes/api/endpoints/3"
       },
       {
-        "id": "c-505",
+        "id": "c-454",
         "type": "precondition",
         "name": "GET__items__catalogItemId_pic_validation",
         "description": "Route matching requires catalogItemId to satisfy the route constraint {catalogItemId:int}; values outside that syntactic int path family are not handled by this action.",
@@ -3360,7 +3112,7 @@
         "specRef": "#/routes/api/endpoints/4"
       },
       {
-        "id": "c-506",
+        "id": "c-455",
         "type": "precondition",
         "name": "GET__items__catalogItemId_pic_validation",
         "description": "After binding, the action rejects catalogItemId values less than or equal to 0 with 400 BadRequest.",
@@ -3368,7 +3120,7 @@
         "specRef": "#/routes/api/endpoints/4"
       },
       {
-        "id": "c-507",
+        "id": "c-456",
         "type": "precondition",
         "name": "GET__items__catalogItemId_pic_validation",
         "description": "Positive integer catalogItemId values are accepted for lookup.",
@@ -3376,7 +3128,7 @@
         "specRef": "#/routes/api/endpoints/4"
       },
       {
-        "id": "c-509",
+        "id": "c-458",
         "type": "precondition",
         "name": "DELETE___validation",
         "description": "The only validation visible in this method is existence checking: it requires that _service.GetCatalogBrands() contains at least one brand whose Id equals the supplied id.",
@@ -3384,7 +3136,7 @@
         "specRef": "#/routes/api/endpoints/5"
       },
       {
-        "id": "c-510",
+        "id": "c-459",
         "type": "precondition",
         "name": "DELETE___validation",
         "description": "No request body is read or validated by this handler.",
@@ -3392,7 +3144,7 @@
         "specRef": "#/routes/api/endpoints/5"
       },
       {
-        "id": "c-511",
+        "id": "c-460",
         "type": "precondition",
         "name": "DELETE___validation",
         "description": "No authentication or authorization checks are present in the supplied source for this method.",
@@ -4786,167 +4538,7 @@
         "specRef": "$ref: '#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.Dispose'"
       },
       {
-        "id": "c-426",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock_output_on_constructor_invoc",
-        "description": "When on constructor invocation: returns no value after initializing catalogItems",
-        "expression": "\"returns no value after initializing catalogItems\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock'"
-      },
-      {
-        "id": "c-433",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_output_when_method_complete",
-        "description": "When when method completes: returns new PaginatedItemsViewModel<CatalogItem>(pageIndex, pageSize, items.Count, itemsOnPage)",
-        "expression": "returns new PaginatedItemsViewModel<CatalogItem>(pageIndex, pageSize, items.Count, itemsOnPage)",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
         "id": "c-434",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_error_InvalidOperationException",
-        "description": "On error (ComposeCatalogItems cannot find matching CatalogBrand by CatalogBrandId): throw",
-        "expression": "Implies(\"ComposeCatalogItems cannot find matching CatalogBrand by CatalogBrandId\", error_type == \"InvalidOperationException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-435",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated_error_InvalidOperationException",
-        "description": "On error (ComposeCatalogItems cannot find matching CatalogType by CatalogTypeId): throw",
-        "expression": "Implies(\"ComposeCatalogItems cannot find matching CatalogType by CatalogTypeId\", error_type == \"InvalidOperationException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated'"
-      },
-      {
-        "id": "c-439",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem_output_when_a_matching_item",
-        "description": "When when a matching item exists: returns the first CatalogItem with matching Id",
-        "expression": "\"returns the first CatalogItem with matching Id\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem'"
-      },
-      {
-        "id": "c-440",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem_output_when_no_matching_ite",
-        "description": "When when no matching item exists: returns null",
-        "expression": "\"returns null\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem'"
-      },
-      {
-        "id": "c-444",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes_output_on_every_call",
-        "description": "When on every call: returns PreconfiguredData.GetPreconfiguredCatalogTypes() result",
-        "expression": "\"returns PreconfiguredData.GetPreconfiguredCatalogTypes() result\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes'"
-      },
-      {
-        "id": "c-446",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands_output_always",
-        "description": "When always: returns PreconfiguredData.GetPreconfiguredCatalogBrands() result",
-        "expression": "\"returns PreconfiguredData.GetPreconfiguredCatalogBrands() result\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands'"
-      },
-      {
-        "id": "c-450",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_output_on_success",
-        "description": "When on success: returns no value",
-        "expression": "\"returns no value\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem'"
-      },
-      {
-        "id": "c-451",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_error_InvalidOperationException",
-        "description": "On error (catalogItems is empty when Max is evaluated): throw",
-        "expression": "Implies(\"catalogItems is empty when Max is evaluated\", error_type == \"InvalidOperationException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem'"
-      },
-      {
-        "id": "c-452",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem_error_NullReferenceException",
-        "description": "On error (catalogItem is null when assigning Id): throw",
-        "expression": "Implies(\"catalogItem is null when assigning Id\", error_type == \"NullReferenceException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem'"
-      },
-      {
-        "id": "c-456",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_output_when_matching_item_e",
-        "description": "When when matching item exists: returns after replacing list entry",
-        "expression": "\"returns after replacing list entry\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem'"
-      },
-      {
-        "id": "c-457",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_output_when_no_matching_ite",
-        "description": "When when no matching item exists: returns without changes",
-        "expression": "\"returns without changes\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem'"
-      },
-      {
-        "id": "c-458",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem_error_NullReferenceException",
-        "description": "On error (modifiedItem is null): throw",
-        "expression": "Implies(\"modifiedItem is null\", error_type == \"NullReferenceException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem'"
-      },
-      {
-        "id": "c-463",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.Dispose_output_on_every_call",
-        "description": "When on every call: returns normally without action",
-        "expression": "\"returns normally without action\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.Dispose'"
-      },
-      {
-        "id": "c-469",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_output_when_all_ids_resolve",
-        "description": "When when all ids resolve: returns the input list with CatalogBrand and CatalogType set",
-        "expression": "\"returns the input list with CatalogBrand and CatalogType set\"",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-470",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_error_NullReferenceException",
-        "description": "On error (items is null before calling ForEach): throw",
-        "expression": "Implies(\"items is null before calling ForEach\", error_type == \"NullReferenceException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-471",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_error_NullReferenceException",
-        "description": "On error (an item element is null during lambda access): throw",
-        "expression": "Implies(\"an item element is null during lambda access\", error_type == \"NullReferenceException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-472",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_error_InvalidOperationException",
-        "description": "On error (no matching brand exists for an item's CatalogBrandId): throw",
-        "expression": "Implies(\"no matching brand exists for an item's CatalogBrandId\", error_type == \"InvalidOperationException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-473",
-        "type": "postcondition",
-        "name": "eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems_error_InvalidOperationException",
-        "description": "On error (no matching type exists for an item's CatalogTypeId): throw",
-        "expression": "Implies(\"no matching type exists for an item's CatalogTypeId\", error_type == \"InvalidOperationException\")",
-        "specRef": "$ref: '#/modules/services~1catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems'"
-      },
-      {
-        "id": "c-485",
         "type": "postcondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_output_when_constructor_com",
         "description": "When when constructor completes: returns initialized object instance",
@@ -4954,7 +4546,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-486",
+        "id": "c-435",
         "type": "postcondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_error_DivideByZeroException",
         "description": "On error (pageSize is 0 during count / pageSize): throw",
@@ -4962,7 +4554,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-487",
+        "id": "c-436",
         "type": "postcondition",
         "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel_error_OverflowException",
         "description": "On error (computed ceiling exceeds Int32 range on cast): throw",
@@ -4970,7 +4562,7 @@
         "specRef": "$ref: '#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel'"
       },
       {
-        "id": "c-495",
+        "id": "c-444",
         "type": "postcondition",
         "name": "GET__api_response_200",
         "description": "when the matched GET action executes: returns 200",
@@ -4978,7 +4570,7 @@
         "specRef": "#/routes/api/endpoints/0"
       },
       {
-        "id": "c-498",
+        "id": "c-447",
         "type": "postcondition",
         "name": "POST___response_302",
         "description": "after the action runs to completion: returns 302",
@@ -4986,7 +4578,7 @@
         "specRef": "#/routes/api/endpoints/1"
       },
       {
-        "id": "c-501",
+        "id": "c-450",
         "type": "postcondition",
         "name": "POST___response_302",
         "description": "after the action runs to completion: returns 302",
@@ -4994,7 +4586,7 @@
         "specRef": "#/routes/api/endpoints/2"
       },
       {
-        "id": "c-504",
+        "id": "c-453",
         "type": "postcondition",
         "name": "POST___response_302",
         "description": "after the action runs to completion: returns 302",
@@ -5002,7 +4594,7 @@
         "specRef": "#/routes/api/endpoints/3"
       },
       {
-        "id": "c-508",
+        "id": "c-457",
         "type": "postcondition",
         "name": "GET__items__catalogItemId_pic_response_200",
         "description": "catalogItemId is a positive integer, service.FindCatalogItem(catalogItemId) returns a non-null item, and the action proceeds to read and return the picture file: returns 200",
@@ -5010,7 +4602,7 @@
         "specRef": "#/routes/api/endpoints/4"
       },
       {
-        "id": "c-512",
+        "id": "c-461",
         "type": "postcondition",
         "name": "DELETE___response_200",
         "description": "a brand exists in _service.GetCatalogBrands() with Id equal to the supplied id: returns 200",
@@ -5222,16 +4814,6 @@
               "Id",
               "Brand"
             ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogBrand to enforce consistency at the database level."
-          },
-          {
-            "rule": "Catalog brands returned here come from preconfigured data.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "return PreconfiguredData.GetPreconfiguredCatalogBrands();",
-            "fields": [],
             "risk": "high",
             "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
             "remediation": "Add trigger on CatalogBrand to enforce consistency at the database level."
@@ -6111,139 +5693,6 @@
             "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
           },
           {
-            "rule": "Service starts with preconfigured catalog items as its backing collection.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "catalogItems = new List<CatalogItem>(PreconfiguredData.GetPreconfiguredCatalogItems())",
-            "fields": [
-              "catalogItems"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "Catalog items are paged from an Id-ordered sequence.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "OrderBy(c => c.Id).Skip(pageSize * pageIndex).Take(pageSize)",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "Each returned item is expected to resolve to existing brand and type records.",
-            "type": "referential",
-            "enforcement": "app-only",
-            "appEvidence": "catalogBrands.First(b => b.Id == i.CatalogBrandId); catalogTypes.First(b => b.Id == i.CatalogTypeId)",
-            "fields": [
-              "CatalogBrandId",
-              "CatalogTypeId"
-            ],
-            "risk": "medium",
-            "riskReason": "Business rule enforced only in application code — direct database access bypasses it.",
-            "remediation": "Consider adding a CHECK constraint or trigger on CatalogItem for defense in depth."
-          },
-          {
-            "rule": "Lookup is performed by CatalogItem.Id equality.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "x => x.Id == id",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "If multiple entries share the same Id, the first is returned.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "FirstOrDefault(x => x.Id == id)",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "Created catalog item receives a sequential Id based on current maximum.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "catalogItem.Id = ++maxId",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "Updates target catalog entry by CatalogItem.Id match.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "var originalItem = FindCatalogItem(modifiedItem.Id)",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "No new item is added when the Id is not found.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "if (originalItem != null) { ... }",
-            "fields": [
-              "Id"
-            ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "Removal is attempted against the service's current in-memory CatalogItem list.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "catalogItems.Remove(catalogItem)",
-            "fields": [],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogItem to enforce consistency at the database level."
-          },
-          {
-            "rule": "CatalogItem brand reference must resolve to a preconfigured CatalogBrand.",
-            "type": "referential",
-            "enforcement": "app-only",
-            "appEvidence": "catalogBrands.First(b => b.Id == i.CatalogBrandId)",
-            "fields": [
-              "CatalogBrandId",
-              "CatalogBrand"
-            ],
-            "risk": "medium",
-            "riskReason": "Business rule enforced only in application code — direct database access bypasses it.",
-            "remediation": "Consider adding a CHECK constraint or trigger on CatalogItem for defense in depth."
-          },
-          {
-            "rule": "CatalogItem type reference must resolve to a preconfigured CatalogType.",
-            "type": "referential",
-            "enforcement": "app-only",
-            "appEvidence": "catalogTypes.First(b => b.Id == i.CatalogTypeId)",
-            "fields": [
-              "CatalogTypeId",
-              "CatalogType"
-            ],
-            "risk": "medium",
-            "riskReason": "Business rule enforced only in application code — direct database access bypasses it.",
-            "remediation": "Consider adding a CHECK constraint or trigger on CatalogItem for defense in depth."
-          },
-          {
             "rule": "Service exposes retrieval of a CatalogItem by integer id.",
             "type": "referential",
             "enforcement": "app-only",
@@ -6410,16 +5859,6 @@
               "Id",
               "Type"
             ],
-            "risk": "high",
-            "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
-            "remediation": "Add trigger on CatalogType to enforce consistency at the database level."
-          },
-          {
-            "rule": "Catalog types exposed by this method are the preconfigured types.",
-            "type": "consistency",
-            "enforcement": "app-only",
-            "appEvidence": "return PreconfiguredData.GetPreconfiguredCatalogTypes();",
-            "fields": [],
             "risk": "high",
             "riskReason": "Data consistency rule enforced only in application code — direct SQL can create inconsistent data.",
             "remediation": "Add trigger on CatalogType to enforce consistency at the database level."
@@ -6998,10 +6437,10 @@
       }
     ],
     "summary": {
-      "totalInvariants": 148,
+      "totalInvariants": 135,
       "enforcedBoth": 0,
       "dbOnly": 0,
-      "appOnly": 148,
+      "appOnly": 135,
       "implicit": 0,
       "criticalGaps": 2,
       "highRiskEntities": [

@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "policyHash": "820e5a1f0e421126428d71b54de91785061586ca898d905835cdfa59bcf36d40",
-  "structuralHash": "0fc4fe51282dfc1231f2031bac573353f38869a86fb68f886092f11e37119daa",
-  "semanticHash": "1790e96fc96c30596b5c53bbeb48b92918ce81db4ec20d30991c7fa51559a421",
+  "policyHash": "f081565da8fb5dfcccbaad63bb7f7619a2363c131772565d55daf9caba895fde",
+  "structuralHash": "7158e7321b91f63f97363f467731317393bdc0a8c9b51bad4ffda0e1da49fd91",
+  "semanticHash": "7625d0190d6a0aec9123b4a982539c8ccadd2ce93384b1ae62ed66f76a8269c6",
   "llmStats": {
-    "totalCalls": 133,
-    "totalTokens": 536422
+    "totalCalls": 9,
+    "totalTokens": 28795
   }
 }

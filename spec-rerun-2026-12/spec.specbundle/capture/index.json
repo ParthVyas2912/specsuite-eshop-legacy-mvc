@@ -383,66 +383,6 @@
     ],
     "length": 75
   },
-  "8970ea9dbbd1155492d41cb2416c9b80cd06388adc4067aa30f7f5d8e5f9556b": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock/sourceCode"
-    ],
-    "length": 155
-  },
-  "c58f1bbd93192b370497e7b43c2eab9ce38359d54e9f2f6ec7693feea9a05bb2": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogItemsPaginated/sourceCode"
-    ],
-    "length": 507
-  },
-  "1c0b9c437e4b7bfc65a650ce5de2699cf7fe3f096129ff6bbad94f5542b244b7": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem/sourceCode"
-    ],
-    "length": 135
-  },
-  "1062142be03a7e64904c52cdb5beaa48ad166f8fffc3d8f007484c030ba3d6c7": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes/sourceCode"
-    ],
-    "length": 146
-  },
-  "abd0ee27b8bf89d0267624be9527447f5c191a260db0665c18047f7b3fe4d583": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands/sourceCode"
-    ],
-    "length": 149
-  },
-  "7cb25fb05dca955ef556954ea5699d43992095349be048e91a9c41a47f9a4b10": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.CreateCatalogItem/sourceCode"
-    ],
-    "length": 216
-  },
-  "f9800cc599e501ddde283e6be5528fd094e1749a0cce8d743a738d86977707b9": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.UpdateCatalogItem/sourceCode"
-    ],
-    "length": 295
-  },
-  "5763370bb802b86cb04f01f30462ec56e8ffbb244f72cbd47a33bc72048db567": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem/sourceCode"
-    ],
-    "length": 128
-  },
-  "8a3c211b742b3426a4874715fa940f3762fcb08599a85f2911b0d8f80b109b5d": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.Dispose/sourceCode"
-    ],
-    "length": 49
-  },
-  "b03fefec5d1586259441338aa89071fea5ee593526befac3aaffae48fb331e98": {
-    "originPointers": [
-      "#/modules/services/catalogservicemock/functions/eShopLegacyMVC.Services.CatalogServiceMock.ComposeCatalogItems/sourceCode"
-    ],
-    "length": 502
-  },
   "f29239fc6fa0e121cacc3f8ece7637a25173209dd3953ac691a94dc3c63d2bd1": {
     "originPointers": [
       "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.FindCatalogItem/sourceCode"

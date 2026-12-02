@@ -234,7 +234,7 @@
       {
         "targetMember": "service",
         "token": "ICatalogService",
-        "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogService",
         "mechanism": "dotnet-service-collection",
         "scope": "unknown"
       }
@@ -298,7 +298,7 @@
           {
             "targetMember": "service",
             "token": "ICatalogService",
-            "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogService",
             "mechanism": "dotnet-service-collection",
             "scope": "unknown"
           }
@@ -545,7 +545,7 @@
       {
         "targetMember": "service",
         "token": "ICatalogService",
-        "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogService",
         "mechanism": "dotnet-service-collection",
         "scope": "unknown"
       }
@@ -627,7 +627,7 @@
           {
             "targetMember": "service",
             "token": "ICatalogService",
-            "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogService",
             "mechanism": "dotnet-service-collection",
             "scope": "unknown"
           }
@@ -3152,393 +3152,6 @@
       "spec://app/classes/interface/ICatalogService"
     ]
   },
-  "CatalogServiceMock": {
-    "id": "CatalogServiceMock",
-    "canonicalUri": "spec://app/classes/class/CatalogServiceMock",
-    "name": "CatalogServiceMock",
-    "kind": "class",
-    "language": "csharp",
-    "extends": [],
-    "implements": [
-      "ICatalogService"
-    ],
-    "lifecycleScope": "unknown",
-    "fields": {
-      "catalogItems": {
-        "type": {
-          "kind": "scalar",
-          "scalar": "any"
-        },
-        "semantics": {
-          "presence": "required",
-          "nullability": "non-null",
-          "wireBinding": {
-            "casing": "camelCase"
-          },
-          "mutability": "mutable",
-          "provenance": {
-            "authority": "ast-declared",
-            "sourceFile": "src/eShopLegacyMVC/Services/CatalogServiceMock.cs"
-          }
-        }
-      }
-    },
-    "methods": {
-      "constructor": {
-        "kind": "constructor",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [],
-        "returns": {
-          "kind": "scalar",
-          "scalar": "void"
-        }
-      },
-      "GetCatalogItemsPaginated": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "pageSize",
-            "passingMode": "positional",
-            "type": {
-              "kind": "scalar",
-              "scalar": "int64"
-            },
-            "semantics": {
-              "presence": "optional",
-              "nullability": "non-null",
-              "defaultDescriptor": {
-                "kind": "literal",
-                "literalValue": 10,
-                "evaluationPhase": "instantiation"
-              }
-            }
-          },
-          {
-            "name": "pageIndex",
-            "passingMode": "positional",
-            "type": {
-              "kind": "scalar",
-              "scalar": "int64"
-            },
-            "semantics": {
-              "presence": "optional",
-              "nullability": "non-null",
-              "defaultDescriptor": {
-                "kind": "literal",
-                "literalValue": 0,
-                "evaluationPhase": "instantiation"
-              }
-            }
-          }
-        ],
-        "returns": {
-          "kind": "ref",
-          "target": "PaginatedItemsViewModel",
-          "canonicalUri": "spec://app/classes/class/PaginatedItemsViewModel",
-          "specPointer": "#/classes/PaginatedItemsViewModel",
-          "resolution": "resolved",
-          "typeArgs": [
-            {
-              "kind": "ref",
-              "target": "CatalogItem",
-              "canonicalUri": "spec://app/classes/class/CatalogItem",
-              "specPointer": "#/classes/CatalogItem",
-              "resolution": "resolved"
-            }
-          ]
-        }
-      },
-      "FindCatalogItem": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "passingMode": "positional",
-            "type": {
-              "kind": "scalar",
-              "scalar": "int64"
-            },
-            "semantics": {
-              "presence": "required",
-              "nullability": "non-null"
-            }
-          }
-        ],
-        "returns": {
-          "kind": "ref",
-          "target": "CatalogItem",
-          "canonicalUri": "spec://app/classes/class/CatalogItem",
-          "specPointer": "#/classes/CatalogItem",
-          "resolution": "resolved"
-        }
-      },
-      "GetCatalogTypes": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [],
-        "returns": {
-          "kind": "array",
-          "element": {
-            "kind": "ref",
-            "target": "CatalogType",
-            "canonicalUri": "spec://app/classes/class/CatalogType",
-            "specPointer": "#/classes/CatalogType",
-            "resolution": "resolved"
-          }
-        }
-      },
-      "GetCatalogBrands": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [],
-        "returns": {
-          "kind": "array",
-          "element": {
-            "kind": "ref",
-            "target": "CatalogBrand",
-            "canonicalUri": "spec://app/classes/class/CatalogBrand",
-            "specPointer": "#/classes/CatalogBrand",
-            "resolution": "resolved"
-          }
-        }
-      },
-      "CreateCatalogItem": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "catalogItem",
-            "passingMode": "positional",
-            "type": {
-              "kind": "ref",
-              "target": "CatalogItem",
-              "canonicalUri": "spec://app/classes/class/CatalogItem",
-              "specPointer": "#/classes/CatalogItem",
-              "resolution": "resolved"
-            },
-            "semantics": {
-              "presence": "required",
-              "nullability": "non-null"
-            }
-          }
-        ],
-        "returns": {
-          "kind": "scalar",
-          "scalar": "void"
-        }
-      },
-      "UpdateCatalogItem": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "modifiedItem",
-            "passingMode": "positional",
-            "type": {
-              "kind": "ref",
-              "target": "CatalogItem",
-              "canonicalUri": "spec://app/classes/class/CatalogItem",
-              "specPointer": "#/classes/CatalogItem",
-              "resolution": "resolved"
-            },
-            "semantics": {
-              "presence": "required",
-              "nullability": "non-null"
-            }
-          }
-        ],
-        "returns": {
-          "kind": "scalar",
-          "scalar": "void"
-        }
-      },
-      "RemoveCatalogItem": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "catalogItem",
-            "passingMode": "positional",
-            "type": {
-              "kind": "ref",
-              "target": "CatalogItem",
-              "canonicalUri": "spec://app/classes/class/CatalogItem",
-              "specPointer": "#/classes/CatalogItem",
-              "resolution": "resolved"
-            },
-            "semantics": {
-              "presence": "required",
-              "nullability": "non-null"
-            }
-          }
-        ],
-        "returns": {
-          "kind": "scalar",
-          "scalar": "void"
-        }
-      },
-      "Dispose": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "public",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [],
-        "returns": {
-          "kind": "scalar",
-          "scalar": "void"
-        }
-      },
-      "ComposeCatalogItems": {
-        "kind": "method",
-        "language": "csharp",
-        "async": false,
-        "generator": false,
-        "streaming": false,
-        "static": false,
-        "abstract": false,
-        "visibility": "private",
-        "receiver": {
-          "kind": "instance",
-          "ownerClassUri": "spec://app/classes/class/CatalogServiceMock"
-        },
-        "parameters": [
-          {
-            "name": "items",
-            "passingMode": "positional",
-            "type": {
-              "kind": "array",
-              "element": {
-                "kind": "ref",
-                "target": "CatalogItem",
-                "canonicalUri": "spec://app/classes/class/CatalogItem",
-                "specPointer": "#/classes/CatalogItem",
-                "resolution": "resolved"
-              }
-            },
-            "semantics": {
-              "presence": "required",
-              "nullability": "non-null"
-            }
-          }
-        ],
-        "returns": {
-          "kind": "array",
-          "element": {
-            "kind": "ref",
-            "target": "CatalogItem",
-            "canonicalUri": "spec://app/classes/class/CatalogItem",
-            "specPointer": "#/classes/CatalogItem",
-            "resolution": "resolved"
-          }
-        }
-      }
-    },
-    "sourceFile": "src/eShopLegacyMVC/Services/CatalogServiceMock.cs",
-    "sourceLines": [
-      10,
-      83
-    ],
-    "provenance": {
-      "authority": "ast-declared",
-      "sourceFile": "src/eShopLegacyMVC/Services/CatalogServiceMock.cs",
-      "startLine": 10,
-      "endLine": 83,
-      "extractor": "symbol-table-resolver"
-    },
-    "resolvedBaseUris": [
-      "spec://app/classes/interface/ICatalogService"
-    ]
-  },
   "CatalogType": {
     "id": "CatalogType",
     "canonicalUri": "spec://app/classes/class/CatalogType",
@@ -3615,7 +3228,7 @@
       {
         "targetMember": "service",
         "token": "ICatalogService",
-        "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogService",
         "mechanism": "dotnet-service-collection",
         "scope": "unknown"
       }
@@ -3715,7 +3328,7 @@
           {
             "targetMember": "service",
             "token": "ICatalogService",
-            "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogService",
             "mechanism": "dotnet-service-collection",
             "scope": "unknown"
           }
@@ -4711,7 +4324,7 @@
       {
         "targetMember": "service",
         "token": "ICatalogService",
-        "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogService",
         "mechanism": "dotnet-service-collection",
         "scope": "unknown"
       }
@@ -4811,7 +4424,7 @@
           {
             "targetMember": "service",
             "token": "ICatalogService",
-            "resolvedProviderUri": "spec://app/classes/interface/ICatalogService",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogService",
             "mechanism": "dotnet-service-collection",
             "scope": "unknown"
           }

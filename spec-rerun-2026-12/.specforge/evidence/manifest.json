@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceTreeHash": "9b7bc595f8651cf5e754be197bfe5ecfaa3c10b705016527b5157b5b5ac768ad",
+  "sourceTreeHash": "6543709f2790b0247591d7ad2aee458699f4e975c0b331a82940bc737cc4d9b6",
   "files": [
     {
       "path": ".specforgeignore",
@@ -271,13 +271,6 @@
       "sha256": "7a6ba36e864746083012e82aaae6d060f44b584cfb5f34861c98482d15fc0887",
       "bytes": 2193,
       "blob": ".specforge/evidence/7a6ba36e864746083012e82aaae6d060f44b584cfb5f34861c98482d15fc0887.blob",
-      "language": "csharp"
-    },
-    {
-      "path": "src/eShopLegacyMVC/Services/CatalogServiceMock.cs",
-      "sha256": "a07382a70d1038c96ec2d6e5773df979087eb418829d2292a1efe8ae67b366a7",
-      "bytes": 2629,
-      "blob": ".specforge/evidence/a07382a70d1038c96ec2d6e5773df979087eb418829d2292a1efe8ae67b366a7.blob",
       "language": "csharp"
     },
     {

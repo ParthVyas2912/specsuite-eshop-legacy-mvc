@@ -6,15 +6,15 @@
   "reconstructionEvidence": {
     "version": 1,
     "manifest": ".specforge/evidence/manifest.json",
-    "sourceTreeHash": "9b7bc595f8651cf5e754be197bfe5ecfaa3c10b705016527b5157b5b5ac768ad",
-    "files": 58,
+    "sourceTreeHash": "6543709f2790b0247591d7ad2aee458699f4e975c0b331a82940bc737cc4d9b6",
+    "files": 57,
     "unavailable": 0
   },
   "specBundle": {
     "manifestPath": "spec.specbundle/manifest.json",
-    "bundleHash": "fea3d3997710a730f12e5c86c4139ed39f5b1096e2494bcf99562cb05ed0928c",
-    "captureBlobs": 83,
-    "shards": 101
+    "bundleHash": "f41a762cb673d525c8e3ebfd731126945e827c7da72a2e012b8582e26631c150",
+    "captureBlobs": 73,
+    "shards": 91
   },
   "capabilityMatrix": {
     "version": 1,
@@ -33,7 +33,7 @@
           "native-profile:dotnet-aspnet"
         ],
         "advisoryNotes": [
-          "297 advisory unresolved item(s) retained for owner inspection."
+          "294 advisory unresolved item(s) retained for owner inspection."
         ],
         "blockingIssues": []
       },
@@ -112,14 +112,14 @@
     }
   },
   "systemGraphStats": {
-    "nodeCount": 210,
-    "edgeCount": 167,
-    "crossEstateEdgeCount": 43,
+    "nodeCount": 197,
+    "edgeCount": 131,
+    "crossEstateEdgeCount": 38,
     "byEstate": {
-      "app": 164,
+      "app": 152,
       "contracts": 4,
       "db": 8,
-      "requirements": 25,
+      "requirements": 24,
       "ui": 9
     }
   },
@@ -127,14 +127,14 @@
     "activities": 38,
     "features": 38,
     "capabilities": 8,
-    "unresolvedQuestions": 237,
-    "sourceGaps": 37,
-    "synthesisQuestions": 100,
+    "unresolvedQuestions": 239,
+    "sourceGaps": 32,
+    "synthesisQuestions": 104,
     "synthesisBudgetQuestions": 0
   },
   "referentialIntegrity": {
-    "totalRefs": 593,
-    "resolvedRefs": 593,
+    "totalRefs": 528,
+    "resolvedRefs": 528,
     "brokenRefs": []
   },
   "completeness": {
@@ -145,8 +145,8 @@
     ],
     "coverage": {
       "functions": {
-        "total": 83,
-        "captured": 83
+        "total": 73,
+        "captured": 73
       },
       "routes": {
         "total": 6,
@@ -179,8 +179,8 @@
   "llm": {
     "provider": "azure-openai",
     "model": "gpt-5.4",
-    "totalCalls": 159,
-    "totalTokens": 714786,
+    "totalCalls": 17,
+    "totalTokens": 83708,
     "scope": "analysis-through-final-validation"
   }
 }
