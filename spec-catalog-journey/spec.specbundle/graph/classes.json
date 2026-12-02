@@ -1,0 +1,4012 @@
+{
+  "ActivityIdHelper": {
+    "id": "ActivityIdHelper",
+    "canonicalUri": "spec://app/classes/class/ActivityIdHelper",
+    "name": "ActivityIdHelper",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "ToString": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/ActivityIdHelper"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "string"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+    "sourceLines": [
+      94,
+      109
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+      "startLine": 94,
+      "endLine": 109,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "ApplicationModule": {
+    "id": "ApplicationModule",
+    "canonicalUri": "spec://app/classes/class/ApplicationModule",
+    "name": "ApplicationModule",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [
+      "Module"
+    ],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "useMockData": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "camelCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/ApplicationModule"
+        },
+        "parameters": [
+          {
+            "name": "useMockData",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "boolean"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "Load": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/ApplicationModule"
+        },
+        "parameters": [
+          {
+            "name": "builder",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "ContainerBuilder",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Modules/ApplicationModule.cs",
+    "sourceLines": [
+      8,
+      32
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Modules/ApplicationModule.cs",
+      "startLine": 8,
+      "endLine": 32,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "BundleConfig": {
+    "id": "BundleConfig",
+    "canonicalUri": "spec://app/classes/class/BundleConfig",
+    "name": "BundleConfig",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "RegisterBundles": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/BundleConfig"
+        },
+        "parameters": [
+          {
+            "name": "bundles",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "BundleCollection",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/App_Start/BundleConfig.cs",
+    "sourceLines": [
+      5,
+      31
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/App_Start/BundleConfig.cs",
+      "startLine": 5,
+      "endLine": 31,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogBrand": {
+    "id": "CatalogBrand",
+    "canonicalUri": "spec://app/classes/class/CatalogBrand",
+    "name": "CatalogBrand",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "Id": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+          }
+        }
+      },
+      "Brand": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+          }
+        }
+      }
+    },
+    "methods": {},
+    "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+    "sourceLines": [
+      8,
+      12
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+      "startLine": 8,
+      "endLine": 12,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogController": {
+    "id": "CatalogController",
+    "canonicalUri": "spec://app/classes/class/CatalogController",
+    "name": "CatalogController",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [
+      "Controller"
+    ],
+    "lifecycleScope": "request-scoped",
+    "diBindings": [
+      {
+        "targetMember": "service",
+        "token": "ICatalogService",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogService",
+        "mechanism": "dotnet-service-collection",
+        "scope": "unknown"
+      }
+    ],
+    "fields": {
+      "ILog": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "readonly",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+          }
+        }
+      },
+      "ICatalogService": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "service",
+            "passingMode": "injected-dependency",
+            "type": {
+              "kind": "ref",
+              "target": "ICatalogService",
+              "canonicalUri": "spec://app/classes/interface/ICatalogService",
+              "specPointer": "#/types/ICatalogService",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        },
+        "diBindings": [
+          {
+            "targetMember": "service",
+            "token": "ICatalogService",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogService",
+            "mechanism": "dotnet-service-collection",
+            "scope": "unknown"
+          }
+        ]
+      },
+      "Index": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "pageSize",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "non-null",
+              "defaultDescriptor": {
+                "kind": "literal",
+                "literalValue": 10,
+                "evaluationPhase": "instantiation"
+              }
+            }
+          },
+          {
+            "name": "pageIndex",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "non-null",
+              "defaultDescriptor": {
+                "kind": "literal",
+                "literalValue": 0,
+                "evaluationPhase": "instantiation"
+              }
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "View": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "return",
+          "resolution": "unresolved"
+        }
+      },
+      "Details": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "nullable",
+              "inner": {
+                "kind": "scalar",
+                "scalar": "int64"
+              }
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "nullable"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "HttpStatusCodeResult": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "return new",
+          "resolution": "unresolved"
+        }
+      },
+      "HttpNotFound": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "return",
+          "resolution": "unresolved"
+        }
+      },
+      "Create": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "Create\n        public ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "RedirectToAction": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "return",
+          "resolution": "unresolved"
+        }
+      },
+      "Edit": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "nullable",
+              "inner": {
+                "kind": "scalar",
+                "scalar": "int64"
+              }
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "nullable"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "Delete": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "nullable",
+              "inner": {
+                "kind": "scalar",
+                "scalar": "int64"
+              }
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "nullable"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "DeleteConfirmed": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "ValidateAntiForgeryToken]\n        public ActionResult",
+          "resolution": "unresolved"
+        }
+      },
+      "Dispose": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "disposing",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "boolean"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "ChangeUriPlaceholder": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "items",
+            "passingMode": "positional",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "ref",
+                "target": "CatalogItem",
+                "canonicalUri": "spec://app/classes/class/CatalogItem",
+                "specPointer": "#/classes/CatalogItem",
+                "resolution": "resolved"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "AddUriPlaceHolder": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogController"
+        },
+        "parameters": [
+          {
+            "name": "item",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Controllers/CatalogController.cs",
+    "sourceLines": [
+      10,
+      164
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Controllers/CatalogController.cs",
+      "startLine": 10,
+      "endLine": 164,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogDBContext": {
+    "id": "CatalogDBContext",
+    "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+    "name": "CatalogDBContext",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [
+      "DbContext"
+    ],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "CatalogItems": {
+        "type": {
+          "kind": "ref",
+          "target": "DbSet",
+          "resolution": "unresolved",
+          "typeArgs": [
+            {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            }
+          ]
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+          }
+        }
+      },
+      "CatalogBrands": {
+        "type": {
+          "kind": "ref",
+          "target": "DbSet",
+          "resolution": "unresolved",
+          "typeArgs": [
+            {
+              "kind": "ref",
+              "target": "CatalogBrand",
+              "canonicalUri": "spec://app/classes/class/CatalogBrand",
+              "specPointer": "#/classes/CatalogBrand",
+              "resolution": "resolved"
+            }
+          ]
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+          }
+        }
+      },
+      "CatalogTypes": {
+        "type": {
+          "kind": "ref",
+          "target": "DbSet",
+          "resolution": "unresolved",
+          "typeArgs": [
+            {
+              "kind": "ref",
+              "target": "CatalogType",
+              "canonicalUri": "spec://app/classes/class/CatalogType",
+              "specPointer": "#/classes/CatalogType",
+              "resolution": "resolved"
+            }
+          ]
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBContext"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "OnModelCreating": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBContext"
+        },
+        "parameters": [
+          {
+            "name": "builder",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "DbModelBuilder",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "ConfigureCatalogType": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBContext"
+        },
+        "parameters": [
+          {
+            "name": "builder",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "EntityTypeConfiguration",
+              "resolution": "unresolved",
+              "typeArgs": [
+                {
+                  "kind": "ref",
+                  "target": "CatalogType",
+                  "canonicalUri": "spec://app/classes/class/CatalogType",
+                  "specPointer": "#/classes/CatalogType",
+                  "resolution": "resolved"
+                }
+              ]
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "ConfigureCatalogBrand": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBContext"
+        },
+        "parameters": [
+          {
+            "name": "builder",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "EntityTypeConfiguration",
+              "resolution": "unresolved",
+              "typeArgs": [
+                {
+                  "kind": "ref",
+                  "target": "CatalogBrand",
+                  "canonicalUri": "spec://app/classes/class/CatalogBrand",
+                  "specPointer": "#/classes/CatalogBrand",
+                  "resolution": "resolved"
+                }
+              ]
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "ConfigureCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBContext"
+        },
+        "parameters": [
+          {
+            "name": "builder",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "EntityTypeConfiguration",
+              "resolution": "unresolved",
+              "typeArgs": [
+                {
+                  "kind": "ref",
+                  "target": "CatalogItem",
+                  "canonicalUri": "spec://app/classes/class/CatalogItem",
+                  "specPointer": "#/classes/CatalogItem",
+                  "resolution": "resolved"
+                }
+              ]
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Models/CatalogDBContext.cs",
+    "sourceLines": [
+      8,
+      87
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogDBContext.cs",
+      "startLine": 8,
+      "endLine": 87,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogDBInitializer": {
+    "id": "CatalogDBInitializer",
+    "canonicalUri": "spec://app/classes/class/CatalogDBInitializer",
+    "name": "CatalogDBInitializer",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [
+      "CreateDatabaseIfNotExists<CatalogDBContext>"
+    ],
+    "lifecycleScope": "unknown",
+    "diBindings": [
+      {
+        "targetMember": "indexGenerator",
+        "token": "CatalogItemHiLoGenerator",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+        "mechanism": "dotnet-service-collection",
+        "scope": "unknown"
+      }
+    ],
+    "fields": {
+      "DBCatalogSequenceName": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "DBBrandSequenceName": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "CatalogItemHiLoSequenceScript": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "CatalogBrandHiLoSequenceScript": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "CatalogTypeHiLoSequenceScript": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "CatalogItemHiLoGenerator": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      },
+      "useCustomizationData": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "camelCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "indexGenerator",
+            "passingMode": "injected-dependency",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItemHiLoGenerator",
+              "canonicalUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+              "specPointer": "#/classes/CatalogItemHiLoGenerator",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        },
+        "diBindings": [
+          {
+            "targetMember": "indexGenerator",
+            "token": "CatalogItemHiLoGenerator",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+            "mechanism": "dotnet-service-collection",
+            "scope": "unknown"
+          }
+        ]
+      },
+      "Seed": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "AddCatalogTypes": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "AddCatalogBrands": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "AddCatalogItems": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "GetCatalogTypesFromFile": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogType",
+            "canonicalUri": "spec://app/classes/class/CatalogType",
+            "specPointer": "#/classes/CatalogType",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CreateCatalogType": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "CatalogType",
+          "canonicalUri": "spec://app/classes/class/CatalogType",
+          "specPointer": "#/classes/CatalogType",
+          "resolution": "resolved"
+        }
+      },
+      "Exception": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "empty\"",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "catalog Type Name is",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "throw new",
+          "resolution": "unresolved"
+        }
+      },
+      "GetCatalogBrandsFromFile": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogBrand",
+            "canonicalUri": "spec://app/classes/class/CatalogBrand",
+            "specPointer": "#/classes/CatalogBrand",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CreateCatalogBrand": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "brand",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "CatalogBrand",
+          "canonicalUri": "spec://app/classes/class/CatalogBrand",
+          "specPointer": "#/classes/CatalogBrand",
+          "resolution": "resolved"
+        }
+      },
+      "GetCatalogItemsFromFile": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogItem",
+            "canonicalUri": "spec://app/classes/class/CatalogItem",
+            "specPointer": "#/classes/CatalogItem",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CreateCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "column",
+            "passingMode": "positional",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "scalar",
+                "scalar": "string"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "headers",
+            "passingMode": "positional",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "scalar",
+                "scalar": "string"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "catalogTypeIdLookup",
+            "passingMode": "positional",
+            "type": {
+              "kind": "map",
+              "key": {
+                "kind": "scalar",
+                "scalar": "string"
+              },
+              "value": {
+                "kind": "scalar",
+                "scalar": "int64"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "catalogBrandIdLookup",
+            "passingMode": "positional",
+            "type": {
+              "kind": "map",
+              "key": {
+                "kind": "scalar",
+                "scalar": "string"
+              },
+              "value": {
+                "kind": "scalar",
+                "scalar": "int64"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "CatalogItem",
+          "canonicalUri": "spec://app/classes/class/CatalogItem",
+          "specPointer": "#/classes/CatalogItem",
+          "resolution": "resolved"
+        }
+      },
+      "CatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "GetHeaders": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "csvfile",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "requiredHeaders",
+            "passingMode": "positional",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "scalar",
+                "scalar": "string"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "optionalHeaders",
+            "passingMode": "positional",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "scalar",
+                "scalar": "string"
+              }
+            },
+            "semantics": {
+              "presence": "optional",
+              "nullability": "non-null",
+              "defaultDescriptor": {
+                "kind": "literal",
+                "literalValue": null,
+                "evaluationPhase": "instantiation"
+              }
+            }
+          }
+        ],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "scalar",
+            "scalar": "string"
+          }
+        }
+      },
+      "GetSequenceIdFromSelectedDBSequence": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "dBSequenceName",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "int64"
+        }
+      },
+      "ExecuteScript": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [
+          {
+            "name": "context",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "scriptFile",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "AddCatalogItemPictures": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogDBInitializer"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs",
+    "sourceLines": [
+      15,
+      355
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs",
+      "startLine": 15,
+      "endLine": 355,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogItem": {
+    "id": "CatalogItem",
+    "canonicalUri": "spec://app/classes/class/CatalogItem",
+    "name": "CatalogItem",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "DefaultPictureName": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "Id": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "Name": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "Description": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "Price": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "float64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "PictureFileName": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "PictureUri": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "CatalogTypeId": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "CatalogType": {
+        "type": {
+          "kind": "ref",
+          "target": "CatalogType",
+          "canonicalUri": "spec://app/classes/class/CatalogType",
+          "specPointer": "#/classes/CatalogType",
+          "resolution": "resolved"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "CatalogBrandId": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "CatalogBrand": {
+        "type": {
+          "kind": "ref",
+          "target": "CatalogBrand",
+          "canonicalUri": "spec://app/classes/class/CatalogBrand",
+          "specPointer": "#/classes/CatalogBrand",
+          "resolution": "resolved"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "AvailableStock": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "RestockThreshold": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "MaxStockThreshold": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      },
+      "OnReorder": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "boolean"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogItem"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs",
+    "sourceLines": [
+      6,
+      63
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs",
+      "startLine": 6,
+      "endLine": 63,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogItemHiLoGenerator": {
+    "id": "CatalogItemHiLoGenerator",
+    "canonicalUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+    "name": "CatalogItemHiLoGenerator",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "HiLoIncrement": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+          }
+        }
+      },
+      "sequenceId": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "camelCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+          }
+        }
+      },
+      "remainningLoIds": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "camelCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+          }
+        }
+      },
+      "sequenceLock": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "camelCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "object": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogItemHiLoGenerator"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "GetNextSequenceValue": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogItemHiLoGenerator"
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "int64"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs",
+    "sourceLines": [
+      9,
+      34
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs",
+      "startLine": 9,
+      "endLine": 34,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "CatalogService": {
+    "id": "CatalogService",
+    "canonicalUri": "spec://app/classes/class/CatalogService",
+    "name": "CatalogService",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [
+      "ICatalogService"
+    ],
+    "lifecycleScope": "unknown",
+    "diBindings": [
+      {
+        "targetMember": "db",
+        "token": "CatalogDBContext",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogDBContext",
+        "mechanism": "dotnet-service-collection",
+        "scope": "unknown"
+      },
+      {
+        "targetMember": "indexGenerator",
+        "token": "CatalogItemHiLoGenerator",
+        "resolvedProviderUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+        "mechanism": "dotnet-service-collection",
+        "scope": "unknown"
+      }
+    ],
+    "fields": {
+      "CatalogDBContext": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/CatalogService.cs"
+          }
+        }
+      },
+      "CatalogItemHiLoGenerator": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "any"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/CatalogService.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "passingMode": "injected-dependency",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogDBContext",
+              "canonicalUri": "spec://app/classes/class/CatalogDBContext",
+              "specPointer": "#/classes/CatalogDBContext",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "indexGenerator",
+            "passingMode": "injected-dependency",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItemHiLoGenerator",
+              "canonicalUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+              "specPointer": "#/classes/CatalogItemHiLoGenerator",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        },
+        "diBindings": [
+          {
+            "targetMember": "db",
+            "token": "CatalogDBContext",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogDBContext",
+            "mechanism": "dotnet-service-collection",
+            "scope": "unknown"
+          },
+          {
+            "targetMember": "indexGenerator",
+            "token": "CatalogItemHiLoGenerator",
+            "resolvedProviderUri": "spec://app/classes/class/CatalogItemHiLoGenerator",
+            "mechanism": "dotnet-service-collection",
+            "scope": "unknown"
+          }
+        ]
+      },
+      "GetCatalogItemsPaginated": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "pageSize",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "pageIndex",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "PaginatedItemsViewModel",
+          "canonicalUri": "spec://app/classes/class/PaginatedItemsViewModel",
+          "specPointer": "#/classes/PaginatedItemsViewModel",
+          "resolution": "resolved",
+          "typeArgs": [
+            {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            }
+          ]
+        }
+      },
+      "FindCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "CatalogItem",
+          "canonicalUri": "spec://app/classes/class/CatalogItem",
+          "specPointer": "#/classes/CatalogItem",
+          "resolution": "resolved"
+        }
+      },
+      "GetCatalogTypes": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogType",
+            "canonicalUri": "spec://app/classes/class/CatalogType",
+            "specPointer": "#/classes/CatalogType",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "GetCatalogBrands": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogBrand",
+            "canonicalUri": "spec://app/classes/class/CatalogBrand",
+            "specPointer": "#/classes/CatalogBrand",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CreateCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "UpdateCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "RemoveCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "Dispose": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/CatalogService"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Services/CatalogService.cs",
+    "sourceLines": [
+      10,
+      74
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Services/CatalogService.cs",
+      "startLine": 10,
+      "endLine": 74,
+      "extractor": "symbol-table-resolver"
+    },
+    "resolvedBaseUris": [
+      "spec://app/classes/interface/ICatalogService"
+    ]
+  },
+  "CatalogType": {
+    "id": "CatalogType",
+    "canonicalUri": "spec://app/classes/class/CatalogType",
+    "name": "CatalogType",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "Id": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs"
+          }
+        }
+      },
+      "Type": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "string"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs"
+          }
+        }
+      }
+    },
+    "methods": {},
+    "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs",
+    "sourceLines": [
+      8,
+      12
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs",
+      "startLine": 8,
+      "endLine": 12,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "FilterConfig": {
+    "id": "FilterConfig",
+    "canonicalUri": "spec://app/classes/class/FilterConfig",
+    "name": "FilterConfig",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "RegisterGlobalFilters": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/FilterConfig"
+        },
+        "parameters": [
+          {
+            "name": "filters",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "GlobalFilterCollection",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/App_Start/FilterConfig.cs",
+    "sourceLines": [
+      6,
+      12
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/App_Start/FilterConfig.cs",
+      "startLine": 6,
+      "endLine": 12,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "ICatalogService": {
+    "id": "ICatalogService",
+    "canonicalUri": "spec://app/classes/interface/ICatalogService",
+    "name": "ICatalogService",
+    "kind": "interface",
+    "language": "csharp",
+    "extends": [
+      "IDisposable"
+    ],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {
+      "FindCatalogItem": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "GetCatalogBrands": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "GetCatalogItemsPaginated": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "GetCatalogTypes": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "CreateCatalogItem": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "UpdateCatalogItem": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      },
+      "RemoveCatalogItem": {
+        "type": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "FindCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "CatalogItem",
+          "canonicalUri": "spec://app/classes/class/CatalogItem",
+          "specPointer": "#/classes/CatalogItem",
+          "resolution": "resolved"
+        }
+      },
+      "GetCatalogBrands": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogBrand",
+            "canonicalUri": "spec://app/classes/class/CatalogBrand",
+            "specPointer": "#/classes/CatalogBrand",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "GetCatalogItemsPaginated": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [
+          {
+            "name": "pageSize",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "pageIndex",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "PaginatedItemsViewModel",
+          "canonicalUri": "spec://app/classes/class/PaginatedItemsViewModel",
+          "specPointer": "#/classes/PaginatedItemsViewModel",
+          "resolution": "resolved",
+          "typeArgs": [
+            {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            }
+          ]
+        }
+      },
+      "GetCatalogTypes": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogType",
+            "canonicalUri": "spec://app/classes/class/CatalogType",
+            "specPointer": "#/classes/CatalogType",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CreateCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "UpdateCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "RemoveCatalogItem": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": true,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/interface/ICatalogService"
+        },
+        "parameters": [
+          {
+            "name": "catalogItem",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "CatalogItem",
+              "canonicalUri": "spec://app/classes/class/CatalogItem",
+              "specPointer": "#/classes/CatalogItem",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs",
+    "sourceLines": [
+      8,
+      17
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs",
+      "startLine": 8,
+      "endLine": 17,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "MvcApplication": {
+    "id": "MvcApplication",
+    "canonicalUri": "spec://app/classes/class/MvcApplication",
+    "name": "MvcApplication",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [
+      "HttpApplication"
+    ],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "Application_Start": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "Session_Start": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [
+          {
+            "name": "sender",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "any"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "e",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "EventArgs",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "ref",
+          "target": "summary>\n        protected void",
+          "resolution": "unresolved"
+        }
+      },
+      "Application_BeginRequest": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [
+          {
+            "name": "sender",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "any"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "e",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "EventArgs",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      },
+      "ActivityIdHelper": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "WebRequestInfo": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "RegisterContainer": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "protected",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "summary>\n        protected IContainer",
+          "resolution": "unresolved"
+        }
+      },
+      "ContainerBuilder": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "AutofacWebApiDependencyResolver": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "ConfigDataBase": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "private",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/MvcApplication"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+    "sourceLines": [
+      21,
+      36
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+      "startLine": 21,
+      "endLine": 36,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "PaginatedItemsViewModel": {
+    "id": "PaginatedItemsViewModel",
+    "canonicalUri": "spec://app/classes/class/PaginatedItemsViewModel",
+    "name": "PaginatedItemsViewModel",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "diBindings": [
+      {
+        "targetMember": "data",
+        "token": "IEnumerable",
+        "mechanism": "dotnet-service-collection",
+        "scope": "unknown"
+      }
+    ],
+    "fields": {
+      "ActualPage": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+          }
+        }
+      },
+      "ItemsPerPage": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+          }
+        }
+      },
+      "TotalItems": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+          }
+        }
+      },
+      "TotalPages": {
+        "type": {
+          "kind": "scalar",
+          "scalar": "int64"
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+          }
+        }
+      },
+      "Data": {
+        "type": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "TEntity",
+            "resolution": "unresolved"
+          }
+        },
+        "semantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable",
+          "provenance": {
+            "authority": "ast-declared",
+            "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+          }
+        }
+      }
+    },
+    "methods": {
+      "constructor": {
+        "kind": "constructor",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/PaginatedItemsViewModel"
+        },
+        "parameters": [
+          {
+            "name": "pageIndex",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "pageSize",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "count",
+            "passingMode": "positional",
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          },
+          {
+            "name": "data",
+            "passingMode": "injected-dependency",
+            "type": {
+              "kind": "array",
+              "element": {
+                "kind": "ref",
+                "target": "TEntity",
+                "resolution": "unresolved"
+              }
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        },
+        "diBindings": [
+          {
+            "targetMember": "data",
+            "token": "IEnumerable",
+            "mechanism": "dotnet-service-collection",
+            "scope": "unknown"
+          }
+        ]
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs",
+    "sourceLines": [
+      6,
+      26
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs",
+      "startLine": 6,
+      "endLine": 26,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "PreconfiguredData": {
+    "id": "PreconfiguredData",
+    "canonicalUri": "spec://app/classes/class/PreconfiguredData",
+    "name": "PreconfiguredData",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "GetPreconfiguredCatalogItems": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/PreconfiguredData"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogItem",
+            "canonicalUri": "spec://app/classes/class/CatalogItem",
+            "specPointer": "#/classes/CatalogItem",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "GetPreconfiguredCatalogBrands": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/PreconfiguredData"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogBrand",
+            "canonicalUri": "spec://app/classes/class/CatalogBrand",
+            "specPointer": "#/classes/CatalogBrand",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CatalogBrand": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/PreconfiguredData"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      },
+      "GetPreconfiguredCatalogTypes": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/PreconfiguredData"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "array",
+          "element": {
+            "kind": "ref",
+            "target": "CatalogType",
+            "canonicalUri": "spec://app/classes/class/CatalogType",
+            "specPointer": "#/classes/CatalogType",
+            "resolution": "resolved"
+          }
+        }
+      },
+      "CatalogType": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/PreconfiguredData"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "ref",
+          "target": "new",
+          "resolution": "unresolved"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs",
+    "sourceLines": [
+      8,
+      51
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs",
+      "startLine": 8,
+      "endLine": 51,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "RouteConfig": {
+    "id": "RouteConfig",
+    "canonicalUri": "spec://app/classes/class/RouteConfig",
+    "name": "RouteConfig",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "RegisterRoutes": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": true,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "static",
+          "ownerClassUri": "spec://app/classes/class/RouteConfig"
+        },
+        "parameters": [
+          {
+            "name": "routes",
+            "passingMode": "positional",
+            "type": {
+              "kind": "ref",
+              "target": "RouteCollection",
+              "resolution": "unresolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null"
+            }
+          }
+        ],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "void"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/App_Start/RouteConfig.cs",
+    "sourceLines": [
+      6,
+      19
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/App_Start/RouteConfig.cs",
+      "startLine": 6,
+      "endLine": 19,
+      "extractor": "symbol-table-resolver"
+    }
+  },
+  "WebRequestInfo": {
+    "id": "WebRequestInfo",
+    "canonicalUri": "spec://app/classes/class/WebRequestInfo",
+    "name": "WebRequestInfo",
+    "kind": "class",
+    "language": "csharp",
+    "extends": [],
+    "implements": [],
+    "lifecycleScope": "unknown",
+    "fields": {},
+    "methods": {
+      "ToString": {
+        "kind": "method",
+        "language": "csharp",
+        "async": false,
+        "generator": false,
+        "streaming": false,
+        "static": false,
+        "abstract": false,
+        "visibility": "public",
+        "receiver": {
+          "kind": "instance",
+          "ownerClassUri": "spec://app/classes/class/WebRequestInfo"
+        },
+        "parameters": [],
+        "returns": {
+          "kind": "scalar",
+          "scalar": "string"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+    "sourceLines": [
+      107,
+      122
+    ],
+    "provenance": {
+      "authority": "ast-declared",
+      "sourceFile": "src/eShopLegacyMVC/Global.asax.cs",
+      "startLine": 107,
+      "endLine": 122,
+      "extractor": "symbol-table-resolver"
+    }
+  }
+}

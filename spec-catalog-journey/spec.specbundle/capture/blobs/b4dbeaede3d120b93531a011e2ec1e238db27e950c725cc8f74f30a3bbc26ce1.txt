@@ -1,0 +1,5 @@
+        public CatalogService(CatalogDBContext db, CatalogItemHiLoGenerator indexGenerator)
+        {
+            this.db = db;
+            this.indexGenerator = indexGenerator;
+        }

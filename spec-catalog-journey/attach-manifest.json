@@ -1,0 +1,2317 @@
+{
+  "manifestVersion": "1.0.0",
+  "generatedAt": "2026-12-02T22:07:22.723Z",
+  "sourceRoot": "/data/specsuite/workshop-runs/src/eshop-catalog-journey",
+  "entries": [
+    {
+      "entityId": "ent-model-66290a9d217a",
+      "entityKind": "model",
+      "entityName": "CatalogBrand",
+      "entityPath": "models.CatalogBrand",
+      "specPath": "#/models/CatalogBrand",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "symbols": [
+        "CatalogBrand"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogBrand.cs:7-7",
+      "fingerprints": [
+        "5a88bdf6cc703d7632fce0c1e658c86a9a5f204c"
+      ]
+    },
+    {
+      "entityId": "ent-model-0013c7794b4b",
+      "entityKind": "model",
+      "entityName": "CatalogItem",
+      "entityPath": "models.CatalogItem",
+      "specPath": "#/models/CatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "symbols": [
+        "CatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogItem.cs:5-5",
+      "fingerprints": [
+        "93010192b646c829f7a8d076ac2d9af2d95282b5"
+      ]
+    },
+    {
+      "entityId": "ent-model-d8ffa94c35df",
+      "entityKind": "model",
+      "entityName": "CatalogType",
+      "entityPath": "models.CatalogType",
+      "specPath": "#/models/CatalogType",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "symbols": [
+        "CatalogType"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogType.cs:7-7",
+      "fingerprints": [
+        "3f7c9c6accac9f9b73121bcaeb25fc36cfd1a962"
+      ]
+    },
+    {
+      "entityId": "ent-type-15cbd4484614",
+      "entityKind": "type",
+      "entityName": "ICatalogService",
+      "entityPath": "types.ICatalogService",
+      "specPath": "#/types/ICatalogService",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "ICatalogService"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:8-17",
+      "fingerprints": [
+        "52948ad6772f67b3a5856e0fd1ea03e242b8c476"
+      ]
+    },
+    {
+      "entityId": "ent-module-27e0e4044c86",
+      "entityKind": "module",
+      "entityName": "app_start/bundleconfig",
+      "entityPath": "modules.app_start/bundleconfig",
+      "specPath": "#/modules/app_start~1bundleconfig",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/App_Start"
+      ],
+      "symbols": [
+        "app_start/bundleconfig"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start",
+      "fingerprints": [
+        "30223c38f16ddb93c6accfaf99c4f34bc498618e"
+      ]
+    },
+    {
+      "entityId": "ent-function-19fc9d2cd1fe",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "entityPath": "modules.app_start/bundleconfig.functions.eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "specPath": "#/modules/app_start~1bundleconfig/functions/eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/App_Start/BundleConfig.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.BundleConfig.RegisterBundles"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start/BundleConfig.cs:8-30",
+      "fingerprints": [
+        "ed3a118e1acae9617dd9d5976f61c61315fc58e8"
+      ]
+    },
+    {
+      "entityId": "ent-module-5b40016f1240",
+      "entityKind": "module",
+      "entityName": "app_start/filterconfig",
+      "entityPath": "modules.app_start/filterconfig",
+      "specPath": "#/modules/app_start~1filterconfig",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/App_Start"
+      ],
+      "symbols": [
+        "app_start/filterconfig"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start",
+      "fingerprints": [
+        "de205a17bdb3df14319aaa464eb0f221aea87c6e"
+      ]
+    },
+    {
+      "entityId": "ent-function-8604d9593d99",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "entityPath": "modules.app_start/filterconfig.functions.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "specPath": "#/modules/app_start~1filterconfig/functions/eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/App_Start/FilterConfig.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.FilterConfig.RegisterGlobalFilters"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start/FilterConfig.cs:8-11",
+      "fingerprints": [
+        "d1a2a17c37a964b65690141c4db795aa803b67ff"
+      ]
+    },
+    {
+      "entityId": "ent-module-70fd4ef35757",
+      "entityKind": "module",
+      "entityName": "app_start/routeconfig",
+      "entityPath": "modules.app_start/routeconfig",
+      "specPath": "#/modules/app_start~1routeconfig",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/App_Start"
+      ],
+      "symbols": [
+        "app_start/routeconfig"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start",
+      "fingerprints": [
+        "7622932ea8480b7b9aa8cae54998e587c89124ec"
+      ]
+    },
+    {
+      "entityId": "ent-function-65a794f2e09e",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "entityPath": "modules.app_start/routeconfig.functions.eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "specPath": "#/modules/app_start~1routeconfig/functions/eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/App_Start/RouteConfig.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.RouteConfig.RegisterRoutes"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/App_Start/RouteConfig.cs:8-18",
+      "fingerprints": [
+        "94d0b22636f17a6173ce38c70fd8ee8c951aa8f2"
+      ]
+    },
+    {
+      "entityId": "ent-module-10563bda173e",
+      "entityKind": "module",
+      "entityName": "controllers/catalogcontroller",
+      "entityPath": "modules.controllers/catalogcontroller",
+      "specPath": "#/modules/controllers~1catalogcontroller",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers"
+      ],
+      "symbols": [
+        "controllers/catalogcontroller"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers",
+      "fingerprints": [
+        "e8303dc91bbc67aac3e4735be8519c6db439d5fb"
+      ]
+    },
+    {
+      "entityId": "ent-function-f13ff6182e24",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.CatalogController"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:16-19",
+      "fingerprints": [
+        "f9ccf71b1c0b4db92a717130f9929725b5bd411e"
+      ]
+    },
+    {
+      "entityId": "ent-function-4d95bc74879f",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Index",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Index",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Index"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:22-28",
+      "fingerprints": [
+        "163cc7b8153c5335f318428c8effba8377ced257"
+      ]
+    },
+    {
+      "entityId": "ent-function-e435c2bae9ac",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Details",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Details",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Details"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:31-46",
+      "fingerprints": [
+        "d28100d0633e772f70ca586628390f5641c20d78"
+      ]
+    },
+    {
+      "entityId": "ent-function-bb302167aa44",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Create__L49_0"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:49-55",
+      "fingerprints": [
+        "7fc57c6c98a8446f323590f15214ac0a3195ea03"
+      ]
+    },
+    {
+      "entityId": "ent-function-80290142534a",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Create__L60_1"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:60-74",
+      "fingerprints": [
+        "1a1caaa46d3716c49829e6cdab983e455ff18880"
+      ]
+    },
+    {
+      "entityId": "ent-function-57a317ad568c",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:77-93",
+      "fingerprints": [
+        "43acacd5b6fab12949d60d37696eb94ac5b2b164"
+      ]
+    },
+    {
+      "entityId": "ent-function-ae5abdebd08d",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:98-111",
+      "fingerprints": [
+        "8e18d69d99705570deb1e780800de4e4e84f80d1"
+      ]
+    },
+    {
+      "entityId": "ent-function-bda0a79fbd16",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Delete"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:114-129",
+      "fingerprints": [
+        "ac9a4a3a2237642cd98a8123f11808c049f615de"
+      ]
+    },
+    {
+      "entityId": "ent-function-3b9717a2b1c3",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:132-140",
+      "fingerprints": [
+        "acee5f98fc9d9ab95cf2cef8ee92cb4be98222c8"
+      ]
+    },
+    {
+      "entityId": "ent-function-47b16d16f638",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.Dispose"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:142-150",
+      "fingerprints": [
+        "8bc0045217b8c46b6fdfb930560f879c74d95446"
+      ]
+    },
+    {
+      "entityId": "ent-function-5e063129fc4d",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:152-158",
+      "fingerprints": [
+        "936ae12dd40d88ad43c25e69e20f0ec31ad8bcbd"
+      ]
+    },
+    {
+      "entityId": "ent-function-f2a735943a0c",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "entityPath": "modules.controllers/catalogcontroller.functions.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "specPath": "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:160-163",
+      "fingerprints": [
+        "675b9729faf414934b010c92e6024a109e377bce"
+      ]
+    },
+    {
+      "entityId": "ent-module-6188ee973ad1",
+      "entityKind": "module",
+      "entityName": "models/catalogdbcontext",
+      "entityPath": "modules.models/catalogdbcontext",
+      "specPath": "#/modules/models~1catalogdbcontext",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models"
+      ],
+      "symbols": [
+        "models/catalogdbcontext"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models",
+      "fingerprints": [
+        "70bc77b93fffb6bdc36d3ab94cb3da77842b8c3d"
+      ]
+    },
+    {
+      "entityId": "ent-function-2b8494a641b4",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "entityPath": "modules.models/catalogdbcontext.functions.eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "specPath": "#/modules/models~1catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogDBContext.cs:10-12",
+      "fingerprints": [
+        "337740b857551aadb93bc95643893f3795e4d1fa"
+      ]
+    },
+    {
+      "entityId": "ent-function-249fa4a21ff5",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "entityPath": "modules.models/catalogdbcontext.functions.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "specPath": "#/modules/models~1catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogDBContext.cs:20-27",
+      "fingerprints": [
+        "e328ce92efbffea98686b7e35a148b40f705d3d5"
+      ]
+    },
+    {
+      "entityId": "ent-function-9e315f7c2878",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "entityPath": "modules.models/catalogdbcontext.functions.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "specPath": "#/modules/models~1catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogDBContext.cs:29-41",
+      "fingerprints": [
+        "01f3ee22eb94e3c83cb0f1ddce996268f4271f98"
+      ]
+    },
+    {
+      "entityId": "ent-function-beb28daf69c2",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "entityPath": "modules.models/catalogdbcontext.functions.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "specPath": "#/modules/models~1catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogDBContext.cs:43-55",
+      "fingerprints": [
+        "772f19636c0d8ec104065c92814368d5404ef460"
+      ]
+    },
+    {
+      "entityId": "ent-function-7dc9a10dffbe",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "entityPath": "modules.models/catalogdbcontext.functions.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "specPath": "#/modules/models~1catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogDBContext.cs:57-86",
+      "fingerprints": [
+        "3eac5e643ac18b55d95570afc6d9d30d0e500a20"
+      ]
+    },
+    {
+      "entityId": "ent-module-0dd77e0727eb",
+      "entityKind": "module",
+      "entityName": "models/catalogitem",
+      "entityPath": "modules.models/catalogitem",
+      "specPath": "#/modules/models~1catalogitem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models"
+      ],
+      "symbols": [
+        "models/catalogitem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models",
+      "fingerprints": [
+        "bb26a2c629e7b0ed97bc794a8895f5a811c9245c"
+      ]
+    },
+    {
+      "entityId": "ent-function-e2045f9620e8",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "entityPath": "modules.models/catalogitem.functions.eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "specPath": "#/modules/models~1catalogitem/functions/eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogItem.CatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogItem.cs:10-13",
+      "fingerprints": [
+        "d9edd358c9ac05fcec3f95fa37e1426b4404be44"
+      ]
+    },
+    {
+      "entityId": "ent-module-cc0fd5de66da",
+      "entityKind": "module",
+      "entityName": "models/catalogitemhilogenerator",
+      "entityPath": "modules.models/catalogitemhilogenerator",
+      "specPath": "#/modules/models~1catalogitemhilogenerator",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models"
+      ],
+      "symbols": [
+        "models/catalogitemhilogenerator"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models",
+      "fingerprints": [
+        "05aa7fc3489046ce8be513aea0a58105d12ef25c"
+      ]
+    },
+    {
+      "entityId": "ent-function-3f69715ba5c7",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "entityPath": "modules.models/catalogitemhilogenerator.functions.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "specPath": "#/modules/models~1catalogitemhilogenerator/functions/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs:16-33",
+      "fingerprints": [
+        "aff945a29a4c85ef4a89cae86fb5819c30a443b8"
+      ]
+    },
+    {
+      "entityId": "ent-module-156c8d266821",
+      "entityKind": "module",
+      "entityName": "infrastructure/catalogdbinitializer",
+      "entityPath": "modules.infrastructure/catalogdbinitializer",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure"
+      ],
+      "symbols": [
+        "infrastructure/catalogdbinitializer"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure",
+      "fingerprints": [
+        "95de413f8488231ad1d1defbddba4a783aff5b5c"
+      ]
+    },
+    {
+      "entityId": "ent-function-d71f32a308cf",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:26-30",
+      "fingerprints": [
+        "6ba7208d84b62ead0800608dc47b0ad82ff7ecac"
+      ]
+    },
+    {
+      "entityId": "ent-function-d4ca7397116f",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:32-43",
+      "fingerprints": [
+        "cab673c7e5928bce65dd3c3a760154ea46af08c7"
+      ]
+    },
+    {
+      "entityId": "ent-function-28614b44f2d6",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:45-60",
+      "fingerprints": [
+        "6e21bbc6ee862ec830591c1d21bedccd85732bb9"
+      ]
+    },
+    {
+      "entityId": "ent-function-ec90cbae84ae",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:62-77",
+      "fingerprints": [
+        "bc120c8d69723c7af35acbd696e551ad88b12c1a"
+      ]
+    },
+    {
+      "entityId": "ent-function-d899d4ba3323",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:79-93",
+      "fingerprints": [
+        "b119e3f473a0f27a57eaafa1545863ef848a6add"
+      ]
+    },
+    {
+      "entityId": "ent-function-bf106ad2e348",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:95-114",
+      "fingerprints": [
+        "a716b3b84f8d001f7abb66897c34339844b43885"
+      ]
+    },
+    {
+      "entityId": "ent-function-0d28c3e25288",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:116-129",
+      "fingerprints": [
+        "c539108462a65663bd0a20c5815d59f0aa0b2230"
+      ]
+    },
+    {
+      "entityId": "ent-function-61df5be9531a",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:131-150",
+      "fingerprints": [
+        "56b92a508f7ac314184aeade58a49feae4baebe6"
+      ]
+    },
+    {
+      "entityId": "ent-function-4e38ad7a5ca7",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:152-165",
+      "fingerprints": [
+        "824ffb29a686aabc46a0931229f3431d692fe315"
+      ]
+    },
+    {
+      "entityId": "ent-function-e44e91351c3d",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:167-190",
+      "fingerprints": [
+        "a0f677b7fd11e42c2cd0c9f6a440442f76cc02d3"
+      ]
+    },
+    {
+      "entityId": "ent-function-455007d99fcb",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:192-296",
+      "fingerprints": [
+        "518a2007a27b0bee55a2425e6eb8010e75976a9e"
+      ]
+    },
+    {
+      "entityId": "ent-function-f57481377c39",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:298-324",
+      "fingerprints": [
+        "07ba58a1749875c01db771475e3363f1cee873e8"
+      ]
+    },
+    {
+      "entityId": "ent-function-7efbb1c7af91",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:326-331",
+      "fingerprints": [
+        "572fc24ba624d8341a926edd9d43c0b774c6b1df"
+      ]
+    },
+    {
+      "entityId": "ent-function-f9a2eace071c",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:333-337",
+      "fingerprints": [
+        "2ea6f03ec915a228997cf6c78331da914e03d1dc"
+      ]
+    },
+    {
+      "entityId": "ent-function-1ced72aeda20",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "entityPath": "modules.infrastructure/catalogdbinitializer.functions.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "specPath": "#/modules/infrastructure~1catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs:339-354",
+      "fingerprints": [
+        "5c15dd4c896703b83c81388a4ba6f574fa2a2dd8"
+      ]
+    },
+    {
+      "entityId": "ent-module-648d1d663017",
+      "entityKind": "module",
+      "entityName": "infrastructure/preconfigureddata",
+      "entityPath": "modules.infrastructure/preconfigureddata",
+      "specPath": "#/modules/infrastructure~1preconfigureddata",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure"
+      ],
+      "symbols": [
+        "infrastructure/preconfigureddata"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure",
+      "fingerprints": [
+        "f7fe77464c83e369c32e4ea3c11b1999b9681292"
+      ]
+    },
+    {
+      "entityId": "ent-function-b056c8846b8f",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "entityPath": "modules.infrastructure/preconfigureddata.functions.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "specPath": "#/modules/infrastructure~1preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs:10-27",
+      "fingerprints": [
+        "d66592d2d46c52ac4fb1646bc26e3be4493b1e7e"
+      ]
+    },
+    {
+      "entityId": "ent-function-bafa19efe60b",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "entityPath": "modules.infrastructure/preconfigureddata.functions.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "specPath": "#/modules/infrastructure~1preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs:29-39",
+      "fingerprints": [
+        "781ec4d7a2e63129f5dbfd12e5db72cc05e66045"
+      ]
+    },
+    {
+      "entityId": "ent-function-30afbf42cc9f",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "entityPath": "modules.infrastructure/preconfigureddata.functions.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "specPath": "#/modules/infrastructure~1preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs:41-50",
+      "fingerprints": [
+        "f79767c2f6bfef9de6172b3468620a8d9f541e2a"
+      ]
+    },
+    {
+      "entityId": "ent-module-84f0a8b9b2b2",
+      "entityKind": "module",
+      "entityName": "modules/applicationmodule",
+      "entityPath": "modules.modules/applicationmodule",
+      "specPath": "#/modules/modules~1applicationmodule",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Modules"
+      ],
+      "symbols": [
+        "modules/applicationmodule"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Modules",
+      "fingerprints": [
+        "4da79e5251b61ee45fb6c33e8924e2e7bc358cab"
+      ]
+    },
+    {
+      "entityId": "ent-function-08da174a14f1",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "entityPath": "modules.modules/applicationmodule.functions.eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "specPath": "#/modules/modules~1applicationmodule/functions/eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Modules/ApplicationModule.cs:12-15",
+      "fingerprints": [
+        "b82f19a7d539eb5c50946ddd6548e13e026a7a53"
+      ]
+    },
+    {
+      "entityId": "ent-function-aaaff45bc0e3",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "entityPath": "modules.modules/applicationmodule.functions.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "specPath": "#/modules/modules~1applicationmodule/functions/eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Modules.ApplicationModule.Load"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Modules/ApplicationModule.cs:16-31",
+      "fingerprints": [
+        "8599b427ee92ef72827f700a20f9e04cee0c4842"
+      ]
+    },
+    {
+      "entityId": "ent-module-340097e72f37",
+      "entityKind": "module",
+      "entityName": "services/catalogservice",
+      "entityPath": "modules.services/catalogservice",
+      "specPath": "#/modules/services~1catalogservice",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services"
+      ],
+      "symbols": [
+        "services/catalogservice"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services",
+      "fingerprints": [
+        "c9acb5b00de43acf11bd157094c0a6c6c51db6b2"
+      ]
+    },
+    {
+      "entityId": "ent-function-be9741427854",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.CatalogService"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:15-19",
+      "fingerprints": [
+        "34576ddc98a02d3b120eef364e92730a93e51f05"
+      ]
+    },
+    {
+      "entityId": "ent-function-ac323d631c02",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "mode": "attached-strong",
+      "confidence": 0.96,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:21-35",
+      "fingerprints": [
+        "ddae68baaa98df836216b76623d73beba65be778"
+      ]
+    },
+    {
+      "entityId": "ent-function-a8e7a2081b39",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.FindCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:37-40",
+      "fingerprints": [
+        "476e89e15b24f36532973c6ff56905331251e1f0"
+      ]
+    },
+    {
+      "entityId": "ent-function-0e61d90158a2",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.GetCatalogTypes"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:41-44",
+      "fingerprints": [
+        "d6cb8cebfb31ee6f77b06997895350f48b974ce6"
+      ]
+    },
+    {
+      "entityId": "ent-function-bd110aa75ed1",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.GetCatalogBrands"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:46-49",
+      "fingerprints": [
+        "a025d807d13936c0b5d715fa9758f7c6826ce0d1"
+      ]
+    },
+    {
+      "entityId": "ent-function-e95442a2b747",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.CreateCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:51-56",
+      "fingerprints": [
+        "9691311ac446b99eba2c0fa8be2d49a42885086f"
+      ]
+    },
+    {
+      "entityId": "ent-function-2d86deec1a00",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:58-62",
+      "fingerprints": [
+        "bacb8369abda6805425906523add334e9e99e64c"
+      ]
+    },
+    {
+      "entityId": "ent-function-3054802a98bb",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:64-68",
+      "fingerprints": [
+        "8744bf48679617663f6d199f68a235e85aaa4f79"
+      ]
+    },
+    {
+      "entityId": "ent-function-ecb7201980b4",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CatalogService.Dispose",
+      "entityPath": "modules.services/catalogservice.functions.eShopLegacyMVC.Services.CatalogService.Dispose",
+      "specPath": "#/modules/services~1catalogservice/functions/eShopLegacyMVC.Services.CatalogService.Dispose",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CatalogService.Dispose"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/CatalogService.cs:70-73",
+      "fingerprints": [
+        "040c84bce134f061a4c1c304085c713316730047"
+      ]
+    },
+    {
+      "entityId": "ent-module-d418420af78f",
+      "entityKind": "module",
+      "entityName": "services/icatalogservice",
+      "entityPath": "modules.services/icatalogservice",
+      "specPath": "#/modules/services~1icatalogservice",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Services"
+      ],
+      "symbols": [
+        "services/icatalogservice"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services",
+      "fingerprints": [
+        "83fb72927fe4e6b5609c3eda16b2638207db2af5"
+      ]
+    },
+    {
+      "entityId": "ent-function-fc419b70d7d6",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.FindCatalogItem",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.FindCatalogItem",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.FindCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.FindCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:10-10",
+      "fingerprints": [
+        "af929a86777dc83c66a2aa03be15f52fddd441b8"
+      ]
+    },
+    {
+      "entityId": "ent-function-e2a94ce8695b",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.GetCatalogBrands",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.GetCatalogBrands",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogBrands",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.GetCatalogBrands"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:11-11",
+      "fingerprints": [
+        "0ec6238f84bbd188e94d31c8e29c4570221a374d"
+      ]
+    },
+    {
+      "entityId": "ent-function-3ae1b231f0c3",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.GetCatalogItemsPaginated"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:12-12",
+      "fingerprints": [
+        "dd98475f5187208c9b0c2b0f5a2ae98677f3bc38"
+      ]
+    },
+    {
+      "entityId": "ent-function-6e720f4165c5",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.GetCatalogTypes",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.GetCatalogTypes",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogTypes",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.GetCatalogTypes"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:13-13",
+      "fingerprints": [
+        "4464aea7d73ad6f2a76e7dd5dd107ec2bc86c6bd"
+      ]
+    },
+    {
+      "entityId": "ent-function-1f80156ea825",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.CreateCatalogItem",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.CreateCatalogItem",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.CreateCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.CreateCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:14-14",
+      "fingerprints": [
+        "b15468a4d4caa7a3f1c07870eca71d3a5a200502"
+      ]
+    },
+    {
+      "entityId": "ent-function-74551720418c",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.UpdateCatalogItem",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.UpdateCatalogItem",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.UpdateCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.UpdateCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:15-15",
+      "fingerprints": [
+        "d7d967b73e98a8a6e19687dbb49c3e0dc14a93c7"
+      ]
+    },
+    {
+      "entityId": "ent-function-3542a13b13db",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.Services.RemoveCatalogItem",
+      "entityPath": "modules.services/icatalogservice.functions.eShopLegacyMVC.Services.RemoveCatalogItem",
+      "specPath": "#/modules/services~1icatalogservice/functions/eShopLegacyMVC.Services.RemoveCatalogItem",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.Services.RemoveCatalogItem"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Services/ICatalogService.cs:16-16",
+      "fingerprints": [
+        "583545a382fe2533ecc2247a28f662d2ac94b86a"
+      ]
+    },
+    {
+      "entityId": "ent-module-14f33836cf49",
+      "entityKind": "module",
+      "entityName": "viewmodel/paginateditemsviewmodel",
+      "entityPath": "modules.viewmodel/paginateditemsviewmodel",
+      "specPath": "#/modules/viewmodel~1paginateditemsviewmodel",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/ViewModel"
+      ],
+      "symbols": [
+        "viewmodel/paginateditemsviewmodel"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/ViewModel",
+      "fingerprints": [
+        "db34feff471ff4460d5a2881496482a3310cefc4"
+      ]
+    },
+    {
+      "entityId": "ent-function-a3f17c097ef1",
+      "entityKind": "function",
+      "entityName": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "entityPath": "modules.viewmodel/paginateditemsviewmodel.functions.eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "specPath": "#/modules/viewmodel~1paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+      ],
+      "symbols": [
+        "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs:18-25",
+      "fingerprints": [
+        "1857c7618fcf45e321a71c87621780ac21421aa5"
+      ]
+    },
+    {
+      "entityId": "ent-module-5a7ad79188dd",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/eshoplegacymvc",
+      "entityPath": "modules.eshoplegacymvc/eshoplegacymvc",
+      "specPath": "#/modules/eshoplegacymvc~1eshoplegacymvc",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC"
+      ],
+      "symbols": [
+        "eshoplegacymvc/eshoplegacymvc"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC",
+      "fingerprints": [
+        "80f239ef5cfe59c93aef5bf44ecb8e183adf9179"
+      ]
+    },
+    {
+      "entityId": "ent-function-fb54115b9183",
+      "entityKind": "function",
+      "entityName": "MvcBuildViews",
+      "entityPath": "modules.eshoplegacymvc/eshoplegacymvc.functions.MvcBuildViews",
+      "specPath": "#/modules/eshoplegacymvc~1eshoplegacymvc/functions/MvcBuildViews",
+      "mode": "attached-weak",
+      "confidence": 0.6,
+      "files": [
+        "src/eShopLegacyMVC/eShopLegacyMVC.csproj"
+      ],
+      "symbols": [
+        "MvcBuildViews"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/eShopLegacyMVC.csproj:485-487",
+      "fingerprints": [
+        "3eae38728e9f6df82ead7d462f9a25dedc42069f"
+      ]
+    },
+    {
+      "entityId": "ent-module-ec31edc52cfa",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/applicationinsights",
+      "entityPath": "modules.eshoplegacymvc/applicationinsights",
+      "specPath": "#/modules/eshoplegacymvc~1applicationinsights",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/ApplicationInsights.config"
+      ],
+      "symbols": [
+        "eshoplegacymvc/applicationinsights"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/ApplicationInsights.config",
+      "fingerprints": [
+        "9afa04a8a99928d15dd9a2ec3d573ed97dc7506b"
+      ]
+    },
+    {
+      "entityId": "ent-module-a8dfe177891d",
+      "entityKind": "module",
+      "entityName": "models/catalogbrand",
+      "entityPath": "modules.models/catalogbrand",
+      "specPath": "#/modules/models~1catalogbrand",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "symbols": [
+        "models/catalogbrand"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+      "fingerprints": [
+        "2a6292edb8339b115735de0e8deac4dee3f856e0"
+      ]
+    },
+    {
+      "entityId": "ent-module-3016cc8419e5",
+      "entityKind": "module",
+      "entityName": "models/catalogtype",
+      "entityPath": "modules.models/catalogtype",
+      "specPath": "#/modules/models~1catalogtype",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "symbols": [
+        "models/catalogtype"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/CatalogType.cs",
+      "fingerprints": [
+        "a77d19dc7506a8addff8778324908e9a8fe4b24e"
+      ]
+    },
+    {
+      "entityId": "ent-module-91c8a9024ac1",
+      "entityKind": "module",
+      "entityName": "infrastructure/dbo-catalog_brand_hilo-sequence",
+      "entityPath": "modules.infrastructure/dbo-catalog_brand_hilo-sequence",
+      "specPath": "#/modules/infrastructure~1dbo-catalog_brand_hilo-sequence",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_brand_hilo.Sequence.sql"
+      ],
+      "symbols": [
+        "infrastructure/dbo-catalog_brand_hilo-sequence"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_brand_hilo.Sequence.sql",
+      "fingerprints": [
+        "66ca036d029f631271799ee3837554ad61f99d6d"
+      ]
+    },
+    {
+      "entityId": "ent-module-440cc1edd607",
+      "entityKind": "module",
+      "entityName": "infrastructure/dbo-catalog_hilo-sequence",
+      "entityPath": "modules.infrastructure/dbo-catalog_hilo-sequence",
+      "specPath": "#/modules/infrastructure~1dbo-catalog_hilo-sequence",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_hilo.Sequence.sql"
+      ],
+      "symbols": [
+        "infrastructure/dbo-catalog_hilo-sequence"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_hilo.Sequence.sql",
+      "fingerprints": [
+        "86d53bd5c1eb6ca0e4967bd17b7273cc11ac4d4c"
+      ]
+    },
+    {
+      "entityId": "ent-module-54168e250b66",
+      "entityKind": "module",
+      "entityName": "infrastructure/dbo-catalog_type_hilo-sequence",
+      "entityPath": "modules.infrastructure/dbo-catalog_type_hilo-sequence",
+      "specPath": "#/modules/infrastructure~1dbo-catalog_type_hilo-sequence",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_type_hilo.Sequence.sql"
+      ],
+      "symbols": [
+        "infrastructure/dbo-catalog_type_hilo-sequence"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_type_hilo.Sequence.sql",
+      "fingerprints": [
+        "231b19079d5f8ed579d07cb5f2e3d87e6d4d7702"
+      ]
+    },
+    {
+      "entityId": "ent-module-121d78d15a8c",
+      "entityKind": "module",
+      "entityName": "properties/assemblyinfo",
+      "entityPath": "modules.properties/assemblyinfo",
+      "specPath": "#/modules/properties~1assemblyinfo",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Properties/AssemblyInfo.cs"
+      ],
+      "symbols": [
+        "properties/assemblyinfo"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Properties/AssemblyInfo.cs",
+      "fingerprints": [
+        "ad9135acce2abb67a2ed3ddc8cf08697af0f9617"
+      ]
+    },
+    {
+      "entityId": "ent-module-dd10e7994a6d",
+      "entityKind": "module",
+      "entityName": "catalog/catalogtable",
+      "entityPath": "modules.catalog/catalogtable",
+      "specPath": "#/modules/catalog~1catalogtable",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml"
+      ],
+      "symbols": [
+        "catalog/catalogtable"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml",
+      "fingerprints": [
+        "e3817278b81a80081fc53e1fd0e054dd384f2635"
+      ]
+    },
+    {
+      "entityId": "ent-module-fb0a80be8e2d",
+      "entityKind": "module",
+      "entityName": "catalog/create",
+      "entityPath": "modules.catalog/create",
+      "specPath": "#/modules/catalog~1create",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Create.cshtml"
+      ],
+      "symbols": [
+        "catalog/create"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Create.cshtml",
+      "fingerprints": [
+        "6ddcb6efd041de77c922a92f2b66ebc35903b7b9"
+      ]
+    },
+    {
+      "entityId": "ent-module-40c299cea429",
+      "entityKind": "module",
+      "entityName": "catalog/delete",
+      "entityPath": "modules.catalog/delete",
+      "specPath": "#/modules/catalog~1delete",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml"
+      ],
+      "symbols": [
+        "catalog/delete"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml",
+      "fingerprints": [
+        "91c994e2c096eb8e2c3839c8a9db17b6b389bd05"
+      ]
+    },
+    {
+      "entityId": "ent-module-343ee87f78ce",
+      "entityKind": "module",
+      "entityName": "catalog/details",
+      "entityPath": "modules.catalog/details",
+      "specPath": "#/modules/catalog~1details",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Details.cshtml"
+      ],
+      "symbols": [
+        "catalog/details"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Details.cshtml",
+      "fingerprints": [
+        "5acf8ab764a3e3a47ced9fffb062a5565aed5b6f"
+      ]
+    },
+    {
+      "entityId": "ent-module-0fa862322a16",
+      "entityKind": "module",
+      "entityName": "catalog/edit",
+      "entityPath": "modules.catalog/edit",
+      "specPath": "#/modules/catalog~1edit",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml"
+      ],
+      "symbols": [
+        "catalog/edit"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml",
+      "fingerprints": [
+        "6dfc0b4289bce093c6806b713cfabb4cd45df07e"
+      ]
+    },
+    {
+      "entityId": "ent-module-aace9567823f",
+      "entityKind": "module",
+      "entityName": "catalog/index",
+      "entityPath": "modules.catalog/index",
+      "specPath": "#/modules/catalog~1index",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Index.cshtml"
+      ],
+      "symbols": [
+        "catalog/index"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Index.cshtml",
+      "fingerprints": [
+        "47f3683fea48f4df44651966b3284f276161b34a"
+      ]
+    },
+    {
+      "entityId": "ent-module-a6e41e4faf29",
+      "entityKind": "module",
+      "entityName": "shared/error",
+      "entityPath": "modules.shared/error",
+      "specPath": "#/modules/shared~1error",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Shared/Error.cshtml"
+      ],
+      "symbols": [
+        "shared/error"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Shared/Error.cshtml",
+      "fingerprints": [
+        "531a1fda2712329b2ad03564bc2e65b49e0562ee"
+      ]
+    },
+    {
+      "entityId": "ent-module-2d1bc1387557",
+      "entityKind": "module",
+      "entityName": "shared/_layout",
+      "entityPath": "modules.shared/_layout",
+      "specPath": "#/modules/shared~1_layout",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml"
+      ],
+      "symbols": [
+        "shared/_layout"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml",
+      "fingerprints": [
+        "8282734932c733556b5eb00039de51ac235d2d99"
+      ]
+    },
+    {
+      "entityId": "ent-module-569c6150bb44",
+      "entityKind": "module",
+      "entityName": "views/_viewstart",
+      "entityPath": "modules.views/_viewstart",
+      "specPath": "#/modules/views~1_viewstart",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/_ViewStart.cshtml"
+      ],
+      "symbols": [
+        "views/_viewstart"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/_ViewStart.cshtml",
+      "fingerprints": [
+        "2b85d1bace927e90d87cd6d4065dfad3bf96904a"
+      ]
+    },
+    {
+      "entityId": "ent-module-82f0316ea733",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/web-debug",
+      "entityPath": "modules.eshoplegacymvc/web-debug",
+      "specPath": "#/modules/eshoplegacymvc~1web-debug",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Web.Debug.config"
+      ],
+      "symbols": [
+        "eshoplegacymvc/web-debug"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Web.Debug.config",
+      "fingerprints": [
+        "76943c1e19d24f8c1f58c34dcb469925b210a0fa"
+      ]
+    },
+    {
+      "entityId": "ent-module-7c0f1fb86cb8",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/web-release",
+      "entityPath": "modules.eshoplegacymvc/web-release",
+      "specPath": "#/modules/eshoplegacymvc~1web-release",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Web.Release.config"
+      ],
+      "symbols": [
+        "eshoplegacymvc/web-release"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Web.Release.config",
+      "fingerprints": [
+        "fc0a1d8f52f3126186c33a96e24e09d5f7d4261c"
+      ]
+    },
+    {
+      "entityId": "ent-module-bebe1e8f30b1",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/log4net",
+      "entityPath": "modules.eshoplegacymvc/log4net",
+      "specPath": "#/modules/eshoplegacymvc~1log4net",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/log4Net.xml"
+      ],
+      "symbols": [
+        "eshoplegacymvc/log4net"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/log4Net.xml",
+      "fingerprints": [
+        "5cb69300ead49d33ec6d9cad44755f948c161370"
+      ]
+    },
+    {
+      "entityId": "ent-module-6e0b09fce07e",
+      "entityKind": "module",
+      "entityName": "eshoplegacymvc/packages",
+      "entityPath": "modules.eshoplegacymvc/packages",
+      "specPath": "#/modules/eshoplegacymvc~1packages",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/packages.config"
+      ],
+      "symbols": [
+        "eshoplegacymvc/packages"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/packages.config",
+      "fingerprints": [
+        "7a1fbcec7a8fc3c573ead7423f6d7ecd8d5a15db"
+      ]
+    },
+    {
+      "entityId": "ent-route-80426b4f8bc8",
+      "entityKind": "route",
+      "entityName": "POST /",
+      "entityPath": "routes.api.endpoints.0",
+      "specPath": "#/routes/api/endpoints/0",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "$ref: '#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1'"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:60-74",
+      "fingerprints": [
+        "aa7f3a68b6f70c96897690cfdb8176e76b332323"
+      ]
+    },
+    {
+      "entityId": "ent-route-69daffe40c4b",
+      "entityKind": "route",
+      "entityName": "POST /",
+      "entityPath": "routes.api.endpoints.1",
+      "specPath": "#/routes/api/endpoints/1",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "$ref: '#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1'"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:98-111",
+      "fingerprints": [
+        "af8ccfc62f515b0355b233b0bd118b4c4dec5547"
+      ]
+    },
+    {
+      "entityId": "ent-route-0168db22ff79",
+      "entityKind": "route",
+      "entityName": "POST /",
+      "entityPath": "routes.api.endpoints.2",
+      "specPath": "#/routes/api/endpoints/2",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "symbols": [
+        "$ref: '#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed'"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Controllers/CatalogController.cs:132-140",
+      "fingerprints": [
+        "186d03f9c99bcfc479e06d4cb52262f4f6e267b9"
+      ]
+    },
+    {
+      "entityId": "ent-component-12df060c5b1e",
+      "entityKind": "component",
+      "entityName": "CatalogTable",
+      "entityPath": "components.pages.CatalogTable",
+      "specPath": "#/components/pages/CatalogTable",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml"
+      ],
+      "symbols": [
+        "CatalogTable"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml:1-81",
+      "fingerprints": [
+        "15aad080abbcc842f4de0389f6171ec0701aa1e5"
+      ]
+    },
+    {
+      "entityId": "ent-component-f23b7bf6ad37",
+      "entityKind": "component",
+      "entityName": "Create",
+      "entityPath": "components.pages.Create",
+      "specPath": "#/components/pages/Create",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Create.cshtml"
+      ],
+      "symbols": [
+        "Create"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Create.cshtml:1-105",
+      "fingerprints": [
+        "2a4fed7f52333dc612b0217d9d7d9144ad047065"
+      ]
+    },
+    {
+      "entityId": "ent-component-57193bb0bbda",
+      "entityKind": "component",
+      "entityName": "Delete",
+      "entityPath": "components.pages.Delete",
+      "specPath": "#/components/pages/Delete",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml"
+      ],
+      "symbols": [
+        "Delete"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml:1-102",
+      "fingerprints": [
+        "047bc0ccc8d1d67096429bf006715d2f529a0f9d"
+      ]
+    },
+    {
+      "entityId": "ent-component-75583ff01da1",
+      "entityKind": "component",
+      "entityName": "Details",
+      "entityPath": "components.pages.Details",
+      "specPath": "#/components/pages/Details",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Details.cshtml"
+      ],
+      "symbols": [
+        "Details"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Details.cshtml:1-92",
+      "fingerprints": [
+        "6f9ab846b3044ab8c50e5e42d8391f3561e87281"
+      ]
+    },
+    {
+      "entityId": "ent-component-4cd06652806d",
+      "entityKind": "component",
+      "entityName": "Edit",
+      "entityPath": "components.pages.Edit",
+      "specPath": "#/components/pages/Edit",
+      "mode": "attached-strong",
+      "confidence": 0.96,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml"
+      ],
+      "symbols": [
+        "Edit"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml:1-106",
+      "fingerprints": [
+        "fa40ac399e2dc566a444730a2b436b5037946253"
+      ]
+    },
+    {
+      "entityId": "ent-component-2fc663d84329",
+      "entityKind": "component",
+      "entityName": "Catalog",
+      "entityPath": "components.pages.Catalog",
+      "specPath": "#/components/pages/Catalog",
+      "mode": "attached-strong",
+      "confidence": 0.97,
+      "files": [
+        "src/eShopLegacyMVC/Views/Catalog/Index.cshtml"
+      ],
+      "symbols": [
+        "Catalog"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Catalog/Index.cshtml:1-47",
+      "fingerprints": [
+        "744a8038637f68992b40b363f4dac5cf2f6c9791"
+      ]
+    },
+    {
+      "entityId": "ent-component-f0d9e8a6914e",
+      "entityKind": "component",
+      "entityName": "Error",
+      "entityPath": "components.pages.Error",
+      "specPath": "#/components/pages/Error",
+      "mode": "attached-strong",
+      "confidence": 1,
+      "files": [
+        "src/eShopLegacyMVC/Views/Shared/Error.cshtml"
+      ],
+      "symbols": [
+        "Error"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Shared/Error.cshtml:1-14",
+      "fingerprints": [
+        "257e17ee23ae39264b0ef08b3c7653e4d0810f88"
+      ]
+    },
+    {
+      "entityId": "ent-component-b0a1c709bd9f",
+      "entityKind": "component",
+      "entityName": "Layout",
+      "entityPath": "components.pages.Layout",
+      "specPath": "#/components/pages/Layout",
+      "mode": "attached-strong",
+      "confidence": 0.98,
+      "files": [
+        "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml"
+      ],
+      "symbols": [
+        "Layout"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml:1-48",
+      "fingerprints": [
+        "2c312ffeaabe5adb3ec9ee67667b5ff8b5328479"
+      ]
+    },
+    {
+      "entityId": "ent-component-a09fea972559",
+      "entityKind": "component",
+      "entityName": "ViewStart",
+      "entityPath": "components.pages.ViewStart",
+      "specPath": "#/components/pages/ViewStart",
+      "mode": "attached-strong",
+      "confidence": 0.99,
+      "files": [
+        "src/eShopLegacyMVC/Views/_ViewStart.cshtml"
+      ],
+      "symbols": [
+        "ViewStart"
+      ],
+      "plannerNodes": [],
+      "source": "specforge",
+      "sourceRef": "src/eShopLegacyMVC/Views/_ViewStart.cshtml:1-4",
+      "fingerprints": [
+        "85eb439aefb7d35801f5c8a29c67e1dc243b4a9f"
+      ]
+    }
+  ]
+}

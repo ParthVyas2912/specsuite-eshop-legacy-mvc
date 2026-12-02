@@ -1,0 +1,184 @@
+{
+  "status": "partial",
+  "buildReady": true,
+  "schemaValid": true,
+  "schemaErrors": [],
+  "reconstructionEvidence": {
+    "version": 1,
+    "manifest": ".specforge/evidence/manifest.json",
+    "sourceTreeHash": "4519a85e8d035c0ab6914a8dc83a99b5fc3111d7a2ffb0141c8b96f168a7e7fc",
+    "files": 41,
+    "unavailable": 0
+  },
+  "specBundle": {
+    "manifestPath": "spec.specbundle/manifest.json",
+    "bundleHash": "657a430fcdf157756d8e0b35d50dadd5bf4142acf15c1f05049fb975ed4ae293",
+    "captureBlobs": 60,
+    "shards": 78
+  },
+  "capabilityMatrix": {
+    "version": 1,
+    "authority": "consumer-scoped-capability-assessment",
+    "profiles": {
+      "smith-v5-agentic": {
+        "profileId": "smith-v5-agentic",
+        "status": "ready",
+        "canAdmit": true,
+        "nativeConstructs": [
+          "modules-and-callables",
+          "routes-and-surfaces",
+          "oop-classes-and-di"
+        ],
+        "loweredConstructs": [],
+        "advisoryNotes": [
+          "312 advisory unresolved item(s) retained for owner inspection."
+        ],
+        "blockingIssues": []
+      },
+      "smith-v4-slice": {
+        "profileId": "smith-v4-slice",
+        "status": "ready-with-lowering",
+        "canAdmit": true,
+        "nativeConstructs": [
+          "work-unit-slices"
+        ],
+        "loweredConstructs": [
+          "class-work-units"
+        ],
+        "advisoryNotes": [],
+        "blockingIssues": []
+      },
+      "tinker-living-spec": {
+        "profileId": "tinker-living-spec",
+        "status": "ready",
+        "canAdmit": true,
+        "nativeConstructs": [
+          "immutable-original-planned-revisions",
+          "cross-estate-impact-graph",
+          "vertical-slice-inspector"
+        ],
+        "loweredConstructs": [],
+        "advisoryNotes": [],
+        "blockingIssues": []
+      },
+      "sql-v2-migration": {
+        "profileId": "sql-v2-migration",
+        "status": "requires-input",
+        "canAdmit": false,
+        "nativeConstructs": [],
+        "loweredConstructs": [],
+        "advisoryNotes": [
+          "Application persistence queries detected; attach db-spec.yaml for full DDL/routine migration."
+        ],
+        "blockingIssues": [
+          "Attach db-spec.yaml from analyze-db for live SQL v2 migration."
+        ]
+      },
+      "mainframe-v2": {
+        "profileId": "mainframe-v2",
+        "status": "not-applicable",
+        "canAdmit": false,
+        "nativeConstructs": [],
+        "loweredConstructs": [],
+        "advisoryNotes": [
+          "No COBOL/JCL/CICS/IBM i units present in this specification."
+        ],
+        "blockingIssues": []
+      },
+      "analytics-compiler": {
+        "profileId": "analytics-compiler",
+        "status": "not-applicable",
+        "canAdmit": false,
+        "nativeConstructs": [],
+        "loweredConstructs": [],
+        "advisoryNotes": [
+          "No analytics semantic spec or sourceEstate capture present."
+        ],
+        "blockingIssues": []
+      },
+      "deterministic-dto-codegen": {
+        "profileId": "deterministic-dto-codegen",
+        "status": "ready",
+        "canAdmit": true,
+        "nativeConstructs": [
+          "canonical-type-descriptors"
+        ],
+        "loweredConstructs": [],
+        "advisoryNotes": [],
+        "blockingIssues": []
+      }
+    }
+  },
+  "systemGraphStats": {
+    "nodeCount": 157,
+    "edgeCount": 104,
+    "crossEstateEdgeCount": 31,
+    "byEstate": {
+      "app": 116,
+      "contracts": 1,
+      "db": 7,
+      "requirements": 24,
+      "ui": 9
+    }
+  },
+  "behaviorDiagnostics": {
+    "activities": 35,
+    "features": 35,
+    "capabilities": 5,
+    "unresolvedQuestions": 257,
+    "sourceGaps": 33,
+    "synthesisQuestions": 120,
+    "synthesisBudgetQuestions": 0
+  },
+  "referentialIntegrity": {
+    "totalRefs": 436,
+    "resolvedRefs": 436,
+    "brokenRefs": []
+  },
+  "completeness": {
+    "score": 100,
+    "measures": "transcription-of-extractor-output",
+    "blindSpots": [
+      "commands"
+    ],
+    "coverage": {
+      "functions": {
+        "total": 60,
+        "captured": 60
+      },
+      "routes": {
+        "total": 3,
+        "captured": 3
+      },
+      "commands": {
+        "total": 0,
+        "captured": 0
+      },
+      "components": {
+        "total": 9,
+        "captured": 9
+      },
+      "models": {
+        "total": 3,
+        "captured": 3
+      },
+      "types": {
+        "total": 1,
+        "captured": 1
+      }
+    },
+    "missingEntities": []
+  },
+  "confidenceDistribution": {
+    "high (>0.9)": "99%",
+    "medium (0.7-0.9)": "0%",
+    "low (<0.7)": "1%"
+  },
+  "llm": {
+    "provider": "azure-openai",
+    "model": "gpt-5.4",
+    "totalCalls": 33,
+    "totalTokens": 170718,
+    "scope": "analysis-through-final-validation"
+  }
+}

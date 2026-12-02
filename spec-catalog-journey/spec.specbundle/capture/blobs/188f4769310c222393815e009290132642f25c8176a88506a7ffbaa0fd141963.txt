@@ -1,0 +1,7 @@
+        public ActionResult Create()
+        {
+            _log.Info($"Now loading... /Catalog/Create");
+            ViewBag.CatalogBrandId = new SelectList(service.GetCatalogBrands(), "Id", "Brand");
+            ViewBag.CatalogTypeId = new SelectList(service.GetCatalogTypes(), "Id", "Type");
+            return View(new CatalogItem());
+        }

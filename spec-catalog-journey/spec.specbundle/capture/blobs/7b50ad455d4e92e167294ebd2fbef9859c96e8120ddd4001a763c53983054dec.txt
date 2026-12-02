@@ -1,0 +1,9 @@
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public ActionResult DeleteConfirmed(int id)
+        {
+            _log.Info($"Now processing... /Catalog/DeleteConfirmed?id={id}");
+            CatalogItem catalogItem = service.FindCatalogItem(id);
+            service.RemoveCatalogItem(catalogItem);
+            return RedirectToAction("Index");
+        }

@@ -1,0 +1,3 @@
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>

@@ -1,0 +1,362 @@
+{
+  "0ef5100efb51ab806c0ad11ff195f5cc09d6051502c1a7614aaf00b8f0b24182": {
+    "originPointers": [
+      "#/modules/app_start/bundleconfig/functions/eShopLegacyMVC.BundleConfig.RegisterBundles/sourceCode"
+    ],
+    "length": 1114
+  },
+  "84f085ca990e18870ce90bb8d5d5e22f48832fb13b5af613504057ce58e42f78": {
+    "originPointers": [
+      "#/modules/app_start/filterconfig/functions/eShopLegacyMVC.FilterConfig.RegisterGlobalFilters/sourceCode"
+    ],
+    "length": 153
+  },
+  "bb3706808a91541f1de6ff1ac5937fcaf4700bf6ff0d56d5a0c8214398aa8a70": {
+    "originPointers": [
+      "#/modules/app_start/routeconfig/functions/eShopLegacyMVC.RouteConfig.RegisterRoutes/sourceCode"
+    ],
+    "length": 423
+  },
+  "9fa1bfae8b08dc1a596aec27735822cad9a68bb2570320d6f927d89a99a97f4e": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.CatalogController/sourceCode"
+    ],
+    "length": 113
+  },
+  "b76b735cf0a224f98e30b2e4f0c0ced55d7bc5226a1e44e36613d3925e14df14": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Index/sourceCode"
+    ],
+    "length": 374
+  },
+  "7715bc96a582f369f815263b60122f5c824c17356edde56b97e0d818cd3270d7": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Details/sourceCode"
+    ],
+    "length": 523
+  },
+  "188f4769310c222393815e009290132642f25c8176a88506a7ffbaa0fd141963": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L49_0/sourceCode"
+    ],
+    "length": 347
+  },
+  "8466d821658a77d784dcc010c2f2ab2648395d3b76fc40177b40fd24533c5b8f": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sourceCode"
+    ],
+    "length": 833
+  },
+  "791420ff6d2a294ac01319130604a850cef2dc12b0b6b850ea2e9f6a05c80a1f": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0/sourceCode"
+    ],
+    "length": 760
+  },
+  "cb02efba8f19b9237bd199f1fe61d5014a63ae8dd2ff84c6685fe0b0974179ea": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sourceCode"
+    ],
+    "length": 813
+  },
+  "7cb9579fefe3a8c3430749d373f08ff5cd2755b6f89828dc0a9a68784cd18031": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Delete/sourceCode"
+    ],
+    "length": 521
+  },
+  "7b50ad455d4e92e167294ebd2fbef9859c96e8120ddd4001a763c53983054dec": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/sourceCode"
+    ],
+    "length": 390
+  },
+  "af67513c1dc572f38af11bd9f75ec705dbae2a648b3022d75a5fd93ea7420d53": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Dispose/sourceCode"
+    ],
+    "length": 244
+  },
+  "ea089406e4c130de066411588ccec3dad77e6539554585d1a6e9f9838533a1da": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder/sourceCode"
+    ],
+    "length": 216
+  },
+  "0a8311732087e634068be6fdc5cc2d6832df429ac0db27bdb72dcf48eb1a2a74": {
+    "originPointers": [
+      "#/modules/controllers/catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder/sourceCode"
+    ],
+    "length": 226
+  },
+  "73218a391bce1270d8807cf19b4c7c4d59ac865b94fa87dd29f3e8f6c52f246a": {
+    "originPointers": [
+      "#/modules/models/catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext/sourceCode"
+    ],
+    "length": 85
+  },
+  "6712a6fb0c9ac75292d5a39ce695c082ca57b1f6f424447e63a58dcddb644639": {
+    "originPointers": [
+      "#/modules/models/catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating/sourceCode"
+    ],
+    "length": 332
+  },
+  "d359a691ac5117f64e25dd69d3c7bbb3520c24118a81731021d24b17485d78ca": {
+    "originPointers": [
+      "#/modules/models/catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType/sourceCode"
+    ],
+    "length": 369
+  },
+  "e356b0fd3919e1d3e11e2766d00da75ed4df86541b4dfd771111b81842fa0aca": {
+    "originPointers": [
+      "#/modules/models/catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand/sourceCode"
+    ],
+    "length": 373
+  },
+  "8de0d6db639d3883180cae17d8169b614a3f730e7cf952a6a977f79e914fd343": {
+    "originPointers": [
+      "#/modules/models/catalogdbcontext/functions/eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem/sourceCode"
+    ],
+    "length": 960
+  },
+  "e6585e2c2b2da4494003cc6c5b1a8fe32596b62d25a5baebf5e716d2cd5f912b": {
+    "originPointers": [
+      "#/modules/models/catalogitem/functions/eShopLegacyMVC.Models.CatalogItem.CatalogItem/sourceCode"
+    ],
+    "length": 98
+  },
+  "ee7201662c93b53538aa2389aa6cf4726a76c51d566fbe61f0d210e173f3e577": {
+    "originPointers": [
+      "#/modules/models/catalogitemhilogenerator/functions/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue/sourceCode"
+    ],
+    "length": 611
+  },
+  "89f7f73402a472e73c503a7f99353720f8768e8a08dec41ad1cd57b360bcd8af": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer/sourceCode"
+    ],
+    "length": 251
+  },
+  "b1b7c5b7adfaa5719bd208ad60f65accbb245ba86e5bddb4b3f7d1c73a1f1966": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed/sourceCode"
+    ],
+    "length": 451
+  },
+  "67483986224ab8edab9b9f3dc1cd8c32cc87af1a8504fecd8a55b33cf73fcdda": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes/sourceCode"
+    ],
+    "length": 584
+  },
+  "f021f5a114c417e4247090096e4c4461f6efba2297d5d23333f51b252bf9bfa3": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands/sourceCode"
+    ],
+    "length": 591
+  },
+  "83a3109b7c496f2407ce586b8cb255a24a97534dbd26dab079e8ae940767e0a9": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems/sourceCode"
+    ],
+    "length": 542
+  },
+  "fcb1e9d0544087e8a37097d2f5bff4977d2f1bc7e9a7a47c84eecb1f5ce786e8": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile/sourceCode"
+    ],
+    "length": 852
+  },
+  "a25abfa065cd5400fa5bb57c8649bb40d7a3b7b1bf9474007cc19394c5c3e245": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType/sourceCode"
+    ],
+    "length": 353
+  },
+  "4998f723867c71f60b1d0a54460832783706e7e8e741b202c69eb2a4001f2917": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile/sourceCode"
+    ],
+    "length": 861
+  },
+  "8524aabcae14211951751a8c69bcb87c4059f85ec6d6339d3f01c2520995d021": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand/sourceCode"
+    ],
+    "length": 363
+  },
+  "0473b4e2b0846290cee2ba75b57382542b7cd32c39c2bc58ea8e23f0696757dd": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile/sourceCode"
+    ],
+    "length": 1398
+  },
+  "2dc683f69a7a86ffecb34bb6896322ca00fe31e8d792dd846c43403c0dc256af": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem/sourceCode"
+    ],
+    "length": 4761
+  },
+  "6fdd7052beec9305244e77797661cc3ce685cbea9869f3cea9c0efdf6adc4dc8": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders/sourceCode"
+    ],
+    "length": 1188
+  },
+  "1c0aad8c6b11dc25f35bb3840406b54c8c97cd6863dbeab6ebfd3ad13504af60": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence/sourceCode"
+    ],
+    "length": 319
+  },
+  "9aa42dd87ce6a63076cbd4fccc7d76fcec068347ae79fb96eb3dbfe42d2ce1bc": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript/sourceCode"
+    ],
+    "length": 279
+  },
+  "a77b72a8b622a0a476ff1f285a3ed8877b82b388e0ce21763ca5cc93dd7b595e": {
+    "originPointers": [
+      "#/modules/infrastructure/catalogdbinitializer/functions/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures/sourceCode"
+    ],
+    "length": 666
+  },
+  "5cfeb21225cdeee129e734f6f39e1ea21ec940463a93c7e974271cccf0c9c2fb": {
+    "originPointers": [
+      "#/modules/infrastructure/preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems/sourceCode"
+    ],
+    "length": 2683
+  },
+  "2c6a1847cf921d482ae9eabc3d72974fed325e22bf7e77f0d8585aeea14a6595": {
+    "originPointers": [
+      "#/modules/infrastructure/preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands/sourceCode"
+    ],
+    "length": 497
+  },
+  "d2f40ce6722b37e6f6743decaf817810f9260fb0dad30826196fc6a62cc4d076": {
+    "originPointers": [
+      "#/modules/infrastructure/preconfigureddata/functions/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes/sourceCode"
+    ],
+    "length": 422
+  },
+  "5f1201fe939d1a2c92388c33d99093802d0ec3c0a38020166ce61259a256a8dd": {
+    "originPointers": [
+      "#/modules/modules/applicationmodule/functions/eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule/sourceCode"
+    ],
+    "length": 114
+  },
+  "4b964302c7926aa72a49fd67515b77fc81c3e20ec3223ee676a357464c28c22b": {
+    "originPointers": [
+      "#/modules/modules/applicationmodule/functions/eShopLegacyMVC.Modules.ApplicationModule.Load/sourceCode"
+    ],
+    "length": 553
+  },
+  "b4dbeaede3d120b93531a011e2ec1e238db27e950c725cc8f74f30a3bbc26ce1": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CatalogService/sourceCode"
+    ],
+    "length": 187
+  },
+  "f22a412f8df0c698e55ebad8e7f4620265cc582907da56c7aba77e1d52bfd667": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated/sourceCode"
+    ],
+    "length": 585
+  },
+  "686403ef64b11a59447b993c9a6fcafef3ad736c1ab835fdb0241964a8cbb882": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.FindCatalogItem/sourceCode"
+    ],
+    "length": 197
+  },
+  "109eb3eba8268a03dc074eb0c7ffac907e8f8199ab54563288694ba3f6a37ceb": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogTypes/sourceCode"
+    ],
+    "length": 113
+  },
+  "9209f0a7730abea35b12f799119a35c3bcf4db006e7bcd5627f5671572452a4e": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.GetCatalogBrands/sourceCode"
+    ],
+    "length": 116
+  },
+  "f774498e880b9bc7451ddb597b48bff79f67ce57571bdb39c9a4e13fab8d4310": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.CreateCatalogItem/sourceCode"
+    ],
+    "length": 228
+  },
+  "5f94a45f4e21e0b283d6f1f2e611f1851d6b3dbb4a2128e606c35c7ff8b8a421": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem/sourceCode"
+    ],
+    "length": 176
+  },
+  "c90269f892aa80320631e6f37955e2dddf7255f265e31e4398484352d8335c2f": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem/sourceCode"
+    ],
+    "length": 161
+  },
+  "00d2655132f123cc99f3b0fc9ca16b2d483fa2698e38cc2489c49c26ee4d1699": {
+    "originPointers": [
+      "#/modules/services/catalogservice/functions/eShopLegacyMVC.Services.CatalogService.Dispose/sourceCode"
+    ],
+    "length": 75
+  },
+  "f29239fc6fa0e121cacc3f8ece7637a25173209dd3953ac691a94dc3c63d2bd1": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.FindCatalogItem/sourceCode"
+    ],
+    "length": 44
+  },
+  "477680ac3cd3e6d25ac1b87a5223d89a22c8f59c687c29299aa5a49804e272e5": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogBrands/sourceCode"
+    ],
+    "length": 53
+  },
+  "13d3e862ebfad2eda22d7dca837df70bc55bb38b2c82de53fe0002472545f451": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogItemsPaginated/sourceCode"
+    ],
+    "length": 99
+  },
+  "bf4d00b65e66e00420b96e9de9804deb21c9342669d4ebc4ef2d10dd4933b33e": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.GetCatalogTypes/sourceCode"
+    ],
+    "length": 51
+  },
+  "2fb780b496e8d289db1fc242f64e658b6cfa69807a209b744ec72710e7945d96": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.CreateCatalogItem/sourceCode"
+    ],
+    "length": 56
+  },
+  "9c9235ba23ea875375b9a459ebaceb0a286587c6200ca07915d0d350037cbdfc": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.UpdateCatalogItem/sourceCode"
+    ],
+    "length": 56
+  },
+  "67444ab320a5199079d4d20e4d28f32312de0d839f64c4bbc0a7b69c5f3f2acf": {
+    "originPointers": [
+      "#/modules/services/icatalogservice/functions/eShopLegacyMVC.Services.RemoveCatalogItem/sourceCode"
+    ],
+    "length": 56
+  },
+  "d25daa123fa1ec19739405952dbb9786cf5263028c4579844cdfbb7c0df4eaca": {
+    "originPointers": [
+      "#/modules/viewmodel/paginateditemsviewmodel/functions/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel/sourceCode"
+    ],
+    "length": 329
+  },
+  "5de96223c53896752f9ad707cb92a230a91f1b9a29be7a01ad060430de3bca15": {
+    "originPointers": [
+      "#/modules/eshoplegacymvc/eshoplegacymvc/functions/MvcBuildViews/sourceCode"
+    ],
+    "length": 52
+  }
+}

@@ -1,0 +1,4 @@
+        public CatalogItem()
+        {
+            PictureFileName = DefaultPictureName;
+        }

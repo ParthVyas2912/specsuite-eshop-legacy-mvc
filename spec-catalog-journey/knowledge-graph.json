@@ -1,0 +1,4893 @@
+{
+  "specforge_knowledge_graph": "1.0.0",
+  "project": "eshop-catalog-journey",
+  "entities": [
+    {
+      "id": "project:root",
+      "name": "eshop-catalog-journey",
+      "type": "project",
+      "description": "The observed application is a legacy e-commerce catalog system implemented as an ASP.NET MVC/Web API application on .NET Framework 4.7.2, centered on managing and browsing catalog items, brands, and types. Its structure follows a classic MVC layering: a CatalogController handles HTTP request flows and prepares view data, a CatalogService encapsulates catalog CRUD and query operations, Entity Framework models and a CatalogDBContext persist the domain, and a generic paginated view model shapes list data for the UI. The application includes startup infrastructure in App_Start for route registration, global filters, and front-end asset bundling, plus Autofac-based dependency injection wiring in an application module. Catalog item creation uses a HiLo-style ID generator, and controller logic enriches item models with picture URIs so views can render product images. Separate infrastructure code initializes and seeds the database from CSV files or built-in defaults and can populate catalog item pictures from an archive, indicating a self-bootstrapping development or demo-oriented setup. The project file and assembly configuration also show integration with supporting web concerns such as static assets, logging, and application telemetry, but the primary observed runtime purpose is catalog listing and item administration within a server-rendered MVC application.",
+      "sourceFiles": [],
+      "properties": {
+        "type": "fullstack",
+        "totalFiles": 41,
+        "sourceFiles": 37
+      },
+      "tags": [
+        "project"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "module:src/eShopLegacyMVC",
+      "name": "src/eShopLegacyMVC",
+      "type": "module",
+      "description": "Module: src/eShopLegacyMVC",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/BundleConfig.cs",
+        "src/eShopLegacyMVC/App_Start/FilterConfig.cs",
+        "src/eShopLegacyMVC/App_Start/RouteConfig.cs",
+        "src/eShopLegacyMVC/ApplicationInsights.config",
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs",
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs",
+        "src/eShopLegacyMVC/Models/CatalogItem.cs",
+        "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs",
+        "src/eShopLegacyMVC/Models/CatalogType.cs",
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs",
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs",
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_brand_hilo.Sequence.sql",
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_hilo.Sequence.sql",
+        "src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_type_hilo.Sequence.sql",
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs",
+        "src/eShopLegacyMVC/Properties/AssemblyInfo.cs",
+        "src/eShopLegacyMVC/Services/CatalogService.cs",
+        "src/eShopLegacyMVC/Services/ICatalogService.cs",
+        "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs",
+        "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml",
+        "src/eShopLegacyMVC/Views/Catalog/Create.cshtml",
+        "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml",
+        "src/eShopLegacyMVC/Views/Catalog/Details.cshtml",
+        "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml",
+        "src/eShopLegacyMVC/Views/Catalog/Index.cshtml",
+        "src/eShopLegacyMVC/Views/Shared/Error.cshtml",
+        "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml",
+        "src/eShopLegacyMVC/Views/_ViewStart.cshtml",
+        "src/eShopLegacyMVC/Web.Debug.config",
+        "src/eShopLegacyMVC/Web.Release.config",
+        "src/eShopLegacyMVC/eShopLegacyMVC.csproj",
+        "src/eShopLegacyMVC/log4Net.xml",
+        "src/eShopLegacyMVC/packages.config"
+      ],
+      "properties": {
+        "directory": "src/eShopLegacyMVC",
+        "fileCount": 34
+      },
+      "tags": [
+        "module"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "function:BundleConfig.cs/eShopLegacyMVC.BundleConfig.eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "name": "eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "type": "function",
+      "description": "Registers front-end script and style bundles that support the rendering and interaction behavior of catalog browsing and administration views.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/BundleConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 22
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "name": "eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "type": "function",
+      "description": "Applies application-wide MVC error handling so catalog pages and administration actions participate in a consistent exception-management policy.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/FilterConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:RouteConfig.cs/eShopLegacyMVC.RouteConfig.eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "name": "eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "type": "function",
+      "description": "Registers MVC routing rules that make catalog browsing, administration actions, and generated resource URLs such as product image links addressable.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/RouteConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 10
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "type": "function",
+      "description": "Constructs the controller with an injected catalog service.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "other",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Index",
+      "type": "function",
+      "description": "Handles the main catalog browsing page by retrieving a paginated set of catalog items, enriching each item with a UI-ready picture URI, and returning the server-rendered list view.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog browsing",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 6
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Details",
+      "type": "function",
+      "description": "Loads a single catalog item for the product detail page, validates the requested identifier, and augments the item with a resolvable picture URI for display.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog browsing",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "content-management"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "type": "function",
+      "description": "Prepares the catalog item creation screen by loading reference data such as brands and types so administrators can classify a new product.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 6
+      },
+      "tags": [
+        "function",
+        "content-management"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "type": "function",
+      "description": "Processes administrator-submitted catalog item creation, persists valid items through the service layer, and rebuilds reference-data-backed form state when validation fails.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 12
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "type": "function",
+      "description": "Loads an existing catalog item into the edit workflow, returning an HTTP error when the requested item is missing or invalid.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 16
+      },
+      "tags": [
+        "function",
+        "content-management"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "type": "function",
+      "description": "Applies administrator edits to an existing catalog item and either redirects on success or re-renders the edit form when validation or persistence rules are not satisfied.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 11
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "type": "function",
+      "description": "Loads a catalog item into a delete confirmation view so an administrator can verify removal before committing the action.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "content-management"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "type": "function",
+      "description": "Finalizes catalog item deletion after confirmation and redirects back to the catalog administration list.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 6
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "type": "function",
+      "description": "Logs disposal and disposes the catalog service when requested.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "infrastructure",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 8
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "type": "function",
+      "description": "Batch-enriches catalog items by replacing or populating picture URI placeholders so list-oriented views can render product images consistently.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog presentation",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 6
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "name": "eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "function",
+      "description": "Transforms a catalog item's stored picture reference into a route-generated, client-consumable image URI used by MVC views.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog presentation",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "name": "eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "type": "function",
+      "description": "Initialize the EF catalog context with a named connection string.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "infrastructure",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 2
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "name": "eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "type": "function",
+      "description": "Centralizes Entity Framework model configuration for catalog entities, composing the persistence rules that govern items, brands, and types.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "catalog persistence",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 7
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "name": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "type": "function",
+      "description": "Defines the persistence mapping for catalog types, which act as reference data for item classification and form selection lists.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "catalog persistence",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 12
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "name": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "type": "function",
+      "description": "Defines the persistence mapping for catalog brands, which act as reference data for item classification and form selection lists.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "catalog persistence",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 12
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "name": "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "type": "function",
+      "description": "Defines the database mapping, constraints, and relational persistence contract for catalog items, including fields used by administration and browsing flows.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "catalog persistence",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 29
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogItem.cs/eShopLegacyMVC.Models.CatalogItem.eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "name": "eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "type": "function",
+      "description": "Initializes a catalog item aggregate with a default picture file placeholder so newly created or seeded products always have an image reference baseline.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "domain": "catalog domain model",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogItemHiLoGenerator.cs/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "name": "eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "type": "function",
+      "description": "Implements sequence-backed HiLo identifier generation for catalog-related entities, supporting deterministic integer key allocation during persistence and seeding.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+      ],
+      "domain": "catalog persistence",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 17
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "type": "function",
+      "description": "Initialize fields from dependency and app setting.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "infrastructure",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 4
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "type": "function",
+      "description": "Bootstraps the catalog database with required sequences, reference data, products, and optional product images to create a runnable demo or development dataset.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog bootstrap",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 11
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "type": "function",
+      "description": "Seeds catalog type reference data into the database using sequence-based identifiers so products can be categorized in UI and persistence workflows.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog bootstrap",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "type": "function",
+      "description": "Seeds catalog brand reference data into the database using sequence-based identifiers so products can be associated with manufacturers or labels.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog bootstrap",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "type": "function",
+      "description": "Loads and persists initial catalog products into the database, establishing the sample inventory consumed by browsing and administration screens.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog bootstrap",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 14
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "type": "function",
+      "description": "Reads catalog type seed data from a setup CSV file and falls back to built-in defaults when external seed content is unavailable.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog bootstrap",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 19
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "type": "function",
+      "description": "Normalizes imported or configured catalog type names into canonical CatalogType reference entities used for item classification during database seeding.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog reference data seeding",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 13
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "type": "function",
+      "description": "Loads catalog brand reference data from CSV input and falls back to preconfigured brand data when external seed files are unavailable.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog reference data seeding",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 19
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "type": "function",
+      "description": "Normalizes raw brand values into CatalogBrand reference entities so imported and fallback data share a consistent representation.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog reference data seeding",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 13
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "type": "function",
+      "description": "Imports catalog item seed data from CSV, validates schema, constructs CatalogItem aggregates, and falls back to preconfigured items when needed.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog item seeding",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 23
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "type": "function",
+      "description": "Builds a validated CatalogItem aggregate from parsed seed data columns, enforcing field-level rules before persistence.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog item seeding",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 104
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "type": "function",
+      "description": "Validates CSV header structure against required and optional catalog import columns to protect downstream parsing and entity construction.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog import validation",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 26
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "type": "function",
+      "description": "Retrieves the next numeric identifier from a named database sequence used to assign stable primary keys during catalog persistence workflows.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "database identity generation",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 5
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "type": "function",
+      "description": "Executes SQL initialization scripts that provision or update catalog database structures and seed-related infrastructure.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "database provisioning",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 4
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "name": "eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "type": "function",
+      "description": "Refreshes catalog item media assets from a zip package when customization data is enabled, complementing seeded item records with images.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog media provisioning",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "name": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "type": "function",
+      "description": "Provides a built-in fallback catalog item dataset used when external seed files are not available.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "domain": "catalog seed fallback data",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 17
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "name": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "type": "function",
+      "description": "Provides a built-in ordered list of catalog brands used as fallback reference data during initialization.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "domain": "catalog seed fallback data",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 10
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "name": "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "type": "function",
+      "description": "Provides a built-in list of catalog types used as fallback reference data during initialization.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "domain": "catalog seed fallback data",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 9
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "name": "eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "type": "function",
+      "description": "Captures application composition settings, including whether mock or seed-oriented data behavior should be enabled in dependency registration.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+      ],
+      "domain": "application composition",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "name": "eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "type": "function",
+      "description": "Registers catalog-related services, data components, and environment-specific implementations into Autofac for runtime resolution.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+      ],
+      "domain": "dependency injection configuration",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 15
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "name": "eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "type": "function",
+      "description": "Constructs the catalog application service with the database context and ID generation dependencies required for catalog CRUD operations.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog application service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 4
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "name": "eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "type": "function",
+      "description": "Returns a paged catalog item read model ordered for presentation, including total count information for UI pagination.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog query service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 14
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "name": "eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "type": "function",
+      "description": "Retrieves a single catalog item by identifier together with its related brand and type reference data.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog query service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "name": "eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "type": "function",
+      "description": "Exposes catalog type reference data from the persistence store for item classification and UI selection.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog reference data service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "name": "eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "type": "function",
+      "description": "Exposes catalog brand reference data from the persistence store for item classification and UI selection.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog reference data service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "name": "eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "type": "function",
+      "description": "Creates a new CatalogItem, assigns a generated identifier, persists it, and makes it available to subsequent catalog queries.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog command service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 5
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "name": "eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "type": "function",
+      "description": "Persists modifications to an existing CatalogItem aggregate in the catalog store.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog command service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 4
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.98
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "name": "eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "type": "function",
+      "description": "Deletes a CatalogItem aggregate from the catalog store and commits the change.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog command service",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 4
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.Dispose",
+      "name": "eShopLegacyMVC.Services.CatalogService.Dispose",
+      "type": "function",
+      "description": "Releases the database context and other owned resources associated with the catalog service lifecycle.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "resource management",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "infrastructure"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.FindCatalogItem",
+      "name": "eShopLegacyMVC.Services.FindCatalogItem",
+      "type": "function",
+      "description": "Service contract for retrieving a single catalog item with its associated classification data.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogBrands",
+      "name": "eShopLegacyMVC.Services.GetCatalogBrands",
+      "type": "function",
+      "description": "Service contract for retrieving catalog brand reference data.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "name": "eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "type": "function",
+      "description": "Service contract for paginated retrieval of catalog items for presentation or administration scenarios.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogTypes",
+      "name": "eShopLegacyMVC.Services.GetCatalogTypes",
+      "type": "function",
+      "description": "Service contract for retrieving catalog type reference data.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.CreateCatalogItem",
+      "name": "eShopLegacyMVC.Services.CreateCatalogItem",
+      "type": "function",
+      "description": "Service contract for creating a new catalog item in the catalog store.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.UpdateCatalogItem",
+      "name": "eShopLegacyMVC.Services.UpdateCatalogItem",
+      "type": "function",
+      "description": "Service contract for updating an existing catalog item.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.RemoveCatalogItem",
+      "name": "eShopLegacyMVC.Services.RemoveCatalogItem",
+      "type": "function",
+      "description": "Service contract for deleting an existing catalog item.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog service contract",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 0
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:PaginatedItemsViewModel.cs/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "name": "eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "type": "function",
+      "description": "Constructor that assembles the paginated catalog listing view model from page index, total item count, page size, and the current page's item data for rendering in the MVC catalog index.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "async": false,
+        "exported": true,
+        "complexity": 1,
+        "lineCount": 7
+      },
+      "tags": [
+        "function",
+        "other"
+      ],
+      "confidence": 0.99
+    },
+    {
+      "id": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "name": "MvcBuildViews",
+      "type": "function",
+      "description": "MSBuild project setting that enables compile-time validation of ASP.NET MVC Razor views, helping catch view/layout/model mismatches during build rather than at runtime.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/eShopLegacyMVC.csproj"
+      ],
+      "domain": "build infrastructure",
+      "properties": {
+        "async": false,
+        "exported": false,
+        "complexity": 1,
+        "lineCount": 3
+      },
+      "tags": [
+        "function",
+        "deployment"
+      ],
+      "confidence": 0.6
+    },
+    {
+      "id": "class:BundleConfig",
+      "name": "BundleConfig",
+      "type": "class",
+      "description": "MVC application startup configuration class that defines shared JavaScript and CSS bundles consumed by the site's layout and views.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/BundleConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:FilterConfig",
+      "name": "FilterConfig",
+      "type": "class",
+      "description": "MVC startup configuration class that registers global action, exception, or authorization filters affecting request processing across controllers and routes.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/FilterConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:RouteConfig",
+      "name": "RouteConfig",
+      "type": "class",
+      "description": "MVC startup configuration class that defines URL routing rules mapping incoming requests to controller actions such as the catalog management endpoints.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/App_Start/RouteConfig.cs"
+      ],
+      "domain": "web infrastructure",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogController",
+      "name": "CatalogController",
+      "type": "class",
+      "description": "ASP.NET MVC controller for back-office catalog management. It orchestrates listing, create, edit, details, and delete flows for catalog items by delegating business operations to the catalog service and returning Razor views.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogBrand",
+      "name": "CatalogBrand",
+      "type": "class",
+      "description": "Reference entity representing a product brand used to classify catalog items and populate brand selection data in catalog management workflows.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "domain": "catalog domain",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogDBContext",
+      "name": "CatalogDBContext",
+      "type": "class",
+      "description": "Entity Framework database context for the catalog domain, responsible for persisting and querying catalog items, brands, and types and coordinating database mappings for the legacy MVC application.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogDBContext.cs"
+      ],
+      "domain": "catalog data persistence",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogItem",
+      "name": "CatalogItem",
+      "type": "class",
+      "description": "Core product entity in the catalog domain representing a sellable item with descriptive data, pricing, image information, stock-related values, and classification links to brand and type.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "domain": "catalog domain",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogItemHiLoGenerator",
+      "name": "CatalogItemHiLoGenerator",
+      "type": "class",
+      "description": "Identifier generation component for CatalogItem entities that uses a HiLo-style strategy to allocate primary keys efficiently during persistence operations.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs"
+      ],
+      "domain": "catalog data persistence",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogType",
+      "name": "CatalogType",
+      "type": "class",
+      "description": "Reference entity representing a product type or category used to classify catalog items and support filtering or selection in catalog maintenance screens.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "domain": "catalog domain",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogDBInitializer",
+      "name": "CatalogDBInitializer",
+      "type": "class",
+      "description": "Database initialization and seeding component that prepares the catalog database and populates it with predefined brands, types, and items for the legacy MVC sample application.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs"
+      ],
+      "domain": "catalog data persistence",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:PreconfiguredData",
+      "name": "PreconfiguredData",
+      "type": "class",
+      "description": "Container for predefined seed data used to bootstrap the catalog domain with initial brands, types, and products during database initialization.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs"
+      ],
+      "domain": "catalog data seeding",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:ApplicationModule",
+      "name": "ApplicationModule",
+      "type": "class",
+      "description": "Dependency injection registration module that configures how catalog controllers and services are instantiated, including bindings for catalog service abstractions and related infrastructure.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Modules/ApplicationModule.cs"
+      ],
+      "domain": "application composition",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:CatalogService",
+      "name": "CatalogService",
+      "type": "class",
+      "description": "Application service that encapsulates catalog business operations and data access for catalog items, brands, and types. It acts as the main boundary between MVC controllers and the Entity Framework persistence layer.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/CatalogService.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "class:PaginatedItemsViewModel",
+      "name": "PaginatedItemsViewModel",
+      "type": "class",
+      "description": "MVC view model that combines paging metadata with a collection of catalog items so the catalog index view can render both the current page of results and pager controls.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "abstract": false,
+        "exported": true,
+        "methodCount": 0
+      },
+      "tags": [
+        "class"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "type:ICatalogService",
+      "name": "ICatalogService",
+      "type": "interface",
+      "description": "Service contract defining catalog management operations used by the MVC layer, including querying catalog items and performing CRUD-style actions without exposing persistence details.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Services/ICatalogService.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "kind": "interface",
+        "exported": true,
+        "fieldCount": 7
+      },
+      "tags": [
+        "interface"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "route:POST /",
+      "name": "POST /",
+      "type": "route",
+      "description": "Catalog delete POST endpoint implemented by CatalogController.DeleteConfirmed and exposed as action name Delete. It validates antiforgery input, loads the target catalog item through the catalog service, removes it, and redirects to the index page.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "domain": "catalog administration",
+      "properties": {
+        "method": "POST",
+        "path": "/"
+      },
+      "tags": [
+        "route"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "route:POST /",
+      "name": "POST /",
+      "type": "route",
+      "description": "Handles the POST Delete action for the catalog controller via the method named DeleteConfirmed, which is exposed under the action name \"Delete\" by the ActionName attribute. It logs the request, accepts an integer id parameter, looks up the corresponding CatalogItem through the injected catalog service, calls the service to remove that item, and then redirects to the Index action. The method is decorated with ValidateAntiForgeryToken, so anti-forgery validation is part of request admission. No explicit null/missing-resource/model-state checks are implemented in this method.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "properties": {
+        "method": "POST",
+        "path": "/"
+      },
+      "tags": [
+        "route"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "route:POST /",
+      "name": "POST /",
+      "type": "route",
+      "description": "Handles the POST Delete action for the catalog controller via the method named DeleteConfirmed, which is exposed under the action name \"Delete\" by the ActionName attribute. It logs the request, accepts an integer id parameter, looks up the corresponding CatalogItem through the injected catalog service, calls the service to remove that item, and then redirects to the Index action. The method is decorated with ValidateAntiForgeryToken, so anti-forgery validation is part of request admission. No explicit null/missing-resource/model-state checks are implemented in this method.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Controllers/CatalogController.cs"
+      ],
+      "properties": {
+        "method": "POST",
+        "path": "/"
+      },
+      "tags": [
+        "route"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:CatalogTable",
+      "name": "CatalogTable",
+      "type": "component",
+      "description": "Razor partial view that renders a tabular grid of catalog items with summary fields and per-item action links for details, edit, and delete operations.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 5
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Create",
+      "name": "Create",
+      "type": "component",
+      "description": "Razor view for creating a new catalog item, presenting form fields for product metadata, pricing, classification, and stock thresholds and posting the data back to the controller.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/Create.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 10
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Delete",
+      "name": "Delete",
+      "type": "component",
+      "description": "Razor confirmation view for deleting a catalog item, showing the item's key details and posting an antiforgery-protected delete request to the catalog controller.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/Delete.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 6
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Details",
+      "name": "Details",
+      "type": "component",
+      "description": "Razor view that displays a single catalog item's image and metadata in read-only form for administrative inspection.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/Details.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 6
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Edit",
+      "name": "Edit",
+      "type": "component",
+      "description": "Razor view for editing an existing catalog item, combining current item display with an update form and antiforgery-protected submission behavior.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/Edit.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 11
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Catalog",
+      "name": "Catalog",
+      "type": "component",
+      "description": "Razor index view for catalog administration that renders a paginated list of catalog items, includes navigation to create new items, and composes the CatalogTable partial plus pager controls.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Catalog/Index.cshtml"
+      ],
+      "domain": "presentation/catalog administration",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 8
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Error",
+      "name": "Error",
+      "type": "component",
+      "description": "This Razor view is a standalone static error page intended to display a generic failure message when a request cannot be processed. It exists as a minimal fallback UI with no dynamic data, no layout integration visible in this file, and no interactive behavior. Visually, it renders a complete HTML document containing a head with viewport metadata and page title, and a body with an hgroup containing a primary error heading and a secondary explanatory message.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Shared/Error.cshtml"
+      ],
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 0
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:Layout",
+      "name": "Layout",
+      "type": "component",
+      "description": "Shared Razor layout that provides the common HTML shell, branding, bundle references, and footer used across the catalog management views.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/Shared/_Layout.cshtml"
+      ],
+      "domain": "presentation/shared ui",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 2
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "component:ViewStart",
+      "name": "ViewStart",
+      "type": "component",
+      "description": "Razor _ViewStart configuration file that assigns the shared layout to descendant views so catalog pages render within the common site chrome.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Views/_ViewStart.cshtml"
+      ],
+      "domain": "presentation/shared ui",
+      "properties": {
+        "type": "template",
+        "framework": "razor",
+        "propCount": 1
+      },
+      "tags": [
+        "component"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "model:CatalogBrand",
+      "name": "CatalogBrand",
+      "type": "model",
+      "description": "ORM-mapped representation of the CatalogBrand reference data used by the persistence layer to store and retrieve brand classifications for catalog items.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "domain": "catalog domain",
+      "properties": {
+        "source": "orm",
+        "fieldCount": 2,
+        "relationCount": 0
+      },
+      "tags": [
+        "model"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogBrand.Id",
+      "name": "CatalogBrand.Id",
+      "type": "field",
+      "description": "Field Id on CatalogBrand",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogBrand.Brand",
+      "name": "CatalogBrand.Brand",
+      "type": "field",
+      "description": "Field Brand on CatalogBrand",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "model:CatalogItem",
+      "name": "CatalogItem",
+      "type": "model",
+      "description": "ORM model representing an item in a catalog, typically carrying business attributes and a classification through an associated catalog type.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "domain": "catalog management",
+      "properties": {
+        "source": "orm",
+        "fieldCount": 14,
+        "relationCount": 0
+      },
+      "tags": [
+        "model"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.Id",
+      "name": "CatalogItem.Id",
+      "type": "field",
+      "description": "Field Id on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.Name",
+      "name": "CatalogItem.Name",
+      "type": "field",
+      "description": "Field Name on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.Description",
+      "name": "CatalogItem.Description",
+      "type": "field",
+      "description": "Field Description on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.Price",
+      "name": "CatalogItem.Price",
+      "type": "field",
+      "description": "Field Price on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.PictureFileName",
+      "name": "CatalogItem.PictureFileName",
+      "type": "field",
+      "description": "Field PictureFileName on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.PictureUri",
+      "name": "CatalogItem.PictureUri",
+      "type": "field",
+      "description": "Field PictureUri on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.CatalogTypeId",
+      "name": "CatalogItem.CatalogTypeId",
+      "type": "field",
+      "description": "Field CatalogTypeId on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.CatalogType",
+      "name": "CatalogItem.CatalogType",
+      "type": "field",
+      "description": "Field CatalogType on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.CatalogBrandId",
+      "name": "CatalogItem.CatalogBrandId",
+      "type": "field",
+      "description": "Field CatalogBrandId on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.CatalogBrand",
+      "name": "CatalogItem.CatalogBrand",
+      "type": "field",
+      "description": "Field CatalogBrand on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.AvailableStock",
+      "name": "CatalogItem.AvailableStock",
+      "type": "field",
+      "description": "Field AvailableStock on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.RestockThreshold",
+      "name": "CatalogItem.RestockThreshold",
+      "type": "field",
+      "description": "Field RestockThreshold on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.MaxStockThreshold",
+      "name": "CatalogItem.MaxStockThreshold",
+      "type": "field",
+      "description": "Field MaxStockThreshold on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogItem.OnReorder",
+      "name": "CatalogItem.OnReorder",
+      "type": "field",
+      "description": "Field OnReorder on CatalogItem",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogItem.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "model:CatalogType",
+      "name": "CatalogType",
+      "type": "model",
+      "description": "ORM model representing the type, category, or taxonomy definition used to classify catalog items and constrain their valid grouping.",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "domain": "catalog management",
+      "properties": {
+        "source": "orm",
+        "fieldCount": 2,
+        "relationCount": 0
+      },
+      "tags": [
+        "model"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogType.Id",
+      "name": "CatalogType.Id",
+      "type": "field",
+      "description": "Field Id on CatalogType",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    },
+    {
+      "id": "field:CatalogType.Type",
+      "name": "CatalogType.Type",
+      "type": "field",
+      "description": "Field Type on CatalogType",
+      "sourceFiles": [
+        "src/eShopLegacyMVC/Models/CatalogType.cs"
+      ],
+      "properties": {
+        "type": "[object Object]",
+        "nullable": false,
+        "unique": false,
+        "generated": false
+      },
+      "tags": [
+        "field"
+      ],
+      "confidence": 1
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-1",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "project:root",
+      "type": "contained-in",
+      "label": "part of project",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-2",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:BundleConfig.cs/eShopLegacyMVC.BundleConfig.eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-3",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-4",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:RouteConfig.cs/eShopLegacyMVC.RouteConfig.eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-5",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-6",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-7",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-8",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-9",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-10",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-11",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-12",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-13",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-14",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-15",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-16",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-17",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-18",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-19",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-20",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-21",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-22",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogItem.cs/eShopLegacyMVC.Models.CatalogItem.eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-23",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogItemHiLoGenerator.cs/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-24",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CatalogDBInitializer",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-25",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-26",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-27",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-28",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-29",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-30",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-31",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-32",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-33",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-34",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-35",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-36",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-37",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-38",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-39",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-40",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-41",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-42",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-43",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-44",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-45",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-46",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-47",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-48",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-49",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-50",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-51",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-52",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.Dispose",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-53",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.FindCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-54",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogBrands",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-55",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-56",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogTypes",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-57",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.CreateCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-58",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.UpdateCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-59",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.RemoveCatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-60",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:PaginatedItemsViewModel.cs/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-61",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-62",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:BundleConfig",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-63",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:FilterConfig",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-64",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:RouteConfig",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-65",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogController",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-66",
+      "source": "class:CatalogController",
+      "target": "type:Controller",
+      "type": "implements",
+      "label": "implements Controller",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-67",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogBrand",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-68",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogDBContext",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-69",
+      "source": "class:CatalogDBContext",
+      "target": "type:DbContext",
+      "type": "implements",
+      "label": "implements DbContext",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-70",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogItem",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-71",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogItemHiLoGenerator",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-72",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogType",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-73",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogDBInitializer",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-74",
+      "source": "class:CatalogDBInitializer",
+      "target": "type:CreateDatabaseIfNotExists<CatalogDBContext>",
+      "type": "implements",
+      "label": "implements CreateDatabaseIfNotExists<CatalogDBContext>",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-75",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:PreconfiguredData",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-76",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:ApplicationModule",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-77",
+      "source": "class:ApplicationModule",
+      "target": "type:Module",
+      "type": "implements",
+      "label": "implements Module",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-78",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:CatalogService",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-79",
+      "source": "class:CatalogService",
+      "target": "type:ICatalogService",
+      "type": "implements",
+      "label": "implements ICatalogService",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-80",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "class:PaginatedItemsViewModel",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-81",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "type:ICatalogService",
+      "type": "contains",
+      "label": "defines",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-82",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "route:POST /",
+      "type": "contains",
+      "label": "defines route",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-83",
+      "source": "route:POST /",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "type": "handles",
+      "label": "handled by",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-84",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "route:POST /",
+      "type": "contains",
+      "label": "defines route",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-85",
+      "source": "route:POST /",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "type": "handles",
+      "label": "handled by",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-86",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "route:POST /",
+      "type": "contains",
+      "label": "defines route",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-87",
+      "source": "route:POST /",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "type": "handles",
+      "label": "handled by",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-88",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:CatalogTable",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-89",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Create",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-90",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Delete",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-91",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Details",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-92",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Edit",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-93",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Catalog",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-94",
+      "source": "component:Catalog",
+      "target": "component:CatalogTable",
+      "type": "contains",
+      "label": "renders",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-95",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Error",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-96",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:Layout",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-97",
+      "source": "module:src/eShopLegacyMVC",
+      "target": "component:ViewStart",
+      "type": "contains",
+      "label": "defines component",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-98",
+      "source": "model:CatalogBrand",
+      "target": "field:CatalogBrand.Id",
+      "type": "has-field",
+      "label": "Id",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-99",
+      "source": "model:CatalogBrand",
+      "target": "field:CatalogBrand.Brand",
+      "type": "has-field",
+      "label": "Brand",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-100",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.Id",
+      "type": "has-field",
+      "label": "Id",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-101",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.Name",
+      "type": "has-field",
+      "label": "Name",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-102",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.Description",
+      "type": "has-field",
+      "label": "Description",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-103",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.Price",
+      "type": "has-field",
+      "label": "Price",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-104",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.PictureFileName",
+      "type": "has-field",
+      "label": "PictureFileName",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-105",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.PictureUri",
+      "type": "has-field",
+      "label": "PictureUri",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-106",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.CatalogTypeId",
+      "type": "has-field",
+      "label": "CatalogTypeId",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-107",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.CatalogType",
+      "type": "has-field",
+      "label": "CatalogType",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-108",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.CatalogBrandId",
+      "type": "has-field",
+      "label": "CatalogBrandId",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-109",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.CatalogBrand",
+      "type": "has-field",
+      "label": "CatalogBrand",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-110",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.AvailableStock",
+      "type": "has-field",
+      "label": "AvailableStock",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-111",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.RestockThreshold",
+      "type": "has-field",
+      "label": "RestockThreshold",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-112",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.MaxStockThreshold",
+      "type": "has-field",
+      "label": "MaxStockThreshold",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-113",
+      "source": "model:CatalogItem",
+      "target": "field:CatalogItem.OnReorder",
+      "type": "has-field",
+      "label": "OnReorder",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-114",
+      "source": "model:CatalogType",
+      "target": "field:CatalogType.Id",
+      "type": "has-field",
+      "label": "Id",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-115",
+      "source": "model:CatalogType",
+      "target": "field:CatalogType.Type",
+      "type": "has-field",
+      "label": "Type",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-116",
+      "source": "ASP.NET MVC model binding into src/eShopLegacyMVC/Controllers/CatalogController.cs::Create([Bind(...)] CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 1 → 2 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-117",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 2 → 3 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-118",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 3 → 4 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-119",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 4 → 5 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-120",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 5 → 6 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-121",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 6 → 7 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-122",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs::Create(CatalogItem catalogItem)",
+      "type": "triggers",
+      "label": "step 7 → 8 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-123",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 1 → 2 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-124",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 2 → 3 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-125",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 3 → 4 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-126",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 4 → 5 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-127",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 5 → 6 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-128",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 6 → 7 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-129",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([HttpPost])",
+      "type": "triggers",
+      "label": "step 7 → 8 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-130",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create([Bind(...)] CatalogItem catalogItem)",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 1 → 2 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-131",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 2 → 3 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-132",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 3 → 4 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-133",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 4 → 5 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-134",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 5 → 6 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-135",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 6 → 7 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-136",
+      "source": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "target": "src/eShopLegacyMVC/Controllers/CatalogController.cs / CatalogController.Create",
+      "type": "triggers",
+      "label": "step 7 → 8 in POST /",
+      "directed": true,
+      "properties": {},
+      "confidence": 1
+    },
+    {
+      "id": "rel-137",
+      "source": "model:CatalogItem",
+      "target": "model:CatalogType",
+      "type": "domain-association",
+      "label": "CatalogItem is categorized by CatalogType within the catalog domain",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-138",
+      "source": "model:CatalogType",
+      "target": "model:CatalogItem",
+      "type": "classification",
+      "label": "CatalogType defines the classification or grouping used by CatalogItem records",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-139",
+      "source": "model:CatalogItem",
+      "target": "model:CatalogType",
+      "type": "data-dependency",
+      "label": "CatalogItem likely stores or references a CatalogType identifier/value for validation, filtering, or display",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-140",
+      "source": "model:CatalogType",
+      "target": "model:CatalogItem",
+      "type": "lifecycle-impact",
+      "label": "Changes to CatalogType definitions can affect CatalogItem creation, validation, and interpretation",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-141",
+      "source": "class:CatalogController",
+      "target": "type:ICatalogService",
+      "type": "depends-on-abstraction",
+      "label": "controller delegates catalog CRUD and query operations through ICatalogService",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-142",
+      "source": "class:CatalogService",
+      "target": "type:ICatalogService",
+      "type": "implements",
+      "label": "service provides the concrete implementation of the catalog service contract",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-143",
+      "source": "class:ApplicationModule",
+      "target": "type:ICatalogService",
+      "type": "registers",
+      "label": "dependency injection module likely wires ICatalogService to CatalogService",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-144",
+      "source": "class:ApplicationModule",
+      "target": "class:CatalogService",
+      "type": "registers",
+      "label": "dependency injection module likely exposes CatalogService for controller resolution",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-145",
+      "source": "class:CatalogController",
+      "target": "class:PaginatedItemsViewModel",
+      "type": "produces-viewmodel",
+      "label": "controller likely shapes catalog listing results into PaginatedItemsViewModel for the index view",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-146",
+      "source": "function:PaginatedItemsViewModel.cs/eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.eShopLegacyMVC.ViewModel.PaginatedItemsViewModel.PaginatedItemsViewModel",
+      "target": "class:PaginatedItemsViewModel",
+      "type": "constructor-for",
+      "label": "function initializes the PaginatedItemsViewModel aggregate",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-147",
+      "source": "component:Catalog",
+      "target": "class:PaginatedItemsViewModel",
+      "type": "binds-to",
+      "label": "catalog index view conceptually consumes paginated listing metadata and item collection",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-148",
+      "source": "component:Catalog",
+      "target": "component:CatalogTable",
+      "type": "composes",
+      "label": "catalog index view delegates tabular item rendering to CatalogTable partial",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-149",
+      "source": "component:CatalogTable",
+      "target": "class:CatalogItem",
+      "type": "renders-collection-of",
+      "label": "table component presents repeated rows of catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-150",
+      "source": "component:Create",
+      "target": "class:CatalogItem",
+      "type": "creates",
+      "label": "create view captures fields for a new CatalogItem",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-151",
+      "source": "component:Edit",
+      "target": "class:CatalogItem",
+      "type": "edits",
+      "label": "edit view modifies an existing CatalogItem",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-152",
+      "source": "component:Details",
+      "target": "class:CatalogItem",
+      "type": "displays",
+      "label": "details view shows read-only fields of a CatalogItem",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-153",
+      "source": "component:Delete",
+      "target": "class:CatalogItem",
+      "type": "confirms-deletion-of",
+      "label": "delete confirmation view is centered on a single CatalogItem",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-154",
+      "source": "route:POST /",
+      "target": "class:CatalogController",
+      "type": "handled-by",
+      "label": "POST Delete route is served by CatalogController.DeleteConfirmed exposed as Delete",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-155",
+      "source": "route:POST /",
+      "target": "type:ICatalogService",
+      "type": "uses-service",
+      "label": "delete route behavior depends on catalog service lookup and removal operations",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-156",
+      "source": "route:POST /",
+      "target": "class:CatalogItem",
+      "type": "acts-on",
+      "label": "delete route removes a CatalogItem identified by id",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-157",
+      "source": "class:CatalogService",
+      "target": "class:CatalogDBContext",
+      "type": "persists-through",
+      "label": "service likely uses EF database context to query and mutate catalog data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-158",
+      "source": "class:CatalogDBContext",
+      "target": "class:CatalogItem",
+      "type": "stores",
+      "label": "database context manages persistence for CatalogItem entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-159",
+      "source": "class:CatalogDBContext",
+      "target": "class:CatalogBrand",
+      "type": "stores",
+      "label": "database context manages persistence for CatalogBrand entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-160",
+      "source": "class:CatalogDBContext",
+      "target": "model:CatalogBrand",
+      "type": "maps-domain-model",
+      "label": "ORM model CatalogBrand is represented in the database context",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-161",
+      "source": "class:CatalogDBContext",
+      "target": "class:CatalogType",
+      "type": "stores",
+      "label": "database context manages persistence for CatalogType entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-162",
+      "source": "class:CatalogItem",
+      "target": "class:CatalogBrand",
+      "type": "classified-by",
+      "label": "catalog items are conceptually associated with a brand",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-163",
+      "source": "class:CatalogItem",
+      "target": "class:CatalogType",
+      "type": "classified-by",
+      "label": "catalog items are conceptually associated with a product type",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-164",
+      "source": "class:CatalogItemHiLoGenerator",
+      "target": "class:CatalogItem",
+      "type": "generates-identifiers-for",
+      "label": "HiLo generator exists to assign keys to CatalogItem entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-165",
+      "source": "class:CatalogDBInitializer",
+      "target": "class:CatalogDBContext",
+      "type": "initializes",
+      "label": "database initializer prepares or seeds the catalog database context",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-166",
+      "source": "class:CatalogDBInitializer",
+      "target": "class:PreconfiguredData",
+      "type": "loads-seed-data-from",
+      "label": "initializer likely consumes predefined seed content",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-167",
+      "source": "class:PreconfiguredData",
+      "target": "class:CatalogItem",
+      "type": "predefines",
+      "label": "preconfigured data likely includes initial catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-168",
+      "source": "class:PreconfiguredData",
+      "target": "class:CatalogBrand",
+      "type": "predefines",
+      "label": "preconfigured data likely includes initial catalog brands",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-169",
+      "source": "class:PreconfiguredData",
+      "target": "class:CatalogType",
+      "type": "predefines",
+      "label": "preconfigured data likely includes initial catalog types",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-170",
+      "source": "class:RouteConfig",
+      "target": "class:CatalogController",
+      "type": "routes-to",
+      "label": "MVC route configuration enables URL dispatch to catalog controller actions",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-171",
+      "source": "class:FilterConfig",
+      "target": "route:POST /",
+      "type": "cross-cuts",
+      "label": "global MVC filters may affect delete request processing in addition to action attributes",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-172",
+      "source": "class:BundleConfig",
+      "target": "component:Layout",
+      "type": "supplies-assets-to",
+      "label": "layout depends on configured script/style bundles for shared UI resources",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-173",
+      "source": "component:ViewStart",
+      "target": "component:Layout",
+      "type": "assigns-layout",
+      "label": "_ViewStart makes the shared layout the default wrapper for descendant views",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-174",
+      "source": "component:Catalog",
+      "target": "component:Layout",
+      "type": "wrapped-by",
+      "label": "catalog index view is rendered inside the shared layout via _ViewStart",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-175",
+      "source": "component:Create",
+      "target": "component:Layout",
+      "type": "wrapped-by",
+      "label": "create view is rendered inside the shared layout via _ViewStart",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-176",
+      "source": "component:Edit",
+      "target": "component:Layout",
+      "type": "wrapped-by",
+      "label": "edit view is rendered inside the shared layout via _ViewStart",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-177",
+      "source": "component:Details",
+      "target": "component:Layout",
+      "type": "wrapped-by",
+      "label": "details view is rendered inside the shared layout via _ViewStart",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-178",
+      "source": "component:Delete",
+      "target": "component:Layout",
+      "type": "wrapped-by",
+      "label": "delete view is rendered inside the shared layout via _ViewStart",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-179",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Catalog",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the catalog Razor view at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-180",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:CatalogTable",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the catalog table partial at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-181",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Create",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the create Razor view at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-182",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Edit",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the edit Razor view at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-183",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Details",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the details Razor view at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-184",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Delete",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the delete Razor view at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-185",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:Layout",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate the shared layout at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-186",
+      "source": "function:eShopLegacyMVC.csproj/MvcBuildViews",
+      "target": "component:ViewStart",
+      "type": "build-validates",
+      "label": "MVC build view compilation setting can validate _ViewStart at build time",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-187",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "type": "view-model-enrichment",
+      "label": "enriches paged catalog results with picture URIs before rendering",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-188",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "view-model-enrichment",
+      "label": "adds resolved picture URI to a single catalog item for detail display",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-189",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.ChangeUriPlaceholder",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "iteration-helper",
+      "label": "applies single-item URI placeholder logic across a sequence of catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-190",
+      "source": "function:CatalogItem.cs/eShopLegacyMVC.Models.CatalogItem.eShopLegacyMVC.Models.CatalogItem.CatalogItem",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "data-normalization",
+      "label": "default picture file name set on entity is later transformed into a route-based picture URI for the UI",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-191",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "type": "reference-data-dependency",
+      "label": "create form depends on seeded catalog brands being available as selectable reference data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-192",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "type": "reference-data-dependency",
+      "label": "create form depends on seeded catalog types being available as selectable reference data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-193",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "type": "form-lifecycle",
+      "label": "POST create shares the same brand/type option preparation concerns as GET create when redisplaying invalid input",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-194",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L77_0",
+      "type": "form-lifecycle",
+      "label": "POST edit mirrors GET edit around the same catalog item and re-rendering workflow",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-195",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Delete",
+      "type": "confirmation-workflow",
+      "label": "delete confirmation action completes the workflow initiated by delete confirmation view loading",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-196",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "type": "orchestration",
+      "label": "seed process orchestrates insertion of catalog type reference data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-197",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "type": "orchestration",
+      "label": "seed process orchestrates insertion of catalog brand reference data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-198",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.Seed",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "type": "orchestration",
+      "label": "seed process orchestrates insertion of catalog items after prerequisite reference data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-199",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogTypesFromFile",
+      "type": "data-source-fallback",
+      "label": "catalog type seeding is conceptually backed by CSV loading with fallback defaults",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-200",
+      "source": "function:CatalogItemHiLoGenerator.cs/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItems",
+      "type": "identity-strategy",
+      "label": "shared HiLo/sequence-based identity strategy underpins seeded catalog item identifiers",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-201",
+      "source": "function:CatalogItemHiLoGenerator.cs/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogBrands",
+      "type": "identity-strategy",
+      "label": "shared sequence allocation approach is used for seeded brand identifiers",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-202",
+      "source": "function:CatalogItemHiLoGenerator.cs/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogTypes",
+      "type": "identity-strategy",
+      "label": "shared sequence allocation approach is used for seeded type identifiers",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-203",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "type": "validation-contract",
+      "label": "entity mapping constraints implicitly shape which posted catalog items can be persisted successfully",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-204",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "type": "validation-contract",
+      "label": "entity mapping constraints implicitly govern edit persistence outcomes",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-205",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "type": "reference-data-contract",
+      "label": "brand mapping defines the persistence shape of data exposed as create-form options",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-206",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L49_0",
+      "type": "reference-data-contract",
+      "label": "type mapping defines the persistence shape of data exposed as create-form options",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-207",
+      "source": "function:RouteConfig.cs/eShopLegacyMVC.RouteConfig.eShopLegacyMVC.RouteConfig.RegisterRoutes",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.AddUriPlaceHolder",
+      "type": "routing-coupling",
+      "label": "picture URI generation depends on MVC route registration semantics to produce resolvable URLs",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-208",
+      "source": "function:BundleConfig.cs/eShopLegacyMVC.BundleConfig.eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "type": "presentation-support",
+      "label": "catalog listing view implicitly relies on registered front-end bundles for styling and behavior",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-209",
+      "source": "function:BundleConfig.cs/eShopLegacyMVC.BundleConfig.eShopLegacyMVC.BundleConfig.RegisterBundles",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "type": "presentation-support",
+      "label": "catalog detail view implicitly relies on registered front-end bundles for styling and behavior",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-210",
+      "source": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Index",
+      "type": "cross-cutting-policy",
+      "label": "global error handling applies to catalog listing requests",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-211",
+      "source": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Details",
+      "type": "cross-cutting-policy",
+      "label": "global error handling applies to catalog detail requests",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-212",
+      "source": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Create__L60_1",
+      "type": "cross-cutting-policy",
+      "label": "global error handling applies to catalog creation submissions",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-213",
+      "source": "function:FilterConfig.cs/eShopLegacyMVC.FilterConfig.eShopLegacyMVC.FilterConfig.RegisterGlobalFilters",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1",
+      "type": "cross-cutting-policy",
+      "label": "global error handling applies to catalog edit submissions",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-214",
+      "source": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.Dispose",
+      "target": "function:CatalogController.cs/eShopLegacyMVC.Controllers.CatalogController.eShopLegacyMVC.Controllers.CatalogController.CatalogController",
+      "type": "lifecycle-pair",
+      "label": "controller disposal closes the lifecycle started by dependency-injected controller construction",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-215",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem",
+      "type": "mapping-orchestration",
+      "label": "model creation composes catalog item mapping configuration",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-216",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand",
+      "type": "mapping-orchestration",
+      "label": "model creation composes catalog brand mapping configuration",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-217",
+      "source": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating",
+      "target": "function:CatalogDBContext.cs/eShopLegacyMVC.Models.CatalogDBContext.eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType",
+      "type": "mapping-orchestration",
+      "label": "model creation composes catalog type mapping configuration",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-218",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "type": "fallback_to",
+      "label": "Uses hard-coded brands when CSV brand data is unavailable or invalid",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-219",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "type": "fallback_to",
+      "label": "Uses hard-coded catalog items when CSV item data is unavailable or invalid",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-220",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "type": "normalizes_same_domain_as",
+      "label": "Produces CatalogBrand entities in the same canonical domain represented by preconfigured brand data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-221",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "type": "normalizes_same_domain_as",
+      "label": "Produces CatalogType entities in the same canonical domain represented by preconfigured type data",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-222",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "type": "constructs_same_aggregate_as",
+      "label": "Builds CatalogItem entities matching the aggregate shape of preconfigured catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-223",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "type": "schema_contract_for",
+      "label": "Defines and validates the CSV column contract consumed by catalog item creation",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-224",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetHeaders",
+      "type": "depends_on_schema_validation",
+      "label": "Item import relies on validated CSV headers before parsing rows",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-225",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogItem",
+      "type": "pipeline_stage_to",
+      "label": "Parsed CSV rows are transformed into CatalogItem entities by the item factory/validator",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-226",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogBrand",
+      "type": "pipeline_stage_to",
+      "label": "Parsed brand values are normalized into CatalogBrand entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-227",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "type": "shared_id_generation_strategy",
+      "label": "Both participate in database-sequence-based identity generation for catalog entities",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-228",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.ExecuteScript",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetSequenceIdFromSelectedDBSequence",
+      "type": "provisions_infrastructure_for",
+      "label": "Database scripts likely create or configure the sequence later consumed for ID generation",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-229",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.AddCatalogItemPictures",
+      "target": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "type": "enriches_imported_entities",
+      "label": "Picture refresh complements imported catalog item data with associated media assets",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-230",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule",
+      "target": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "type": "configuration_feeds",
+      "label": "Constructor-captured mock-data flag influences dependency registration behavior during module load",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-231",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "type": "registers_for_resolution",
+      "label": "Dependency injection setup makes CatalogService constructible and available to the application",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-232",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing paginated retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-233",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.FindCatalogItem",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing item lookup",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-234",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogTypes",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing type retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-235",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogBrands",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing brand retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-236",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.CreateCatalogItem",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing item creation",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-237",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.UpdateCatalogItem",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing item updates",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-238",
+      "source": "function:ApplicationModule.cs/eShopLegacyMVC.Modules.ApplicationModule.eShopLegacyMVC.Modules.ApplicationModule.Load",
+      "target": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.RemoveCatalogItem",
+      "type": "binds_interface_contract",
+      "label": "DI registration connects the catalog service implementation to the service contract exposing item deletion",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-239",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "type": "same_read_model",
+      "label": "Both query the catalog item aggregate with brand/type navigation data for read scenarios",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-240",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "type": "parallel_reference_data_access",
+      "label": "Both expose reference/master data used to classify catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-241",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "type": "same_aggregate_lifecycle",
+      "label": "Both mutate the CatalogItem aggregate at different lifecycle stages",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-242",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "type": "same_aggregate_lifecycle",
+      "label": "Both are write operations over the CatalogItem aggregate",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-243",
+      "source": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.Dispose",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CatalogService",
+      "type": "resource_lifecycle_pair",
+      "label": "Constructor acquires context-backed resources that Dispose later releases",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-244",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.FindCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for item lookup",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-245",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogBrands",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for brand retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-246",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogItemsPaginated",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for paginated item retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-247",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.GetCatalogTypes",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for type retrieval",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-248",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.CreateCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for item creation",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-249",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.UpdateCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for item update",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-250",
+      "source": "function:ICatalogService.cs/eShopLegacyMVC.Services.eShopLegacyMVC.Services.RemoveCatalogItem",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+      "type": "implemented_by",
+      "label": "Service implementation fulfills the interface contract for item deletion",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-251",
+      "source": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "type": "shared_reference_dataset",
+      "label": "Both provide static reference data used to classify catalog items",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-252",
+      "source": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands",
+      "type": "references_master_data",
+      "label": "Preconfigured items conceptually depend on the brand master data set",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-253",
+      "source": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems",
+      "target": "function:PreconfiguredData.cs/eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes",
+      "type": "references_master_data",
+      "label": "Preconfigured items conceptually depend on the type master data set",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-254",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogItemsFromFile",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+      "type": "writes_data_read_by",
+      "label": "Initializer seeds catalog items that later become the primary dataset for paginated service queries",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-255",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.GetCatalogBrandsFromFile",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogBrands",
+      "type": "writes_data_read_by",
+      "label": "Initializer seeds brand reference data later exposed by the catalog service",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    },
+    {
+      "id": "rel-256",
+      "source": "function:CatalogDBInitializer.cs/eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.eShopLegacyMVC.Models.Infrastructure.CatalogDBInitializer.CreateCatalogType",
+      "target": "function:CatalogService.cs/eShopLegacyMVC.Services.CatalogService.eShopLegacyMVC.Services.CatalogService.GetCatalogTypes",
+      "type": "writes_data_read_by",
+      "label": "Initializer creates normalized type entities later exposed by the catalog service",
+      "directed": true,
+      "properties": {},
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "totalEntities": 110,
+    "totalRelationships": 256,
+    "entityTypeCounts": {
+      "project": 1,
+      "module": 1,
+      "function": 60,
+      "class": 14,
+      "interface": 1,
+      "route": 3,
+      "component": 9,
+      "model": 3,
+      "field": 18
+    },
+    "relationshipTypeCounts": {
+      "contained-in": 1,
+      "contains": 88,
+      "implements": 6,
+      "handles": 3,
+      "has-field": 18,
+      "triggers": 21,
+      "domain-association": 1,
+      "classification": 1,
+      "data-dependency": 1,
+      "lifecycle-impact": 1,
+      "depends-on-abstraction": 1,
+      "registers": 2,
+      "produces-viewmodel": 1,
+      "constructor-for": 1,
+      "binds-to": 1,
+      "composes": 1,
+      "renders-collection-of": 1,
+      "creates": 1,
+      "edits": 1,
+      "displays": 1,
+      "confirms-deletion-of": 1,
+      "handled-by": 1,
+      "uses-service": 1,
+      "acts-on": 1,
+      "persists-through": 1,
+      "stores": 3,
+      "maps-domain-model": 1,
+      "classified-by": 2,
+      "generates-identifiers-for": 1,
+      "initializes": 1,
+      "loads-seed-data-from": 1,
+      "predefines": 3,
+      "routes-to": 1,
+      "cross-cuts": 1,
+      "supplies-assets-to": 1,
+      "assigns-layout": 1,
+      "wrapped-by": 5,
+      "build-validates": 8,
+      "view-model-enrichment": 2,
+      "iteration-helper": 1,
+      "data-normalization": 1,
+      "reference-data-dependency": 2,
+      "form-lifecycle": 2,
+      "confirmation-workflow": 1,
+      "orchestration": 3,
+      "data-source-fallback": 1,
+      "identity-strategy": 3,
+      "validation-contract": 2,
+      "reference-data-contract": 2,
+      "routing-coupling": 1,
+      "presentation-support": 2,
+      "cross-cutting-policy": 4,
+      "lifecycle-pair": 1,
+      "mapping-orchestration": 3,
+      "fallback_to": 2,
+      "normalizes_same_domain_as": 2,
+      "constructs_same_aggregate_as": 1,
+      "schema_contract_for": 1,
+      "depends_on_schema_validation": 1,
+      "pipeline_stage_to": 2,
+      "shared_id_generation_strategy": 1,
+      "provisions_infrastructure_for": 1,
+      "enriches_imported_entities": 1,
+      "configuration_feeds": 1,
+      "registers_for_resolution": 1,
+      "binds_interface_contract": 7,
+      "same_read_model": 1,
+      "parallel_reference_data_access": 1,
+      "same_aggregate_lifecycle": 2,
+      "resource_lifecycle_pair": 1,
+      "implemented_by": 7,
+      "shared_reference_dataset": 1,
+      "references_master_data": 2,
+      "writes_data_read_by": 3
+    },
+    "averageConfidence": 0.989,
+    "generatedAt": "2026-12-02T22:08:06.103Z"
+  }
+}

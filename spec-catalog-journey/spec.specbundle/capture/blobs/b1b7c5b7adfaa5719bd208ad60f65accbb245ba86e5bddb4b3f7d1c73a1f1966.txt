@@ -1,0 +1,12 @@
+        protected override void Seed(CatalogDBContext context)
+        {
+            ExecuteScript(context, CatalogItemHiLoSequenceScript);
+            ExecuteScript(context, CatalogBrandHiLoSequenceScript);
+            ExecuteScript(context, CatalogTypeHiLoSequenceScript);
+
+            AddCatalogTypes(context);
+            AddCatalogBrands(context);
+            AddCatalogItems(context);
+            AddCatalogItemPictures();
+            
+        }

@@ -1,0 +1,20 @@
+        private IEnumerable<CatalogType> GetCatalogTypesFromFile()
+        {
+            var contentRootPath = HostingEnvironment.ApplicationPhysicalPath;
+            string csvFileCatalogTypes = Path.Combine(contentRootPath, "Setup", "CatalogTypes.csv");
+
+            if (!File.Exists(csvFileCatalogTypes))
+            {
+                return PreconfiguredData.GetPreconfiguredCatalogTypes();
+            }
+
+            string[] csvheaders;
+
+            string[] requiredHeaders = { "catalogtype" };
+            csvheaders = GetHeaders(csvFileCatalogTypes, requiredHeaders);
+
+            return File.ReadAllLines(csvFileCatalogTypes)
+                                        .Skip(1) // skip header row
+                                        .Select(x => CreateCatalogType(x))
+                                        .Where(x => x != null);
+        }

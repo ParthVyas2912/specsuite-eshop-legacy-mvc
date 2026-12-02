@@ -1,0 +1,4 @@
+        public ApplicationModule(bool useMockData)
+        {
+            this.useMockData = useMockData;
+        }

@@ -1,0 +1,52 @@
+graph TD
+  subgraph "POST /"
+    F0_S1["Request data is bound into a CatalogI..."]
+    F0_S2["The action logs the incoming item name."]
+    F0_S1 --> F0_S2
+    F0_S3["The action checks ModelState.IsValid ..."]
+    F0_S2 --> F0_S3
+    F0_S4["Valid branch: the controller passes t..."]
+    F0_S3 --> F0_S4
+    F0_S5["After invoking service.CreateCatalogI..."]
+    F0_S4 --> F0_S5
+    F0_S6["Invalid branch: the controller fetche..."]
+    F0_S5 --> F0_S6
+    F0_S7["Invalid branch: the controller fetche..."]
+    F0_S6 --> F0_S7
+    F0_S8["Invalid branch: the controller return..."]
+    F0_S7 --> F0_S8
+  end
+  subgraph "POST /"
+    F1_S1["ASP.NET MVC binds request data into a..."]
+    F1_S2["The action logs the incoming catalog ..."]
+    F1_S1 --> F1_S2
+    F1_S3["The action checks ModelState.IsValid."]
+    F1_S2 --> F1_S3
+    F1_S4["If ModelState is valid, the bound Cat..."]
+    F1_S3 --> F1_S4
+    F1_S5["After the create service call, the ac..."]
+    F1_S4 --> F1_S5
+    F1_S6["If ModelState is invalid, the action ..."]
+    F1_S5 --> F1_S6
+    F1_S7["If ModelState is invalid, the action ..."]
+    F1_S6 --> F1_S7
+    F1_S8["If ModelState is invalid, the action ..."]
+    F1_S7 --> F1_S8
+  end
+  subgraph "POST /"
+    F2_S1["ASP.NET MVC invokes the POST Create a..."]
+    F2_S2["Logs the incoming operation using the..."]
+    F2_S1 --> F2_S2
+    F2_S3["Checks ModelState.IsValid to decide w..."]
+    F2_S2 --> F2_S3
+    F2_S4["If ModelState is valid, passes the bo..."]
+    F2_S3 --> F2_S4
+    F2_S5["On successful valid path, returns a r..."]
+    F2_S4 --> F2_S5
+    F2_S6["If ModelState is invalid, fetches cat..."]
+    F2_S5 --> F2_S6
+    F2_S7["If ModelState is invalid, fetches cat..."]
+    F2_S6 --> F2_S7
+    F2_S8["If ModelState is invalid, returns the..."]
+    F2_S7 --> F2_S8
+  end

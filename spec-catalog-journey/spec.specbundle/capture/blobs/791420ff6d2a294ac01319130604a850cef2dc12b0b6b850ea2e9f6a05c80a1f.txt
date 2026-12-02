@@ -1,0 +1,17 @@
+        public ActionResult Edit(int? id)
+        {
+            _log.Info($"Now loading... /Catalog/Edit?id={id}");
+            if (id == null)
+            {
+                return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
+            }
+            CatalogItem catalogItem = service.FindCatalogItem(id.Value);
+            if (catalogItem == null)
+            {
+                return HttpNotFound();
+            }
+            AddUriPlaceHolder(catalogItem);
+            ViewBag.CatalogBrandId = new SelectList(service.GetCatalogBrands(), "Id", "Brand", catalogItem.CatalogBrandId);
+            ViewBag.CatalogTypeId = new SelectList(service.GetCatalogTypes(), "Id", "Type", catalogItem.CatalogTypeId);
+            return View(catalogItem);
+        }

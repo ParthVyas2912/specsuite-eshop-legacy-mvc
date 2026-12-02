@@ -1,0 +1,16 @@
+        private void AddCatalogBrands(CatalogDBContext context)
+        {
+            var preconfiguredBrands = useCustomizationData
+                ? GetCatalogBrandsFromFile()
+                : PreconfiguredData.GetPreconfiguredCatalogBrands();
+
+            int sequenceId = GetSequenceIdFromSelectedDBSequence(context, DBBrandSequenceName);
+            foreach (var brand in preconfiguredBrands)
+            {
+                brand.Id = sequenceId;
+                context.CatalogBrands.Add(brand);
+                sequenceId++;
+            }
+
+            context.SaveChanges();
+        }

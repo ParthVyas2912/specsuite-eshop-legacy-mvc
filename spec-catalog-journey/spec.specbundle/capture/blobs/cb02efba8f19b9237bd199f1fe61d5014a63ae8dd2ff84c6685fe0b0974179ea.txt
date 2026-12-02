@@ -1,0 +1,14 @@
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public ActionResult Edit([Bind(Include = "Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder")] CatalogItem catalogItem)
+        {
+            _log.Info($"Now processing... /Catalog/Edit?id={catalogItem.Id}");
+            if (ModelState.IsValid)
+            {
+                service.UpdateCatalogItem(catalogItem);
+                return RedirectToAction("Index");
+            }
+            ViewBag.CatalogBrandId = new SelectList(service.GetCatalogBrands(), "Id", "Brand", catalogItem.CatalogBrandId);
+            ViewBag.CatalogTypeId = new SelectList(service.GetCatalogTypes(), "Id", "Type", catalogItem.CatalogTypeId);
+            return View(catalogItem);
+        }

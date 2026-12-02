@@ -1,0 +1,116 @@
+{
+  "ICatalogService": {
+    "fields": {
+      "FindCatalogItem": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "GetCatalogBrands": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "GetCatalogItemsPaginated": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "GetCatalogTypes": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "CreateCatalogItem": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "UpdateCatalogItem": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      },
+      "RemoveCatalogItem": {
+        "type": "function",
+        "typeDescriptor": {
+          "kind": "unknown",
+          "reason": "Unannotated or unknown primitive"
+        },
+        "fieldSemantics": {
+          "presence": "required",
+          "nullability": "non-null",
+          "wireBinding": {
+            "casing": "PascalCase"
+          },
+          "mutability": "mutable"
+        }
+      }
+    },
+    "sourceFile": "src/eShopLegacyMVC/Services/ICatalogService.cs",
+    "sourceLines": [
+      8,
+      17
+    ]
+  }
+}

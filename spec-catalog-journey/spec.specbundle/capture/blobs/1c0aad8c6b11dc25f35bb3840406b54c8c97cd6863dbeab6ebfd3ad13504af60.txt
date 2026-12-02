@@ -1,0 +1,6 @@
+        private static int GetSequenceIdFromSelectedDBSequence(CatalogDBContext context, string dBSequenceName)
+        {
+            var rawQuery = context.Database.SqlQuery<Int64>($"SELECT NEXT VALUE FOR {dBSequenceName}");
+            var sequenceId = (int)rawQuery.Single();
+            return sequenceId;
+        }

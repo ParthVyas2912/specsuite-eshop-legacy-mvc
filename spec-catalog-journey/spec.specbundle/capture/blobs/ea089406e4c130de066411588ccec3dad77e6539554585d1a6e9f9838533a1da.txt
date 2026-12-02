@@ -1,0 +1,7 @@
+        private void ChangeUriPlaceholder(IEnumerable<CatalogItem> items)
+        {
+            foreach (var catalogItem in items)
+            {
+                AddUriPlaceHolder(catalogItem);
+            }
+        }

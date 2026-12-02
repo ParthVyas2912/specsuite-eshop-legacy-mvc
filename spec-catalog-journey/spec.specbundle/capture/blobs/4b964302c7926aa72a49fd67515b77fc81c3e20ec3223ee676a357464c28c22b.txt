@@ -1,0 +1,16 @@
+        protected override void Load(ContainerBuilder builder)
+        {
+            
+                builder.RegisterType<CatalogService>()
+                    .As<ICatalogService>()
+                    .InstancePerLifetimeScope();
+            
+            builder.RegisterType<CatalogDBContext>()
+                .InstancePerLifetimeScope();
+
+            builder.RegisterType<CatalogDBInitializer>()
+                .InstancePerLifetimeScope();
+
+            builder.RegisterType<CatalogItemHiLoGenerator>()
+                .SingleInstance();
+        }

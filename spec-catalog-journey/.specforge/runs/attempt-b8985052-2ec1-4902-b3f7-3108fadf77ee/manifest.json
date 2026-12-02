@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "component": "specforge",
+  "run_id": "run-6a5c2113-9d18-4f6d-80c4-308dd103b597",
+  "attempt_id": "attempt-b8985052-2ec1-4902-b3f7-3108fadf77ee",
+  "command": "analyze",
+  "requested_mode": "standard",
+  "started_at": "2026-12-02T22:05:38.170Z",
+  "input_status": "not-fingerprinted",
+  "acceptance": "not-assessed"
+}

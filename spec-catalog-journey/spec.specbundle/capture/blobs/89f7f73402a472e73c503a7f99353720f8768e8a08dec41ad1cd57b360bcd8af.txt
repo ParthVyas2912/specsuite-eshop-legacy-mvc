@@ -1,0 +1,5 @@
+        public CatalogDBInitializer(CatalogItemHiLoGenerator indexGenerator)
+        {
+            this.indexGenerator = indexGenerator;
+            useCustomizationData = bool.Parse(ConfigurationManager.AppSettings["UseCustomizationData"]);
+        }

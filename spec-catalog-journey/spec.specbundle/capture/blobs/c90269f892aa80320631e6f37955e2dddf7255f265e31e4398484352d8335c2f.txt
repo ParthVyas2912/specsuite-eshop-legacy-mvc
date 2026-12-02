@@ -1,0 +1,5 @@
+        public void RemoveCatalogItem(CatalogItem catalogItem)
+        {
+            db.CatalogItems.Remove(catalogItem);
+            db.SaveChanges();
+        }

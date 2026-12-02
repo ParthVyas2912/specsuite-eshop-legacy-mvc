@@ -1,0 +1,14 @@
+        static CatalogType CreateCatalogType(string type)
+        {
+            type = type.Trim('"').Trim();
+
+            if (String.IsNullOrEmpty(type))
+            {
+                throw new Exception("catalog Type Name is empty");
+            }
+
+            return new CatalogType
+            {
+                Type = type,
+            };
+        }

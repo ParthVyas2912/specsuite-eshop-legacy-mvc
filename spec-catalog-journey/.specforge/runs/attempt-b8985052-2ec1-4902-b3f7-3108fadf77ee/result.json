@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "run-6a5c2113-9d18-4f6d-80c4-308dd103b597",
+  "attempt_id": "attempt-b8985052-2ec1-4902-b3f7-3108fadf77ee",
+  "execution": "returned",
+  "exit_code": 0,
+  "finished_at": "2026-12-02T22:08:38.800Z",
+  "semantic_status": "completed",
+  "validation": {
+    "schema_valid": true,
+    "total_refs": 436,
+    "resolved_refs": 436,
+    "broken_refs": 0,
+    "transcription_score": 100,
+    "blind_spots": 1
+  },
+  "outputs": {
+    "spec.yaml": "1ca5275259e74a1a29daa6114cd3e0be7ad8f35dea7a893121ff034df406ce75",
+    "analysis-report.json": "abc8b49a80c64d3c2a80bd6585beda9f27bdaf77fbb4169a6dffa99015a25cac"
+  },
+  "issues": []
+}

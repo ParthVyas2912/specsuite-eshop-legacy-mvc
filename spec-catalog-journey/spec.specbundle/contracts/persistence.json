@@ -1,0 +1,924 @@
+{
+  "models": {
+    "CatalogBrand": {
+      "description": "Data model: CatalogBrand",
+      "fields": {
+        "Id": {
+          "type": "integer",
+          "primaryKey": true,
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "Brand": {
+          "type": "string",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        }
+      },
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+      "sourceLines": [
+        7,
+        7
+      ]
+    },
+    "CatalogItem": {
+      "description": "Data model: CatalogItem",
+      "fields": {
+        "Id": {
+          "type": "integer",
+          "primaryKey": true,
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "Name": {
+          "type": "string",
+          "nullable": false,
+          "validation": [
+            {
+              "rule": "required",
+              "value": true
+            }
+          ],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "Description": {
+          "type": "string",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "Price": {
+          "type": "float",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "float64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "PictureFileName": {
+          "type": "string",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "PictureUri": {
+          "type": "string",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "CatalogTypeId": {
+          "type": "integer",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "CatalogType": {
+          "type": "$ref: '#/models/CatalogType'",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "ref",
+            "target": "CatalogType",
+            "specPointer": "#/models/CatalogType",
+            "canonicalUri": "spec://app/classes/class/CatalogType",
+            "resolution": "resolved"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "CatalogBrandId": {
+          "type": "integer",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "CatalogBrand": {
+          "type": "$ref: '#/models/CatalogBrand'",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "ref",
+            "target": "CatalogBrand",
+            "specPointer": "#/models/CatalogBrand",
+            "canonicalUri": "spec://app/classes/class/CatalogBrand",
+            "resolution": "resolved"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "AvailableStock": {
+          "type": "integer",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "RestockThreshold": {
+          "type": "integer",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "MaxStockThreshold": {
+          "type": "integer",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "OnReorder": {
+          "type": "boolean",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "boolean"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        }
+      },
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs",
+      "sourceLines": [
+        5,
+        5
+      ]
+    },
+    "CatalogType": {
+      "description": "Data model: CatalogType",
+      "fields": {
+        "Id": {
+          "type": "integer",
+          "primaryKey": true,
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "int64"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        },
+        "Type": {
+          "type": "string",
+          "nullable": false,
+          "validation": [],
+          "typeDescriptor": {
+            "kind": "scalar",
+            "scalar": "string"
+          },
+          "fieldSemantics": {
+            "presence": "required",
+            "nullability": "non-null",
+            "defaultDescriptor": {
+              "kind": "none"
+            },
+            "wireBinding": {
+              "casing": "PascalCase"
+            },
+            "mutability": "mutable"
+          }
+        }
+      },
+      "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs",
+      "sourceLines": [
+        7,
+        7
+      ]
+    }
+  },
+  "queryMap": {
+    "tables": [
+      {
+        "table": "catalogitems",
+        "readBy": [
+          {
+            "functionPath": "src/eShopLegacyMVC/Services/CatalogService.cs.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+            "operation": "select",
+            "columns": [],
+            "pattern": "Count all rows from CatalogItems",
+            "batch": false,
+            "conditions": [],
+            "orm": "entity-framework"
+          },
+          {
+            "functionPath": "src/eShopLegacyMVC/Services/CatalogService.cs.eShopLegacyMVC.Services.CatalogService.GetCatalogItemsPaginated",
+            "operation": "select",
+            "columns": [],
+            "pattern": "Read CatalogItems with CatalogBrand and CatalogType, ordered by Id, skipped by pageSize * pageIndex, limited by pageSize",
+            "batch": false,
+            "conditions": [],
+            "orm": "entity-framework"
+          },
+          {
+            "functionPath": "src/eShopLegacyMVC/Services/CatalogService.cs.eShopLegacyMVC.Services.CatalogService.FindCatalogItem",
+            "operation": "select",
+            "columns": [
+              "Id",
+              "CatalogBrand",
+              "CatalogType"
+            ],
+            "pattern": "db.CatalogItems.Include(c => c.CatalogBrand).Include(c => c.CatalogType).FirstOrDefault(ci => ci.Id == id)",
+            "batch": false,
+            "conditions": [
+              "ci.Id == id"
+            ],
+            "orm": "entity-framework"
+          }
+        ],
+        "writtenBy": [
+          {
+            "functionPath": "src/eShopLegacyMVC/Services/CatalogService.cs.eShopLegacyMVC.Services.CatalogService.CreateCatalogItem",
+            "operation": "insert",
+            "columns": [
+              "Id"
+            ],
+            "pattern": "Add entity to db.CatalogItems and call SaveChanges()",
+            "batch": false,
+            "conditions": [],
+            "orm": "entity-framework"
+          },
+          {
+            "functionPath": "src/eShopLegacyMVC/Services/CatalogService.cs.eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem",
+            "operation": "delete",
+            "columns": [],
+            "pattern": "Remove entity from CatalogItems and call SaveChanges()",
+            "batch": false,
+            "conditions": [],
+            "orm": "entity-framework"
+          }
+        ],
+        "queriedColumns": [
+          "id",
+          "catalogbrand",
+          "catalogtype"
+        ],
+        "accessPattern": "balanced",
+        "totalQueries": 5
+      }
+    ],
+    "totalInteractions": 5,
+    "dbFunctions": 4,
+    "method": "llm"
+  },
+  "persistenceCatalog": {
+    "entities": {
+      "CatalogBrand": {
+        "id": "CatalogBrand",
+        "canonicalUri": "spec://db/persistence/relational-orm/CatalogBrand",
+        "name": "CatalogBrand",
+        "storageKind": "relational-orm",
+        "tableOrCollection": "catalog_brands",
+        "domainTypePointer": "#/models/CatalogBrand",
+        "fields": {
+          "Id": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+              }
+            },
+            "columnName": "id"
+          },
+          "Brand": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs"
+              }
+            },
+            "columnName": "brand"
+          }
+        },
+        "primaryKey": [
+          "Id"
+        ],
+        "repositoryOperations": [],
+        "provenance": {
+          "authority": "ast-declared",
+          "sourceFile": "src/eShopLegacyMVC/Models/CatalogBrand.cs",
+          "startLine": 7,
+          "endLine": 7,
+          "extractor": "persistence-extractor"
+        }
+      },
+      "CatalogItem": {
+        "id": "CatalogItem",
+        "canonicalUri": "spec://db/persistence/relational-orm/CatalogItem",
+        "name": "CatalogItem",
+        "storageKind": "relational-orm",
+        "tableOrCollection": "catalog_items",
+        "domainTypePointer": "#/models/CatalogItem",
+        "fields": {
+          "Id": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "id"
+          },
+          "Name": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "constraints": [
+                "required=true"
+              ],
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "name"
+          },
+          "Description": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "description"
+          },
+          "Price": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "float64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "price"
+          },
+          "PictureFileName": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "picture_file_name"
+          },
+          "PictureUri": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "picture_uri"
+          },
+          "CatalogTypeId": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "catalog_type_id"
+          },
+          "CatalogType": {
+            "type": {
+              "kind": "ref",
+              "target": "CatalogType",
+              "canonicalUri": "spec://app/classes/class/CatalogType",
+              "specPointer": "#/classes/CatalogType",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "catalog_type"
+          },
+          "CatalogBrandId": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "catalog_brand_id"
+          },
+          "CatalogBrand": {
+            "type": {
+              "kind": "ref",
+              "target": "CatalogBrand",
+              "canonicalUri": "spec://app/classes/class/CatalogBrand",
+              "specPointer": "#/classes/CatalogBrand",
+              "resolution": "resolved"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "catalog_brand"
+          },
+          "AvailableStock": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "available_stock"
+          },
+          "RestockThreshold": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "restock_threshold"
+          },
+          "MaxStockThreshold": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "max_stock_threshold"
+          },
+          "OnReorder": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "boolean"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs"
+              }
+            },
+            "columnName": "on_reorder"
+          }
+        },
+        "primaryKey": [
+          "Id"
+        ],
+        "repositoryOperations": [],
+        "provenance": {
+          "authority": "ast-declared",
+          "sourceFile": "src/eShopLegacyMVC/Models/CatalogItem.cs",
+          "startLine": 5,
+          "endLine": 5,
+          "extractor": "persistence-extractor"
+        }
+      },
+      "CatalogType": {
+        "id": "CatalogType",
+        "canonicalUri": "spec://db/persistence/relational-orm/CatalogType",
+        "name": "CatalogType",
+        "storageKind": "relational-orm",
+        "tableOrCollection": "catalog_types",
+        "domainTypePointer": "#/models/CatalogType",
+        "fields": {
+          "Id": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "int64"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs"
+              }
+            },
+            "columnName": "id"
+          },
+          "Type": {
+            "type": {
+              "kind": "scalar",
+              "scalar": "string"
+            },
+            "semantics": {
+              "presence": "required",
+              "nullability": "non-null",
+              "wireBinding": {
+                "casing": "PascalCase"
+              },
+              "mutability": "mutable",
+              "provenance": {
+                "authority": "ast-declared",
+                "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs"
+              }
+            },
+            "columnName": "type"
+          }
+        },
+        "primaryKey": [
+          "Id"
+        ],
+        "repositoryOperations": [],
+        "provenance": {
+          "authority": "ast-declared",
+          "sourceFile": "src/eShopLegacyMVC/Models/CatalogType.cs",
+          "startLine": 7,
+          "endLine": 7,
+          "extractor": "persistence-extractor"
+        }
+      }
+    },
+    "stateMachines": [],
+    "operationBehaviors": {
+      "spec://app/models~1catalogitemhilogenerator/function/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue": {
+        "operationUri": "spec://app/models~1catalogitemhilogenerator/function/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+        "specPointer": "#/modules/models~1catalogitemhilogenerator/functions/eShopLegacyMVC.Models.CatalogItemHiLoGenerator.GetNextSequenceValue",
+        "preconditions": [],
+        "postconditions": [],
+        "stateFrame": {
+          "reads": [],
+          "creates": [],
+          "updates": [],
+          "deletes": [],
+          "externalEffects": []
+        },
+        "transactionBoundary": {
+          "mode": "none"
+        },
+        "concurrencyPolicy": {
+          "idempotent": "unknown",
+          "locking": "mutex",
+          "cancellationSupported": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+        IEnumerable<CatalogType> GetCatalogTypes();

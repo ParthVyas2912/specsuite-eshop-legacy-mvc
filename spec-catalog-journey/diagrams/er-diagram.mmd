@@ -1,0 +1,25 @@
+erDiagram
+  CatalogBrand {
+    integer Id PK
+    string Brand
+  }
+  CatalogItem {
+    integer Id PK
+    string Name
+    string Description
+    float Price
+    string PictureFileName
+    string PictureUri
+    integer CatalogTypeId
+    CatalogType CatalogType
+    integer CatalogBrandId
+    CatalogBrand CatalogBrand
+    integer AvailableStock
+    integer RestockThreshold
+    integer MaxStockThreshold
+    boolean OnReorder
+  }
+  CatalogType {
+    integer Id PK
+    string Type
+  }

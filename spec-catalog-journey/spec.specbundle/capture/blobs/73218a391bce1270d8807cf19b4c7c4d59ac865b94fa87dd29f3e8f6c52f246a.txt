@@ -1,0 +1,3 @@
+        public CatalogDBContext() : base("name=CatalogDBContext")
+        {
+        }

@@ -1,0 +1,9 @@
+        protected override void Dispose(bool disposing)
+        {
+            _log.Debug($"Now disposing");
+            if (disposing)
+            {
+                service.Dispose();
+            }
+            base.Dispose(disposing);
+        }
