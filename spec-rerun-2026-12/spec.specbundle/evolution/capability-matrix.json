@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "authority": "consumer-scoped-capability-assessment",
+  "profiles": {
+    "smith-v5-agentic": {
+      "profileId": "smith-v5-agentic",
+      "status": "ready-with-lowering",
+      "canAdmit": true,
+      "nativeConstructs": [
+        "modules-and-callables",
+        "routes-and-surfaces",
+        "oop-classes-and-di"
+      ],
+      "loweredConstructs": [
+        "native-profile:dotnet-aspnet"
+      ],
+      "advisoryNotes": [
+        "297 advisory unresolved item(s) retained for owner inspection."
+      ],
+      "blockingIssues": []
+    },
+    "smith-v4-slice": {
+      "profileId": "smith-v4-slice",
+      "status": "ready-with-lowering",
+      "canAdmit": true,
+      "nativeConstructs": [
+        "work-unit-slices"
+      ],
+      "loweredConstructs": [
+        "class-work-units"
+      ],
+      "advisoryNotes": [],
+      "blockingIssues": []
+    },
+    "tinker-living-spec": {
+      "profileId": "tinker-living-spec",
+      "status": "ready",
+      "canAdmit": true,
+      "nativeConstructs": [
+        "immutable-original-planned-revisions",
+        "cross-estate-impact-graph",
+        "vertical-slice-inspector"
+      ],
+      "loweredConstructs": [],
+      "advisoryNotes": [],
+      "blockingIssues": []
+    },
+    "sql-v2-migration": {
+      "profileId": "sql-v2-migration",
+      "status": "requires-input",
+      "canAdmit": false,
+      "nativeConstructs": [],
+      "loweredConstructs": [],
+      "advisoryNotes": [
+        "Application persistence queries detected; attach db-spec.yaml for full DDL/routine migration."
+      ],
+      "blockingIssues": [
+        "Attach db-spec.yaml from analyze-db for live SQL v2 migration."
+      ]
+    },
+    "mainframe-v2": {
+      "profileId": "mainframe-v2",
+      "status": "not-applicable",
+      "canAdmit": false,
+      "nativeConstructs": [],
+      "loweredConstructs": [],
+      "advisoryNotes": [
+        "No COBOL/JCL/CICS/IBM i units present in this specification."
+      ],
+      "blockingIssues": []
+    },
+    "analytics-compiler": {
+      "profileId": "analytics-compiler",
+      "status": "not-applicable",
+      "canAdmit": false,
+      "nativeConstructs": [],
+      "loweredConstructs": [],
+      "advisoryNotes": [
+        "No analytics semantic spec or sourceEstate capture present."
+      ],
+      "blockingIssues": []
+    },
+    "deterministic-dto-codegen": {
+      "profileId": "deterministic-dto-codegen",
+      "status": "ready",
+      "canAdmit": true,
+      "nativeConstructs": [
+        "canonical-type-descriptors"
+      ],
+      "loweredConstructs": [],
+      "advisoryNotes": [],
+      "blockingIssues": []
+    }
+  }
+}

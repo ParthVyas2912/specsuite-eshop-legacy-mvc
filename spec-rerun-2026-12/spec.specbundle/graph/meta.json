@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "estatesPresent": [
+    "app",
+    "contracts",
+    "db",
+    "requirements",
+    "ui"
+  ],
+  "stats": {
+    "nodeCount": 210,
+    "edgeCount": 167,
+    "crossEstateEdgeCount": 43,
+    "byEstate": {
+      "app": 164,
+      "contracts": 4,
+      "db": 8,
+      "requirements": 25,
+      "ui": 9
+    }
+  }
+}

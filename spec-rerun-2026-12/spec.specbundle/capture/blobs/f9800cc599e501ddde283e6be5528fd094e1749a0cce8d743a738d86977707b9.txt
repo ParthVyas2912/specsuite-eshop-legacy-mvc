@@ -1,0 +1,8 @@
+        public void UpdateCatalogItem(CatalogItem modifiedItem)
+        {
+            var originalItem = FindCatalogItem(modifiedItem.Id);
+            if (originalItem != null)
+            {
+                catalogItems[catalogItems.IndexOf(originalItem)] = modifiedItem;
+            }
+        }

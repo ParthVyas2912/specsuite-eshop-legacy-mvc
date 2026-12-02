@@ -1,0 +1,16 @@
+        private void AddCatalogTypes(CatalogDBContext context)
+        {
+            var preconfiguredTypes = useCustomizationData
+                ? GetCatalogTypesFromFile()
+                : PreconfiguredData.GetPreconfiguredCatalogTypes();
+
+            int sequenceId = GetSequenceIdFromSelectedDBSequence(context, DBCatalogSequenceName);
+            foreach (var type in preconfiguredTypes)
+            {
+                type.Id = sequenceId;
+                context.CatalogTypes.Add(type);
+                sequenceId++;
+            }
+
+            context.SaveChanges();
+        }

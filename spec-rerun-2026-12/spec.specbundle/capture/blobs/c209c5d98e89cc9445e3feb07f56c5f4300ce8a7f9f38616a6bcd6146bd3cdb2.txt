@@ -1,0 +1,4 @@
+        public PicController(ICatalogService service)
+        {
+            this.service = service;
+        }

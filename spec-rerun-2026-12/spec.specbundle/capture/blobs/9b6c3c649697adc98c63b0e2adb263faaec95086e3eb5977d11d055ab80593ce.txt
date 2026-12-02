@@ -1,0 +1,5 @@
+        public IEnumerable<Models.CatalogBrand> Get()
+        {
+            var brands = _service.GetCatalogBrands();
+            return brands;
+        }

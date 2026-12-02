@@ -1,0 +1,27 @@
+        static string[] GetHeaders(string csvfile, string[] requiredHeaders, string[] optionalHeaders = null)
+        {
+            string[] csvheaders = File.ReadLines(csvfile).First().ToLowerInvariant().Split(',');
+
+            if (csvheaders.Count() < requiredHeaders.Count())
+            {
+                throw new Exception($"requiredHeader count '{ requiredHeaders.Count()}' is bigger then csv header count '{csvheaders.Count()}' ");
+            }
+
+            if (optionalHeaders != null)
+            {
+                if (csvheaders.Count() > (requiredHeaders.Count() + optionalHeaders.Count()))
+                {
+                    throw new Exception($"csv header count '{csvheaders.Count()}'  is larger then required '{requiredHeaders.Count()}' and optional '{optionalHeaders.Count()}' headers count");
+                }
+            }
+
+            foreach (var requiredHeader in requiredHeaders)
+            {
+                if (!csvheaders.Contains(requiredHeader.ToLowerInvariant()))
+                {
+                    throw new Exception($"does not contain required header '{requiredHeader}'");
+                }
+            }
+
+            return csvheaders;
+        }

@@ -1,0 +1,20 @@
+        static IEnumerable<CatalogBrand> GetCatalogBrandsFromFile()
+        {
+            var contentRootPath = HostingEnvironment.ApplicationPhysicalPath;
+            string csvFileCatalogBrands = Path.Combine(contentRootPath, "Setup", "CatalogBrands.csv");
+
+            if (!File.Exists(csvFileCatalogBrands))
+            {
+                return PreconfiguredData.GetPreconfiguredCatalogBrands();
+            }
+
+            string[] csvheaders;
+
+            string[] requiredHeaders = { "catalogbrand" };
+            csvheaders = GetHeaders(csvFileCatalogBrands, requiredHeaders);
+
+            return File.ReadAllLines(csvFileCatalogBrands)
+                                        .Skip(1) // skip header row
+                                        .Select(x => CreateCatalogBrand(x))
+                                        .Where(x => x != null);
+        }

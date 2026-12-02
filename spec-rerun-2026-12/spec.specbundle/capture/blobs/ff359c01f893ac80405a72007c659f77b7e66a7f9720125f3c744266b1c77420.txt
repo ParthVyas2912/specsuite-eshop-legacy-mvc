@@ -1,0 +1,4 @@
+        public BrandsController(ICatalogService service)
+        {
+            _service = service;
+        }

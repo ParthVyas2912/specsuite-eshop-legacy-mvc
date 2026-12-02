@@ -1,0 +1,865 @@
+specforge_gap_analysis: 1.0.0
+summary:
+  totalGaps: 72
+  bySeverity:
+    critical: 0
+    high: 2
+    medium: 68
+    low: 2
+  byCategory:
+    unresolved-type: 1
+    missing-algorithm: 1
+    incomplete-data-model: 4
+    missing-error-handling: 51
+    missing-side-effects: 13
+    missing-source-code: 2
+  overallFidelityScore: 30.8
+  remediationEstimate: ~6.2 hours
+gaps:
+  - id: gap-66
+    severity: high
+    category: unresolved-type
+    entity: components
+    entityType: component
+    description: "49 of 49 component state/prop type annotations are unresolved (type: any) — 100% unresolved."
+    impact: Reconstructed components will lack type safety. State shapes, prop contracts, and data flow cannot be validated.
+    remediation: Ensure components have explicit TypeScript type annotations on useState<T>() generics and props interfaces.
+    confidence: 0
+  - id: gap-49
+    severity: high
+    category: missing-algorithm
+    entity: eShopLegacyMVC.Services.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    sourceLines:
+      - 11
+      - 11
+    description: Function "eShopLegacyMVC.Services.GetCatalogBrands" has no algorithm steps. Reconstruction will only have a
+      description, not step-by-step logic.
+    impact: Code generator will have to guess the implementation from the purpose description alone.
+    remediation: 'Add algorithm steps for "eShopLegacyMVC.Services.GetCatalogBrands": break down its logic into numbered
+      steps describing what happens in sequence.'
+    confidence: 0.99
+  - id: gap-67
+    severity: medium
+    category: incomplete-data-model
+    entity: BrandDTO
+    entityType: model
+    sourceFile: src/eShopLegacyMVC/Controllers/WebApi/FilesController.cs
+    description: Model "BrandDTO" has foreign-key-like fields but no relations defined.
+    impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
+    remediation: Define relations for "BrandDTO" based on its foreign key fields.
+    confidence: 0.5
+  - id: gap-68
+    severity: medium
+    category: incomplete-data-model
+    entity: CatalogBrand
+    entityType: model
+    sourceFile: src/eShopLegacyMVC/Models/CatalogBrand.cs
+    description: Model "CatalogBrand" has foreign-key-like fields but no relations defined.
+    impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
+    remediation: Define relations for "CatalogBrand" based on its foreign key fields.
+    confidence: 0.5
+  - id: gap-69
+    severity: medium
+    category: incomplete-data-model
+    entity: CatalogItem
+    entityType: model
+    sourceFile: src/eShopLegacyMVC/Models/CatalogItem.cs
+    description: Model "CatalogItem" has foreign-key-like fields but no relations defined.
+    impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
+    remediation: Define relations for "CatalogItem" based on its foreign key fields.
+    confidence: 0.5
+  - id: gap-70
+    severity: medium
+    category: incomplete-data-model
+    entity: CatalogType
+    entityType: model
+    sourceFile: src/eShopLegacyMVC/Models/CatalogType.cs
+    description: Model "CatalogType" has foreign-key-like fields but no relations defined.
+    impact: ORM relations (hasMany, belongsTo, etc.) will be missing in the generated code.
+    remediation: Define relations for "CatalogType" based on its foreign key fields.
+    confidence: 0.5
+  - id: gap-61
+    severity: medium
+    category: missing-error-handling
+    entity: MvcBuildViews
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/eShopLegacyMVC.csproj
+    description: Function "MvcBuildViews" has no error cases documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.6
+  - id: gap-63
+    severity: medium
+    category: missing-error-handling
+    entity: POST /
+    entityType: route
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Route POST / has no error responses documented.
+    impact: Reconstructed endpoint will not handle error cases properly.
+    remediation: "Document all error responses for POST /: status codes, error codes, conditions that trigger them."
+    confidence: 0.89
+  - id: gap-64
+    severity: medium
+    category: missing-error-handling
+    entity: POST /
+    entityType: route
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Route POST / has no error responses documented.
+    impact: Reconstructed endpoint will not handle error cases properly.
+    remediation: "Document all error responses for POST /: status codes, error codes, conditions that trigger them."
+    confidence: 0.89
+  - id: gap-65
+    severity: medium
+    category: missing-error-handling
+    entity: POST /
+    entityType: route
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Route POST / has no error responses documented.
+    impact: Reconstructed endpoint will not handle error cases properly.
+    remediation: "Document all error responses for POST /: status codes, error codes, conditions that trigger them."
+    confidence: 0.89
+  - id: gap-7
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.Index
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.Index" has no error cases documented but appears to
+      handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-10
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-11
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-16
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L22_0
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/WebApi/BrandsController.cs
+    description: Function "eShopLegacyMVC.Controllers.WebApi.BrandsController.Get__L22_0" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-18
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.WebApi.FilesController.Get
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/WebApi/FilesController.cs
+    description: Function "eShopLegacyMVC.Controllers.WebApi.FilesController.Get" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-34
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.FindCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.FindCatalogItem" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-37
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.UpdateCatalogItem" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.98
+  - id: gap-62
+    severity: medium
+    category: missing-error-handling
+    entity: GET /api
+    entityType: route
+    sourceFile: src/eShopLegacyMVC/Controllers/Api/CatalogController.cs
+    description: Route GET /api has no error responses documented.
+    impact: Reconstructed endpoint will not handle error cases properly.
+    remediation: "Document all error responses for GET /api: status codes, error codes, conditions that trigger them."
+    confidence: 0.98
+  - id: gap-1
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.BundleConfig.RegisterBundles
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/App_Start/BundleConfig.cs
+    description: Function "eShopLegacyMVC.BundleConfig.RegisterBundles" has no error cases documented but appears to handle
+      user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-2
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.FilterConfig.RegisterGlobalFilters
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/App_Start/FilterConfig.cs
+    description: Function "eShopLegacyMVC.FilterConfig.RegisterGlobalFilters" has no error cases documented but appears to
+      handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-3
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.RouteConfig.RegisterRoutes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/App_Start/RouteConfig.cs
+    description: Function "eShopLegacyMVC.RouteConfig.RegisterRoutes" has no error cases documented but appears to handle
+      user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-4
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.WebApiConfig.Register
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/App_Start/WebApiConfig.cs
+    description: Function "eShopLegacyMVC.WebApiConfig.Register" has no error cases documented but appears to handle user
+      input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-5
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.Api.CatalogController2.Index
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/Api/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.Api.CatalogController2.Index" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-6
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.CatalogController
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.CatalogController" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-8
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.Create__L49_0
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.Create__L49_0" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-9
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.Create__L60_1
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.Create__L60_1" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-12
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.CatalogController.Dispose
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/CatalogController.cs
+    description: Function "eShopLegacyMVC.Controllers.CatalogController.Dispose" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-13
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.PicController.PicController
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/PicController.cs
+    description: Function "eShopLegacyMVC.Controllers.PicController.PicController" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-14
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.PicController.GetImageMimeTypeFromImageFileExtension
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/PicController.cs
+    description: Function "eShopLegacyMVC.Controllers.PicController.GetImageMimeTypeFromImageFileExtension" has no error
+      cases documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-15
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.WebApi.BrandsController.BrandsController
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/WebApi/BrandsController.cs
+    description: Function "eShopLegacyMVC.Controllers.WebApi.BrandsController.BrandsController" has no error cases
+      documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-17
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Controllers.WebApi.FilesController.FilesController
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Controllers/WebApi/FilesController.cs
+    description: Function "eShopLegacyMVC.Controllers.WebApi.FilesController.FilesController" has no error cases documented
+      but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-19
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogDBContext.cs
+    description: Function "eShopLegacyMVC.Models.CatalogDBContext.CatalogDBContext" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-20
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogDBContext.cs
+    description: Function "eShopLegacyMVC.Models.CatalogDBContext.OnModelCreating" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-21
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogDBContext.cs
+    description: Function "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogType" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-22
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogDBContext.cs
+    description: Function "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogBrand" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-23
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogDBContext.cs
+    description: Function "eShopLegacyMVC.Models.CatalogDBContext.ConfigureCatalogItem" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-24
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.CatalogItem.CatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/CatalogItem.cs
+    description: Function "eShopLegacyMVC.Models.CatalogItem.CatalogItem" has no error cases documented but appears to
+      handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-25
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems" likely has
+      side effects (based on its name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems" and add side
+      effects: database operations, network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-26
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogItems" has no error
+      cases documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-27
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands" likely has
+      side effects (based on its name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands" and add side
+      effects: database operations, network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-28
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogBrands" has no
+      error cases documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-29
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes" likely has
+      side effects (based on its name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes" and add side
+      effects: database operations, network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-30
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs
+    description: Function "eShopLegacyMVC.Models.Infrastructure.PreconfiguredData.GetPreconfiguredCatalogTypes" has no error
+      cases documented but appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-31
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Modules/ApplicationModule.cs
+    description: Function "eShopLegacyMVC.Modules.ApplicationModule.ApplicationModule" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-32
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Modules.ApplicationModule.Load
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Modules/ApplicationModule.cs
+    description: Function "eShopLegacyMVC.Modules.ApplicationModule.Load" has no error cases documented but appears to
+      handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-33
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.CatalogService
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.CatalogService" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-35
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.GetCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.GetCatalogTypes" has no error cases documented but appears
+      to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-36
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.GetCatalogBrands" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-38
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CatalogService.RemoveCatalogItem" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-39
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.CatalogServiceMock" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-40
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.FindCatalogItem" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-41
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" likely has side effects (based on its
+      name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" and add side effects: database
+      operations, network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-42
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogTypes" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-43
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" likely has side effects (based on
+      its name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" and add side effects: database
+      operations, network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-44
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.GetCatalogBrands" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-45
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.RemoveCatalogItem" has no error cases documented but
+      appears to handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-47
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.FindCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.FindCatalogItem" likely has side effects (based on its name/context) but
+      none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.FindCatalogItem" and add side effects: database operations, network calls,
+      file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-48
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.FindCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.FindCatalogItem" has no error cases documented but appears to handle user
+      input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-50
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogBrands" likely has side effects (based on its name/context) but
+      none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.GetCatalogBrands" and add side effects: database operations, network
+      calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-51
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.GetCatalogBrands
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogBrands" has no error cases documented but appears to handle
+      user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-52
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.GetCatalogItemsPaginated
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogItemsPaginated" likely has side effects (based on its
+      name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.GetCatalogItemsPaginated" and add side effects: database operations,
+      network calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-53
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.GetCatalogItemsPaginated
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogItemsPaginated" has no error cases documented but appears to
+      handle user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-54
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.GetCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogTypes" likely has side effects (based on its name/context) but
+      none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.GetCatalogTypes" and add side effects: database operations, network calls,
+      file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-55
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.GetCatalogTypes
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.GetCatalogTypes" has no error cases documented but appears to handle user
+      input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-56
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.CreateCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CreateCatalogItem" likely has side effects (based on its name/context)
+      but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.CreateCatalogItem" and add side effects: database operations, network
+      calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-57
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.CreateCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.CreateCatalogItem" has no error cases documented but appears to handle
+      user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-58
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.UpdateCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.UpdateCatalogItem" likely has side effects (based on its name/context)
+      but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.UpdateCatalogItem" and add side effects: database operations, network
+      calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-59
+    severity: medium
+    category: missing-error-handling
+    entity: eShopLegacyMVC.Services.UpdateCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.UpdateCatalogItem" has no error cases documented but appears to handle
+      user input or external calls.
+    impact: Reconstructed function may not handle errors correctly, leading to crashes or wrong behavior.
+    remediation: "Document error conditions: what can go wrong, what exceptions/error codes are returned, and how failures
+      are handled."
+    confidence: 0.99
+  - id: gap-60
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.RemoveCatalogItem
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/ICatalogService.cs
+    description: Function "eShopLegacyMVC.Services.RemoveCatalogItem" likely has side effects (based on its name/context)
+      but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.RemoveCatalogItem" and add side effects: database operations, network
+      calls, file I/O, events emitted.'
+    confidence: 0.99
+  - id: gap-46
+    severity: medium
+    category: missing-side-effects
+    entity: eShopLegacyMVC.Services.CatalogServiceMock.Dispose
+    entityType: function
+    sourceFile: src/eShopLegacyMVC/Services/CatalogServiceMock.cs
+    description: Function "eShopLegacyMVC.Services.CatalogServiceMock.Dispose" likely has side effects (based on its
+      name/context) but none were captured.
+    impact: Missing side effects (DB writes, API calls, events) will cause the reconstructed app to behave differently.
+    remediation: 'Review "eShopLegacyMVC.Services.CatalogServiceMock.Dispose" and add side effects: database operations,
+      network calls, file I/O, events emitted.'
+    confidence: 1
+  - id: gap-71
+    severity: low
+    category: missing-source-code
+    entity: eShopLegacy.Utilities/Properties/AssemblyInfo.cs
+    entityType: module
+    sourceFile: eShopLegacy.Utilities/Properties/AssemblyInfo.cs
+    description: Source file "eShopLegacy.Utilities/Properties/AssemblyInfo.cs" has no extracted functions or classes. It
+      may contain important logic that was missed.
+    impact: Any functionality in this file will be absent from the reconstructed app.
+    remediation: Review "eShopLegacy.Utilities/Properties/AssemblyInfo.cs" to determine if it contains important logic that
+      should be in the spec.
+    confidence: 0.4
+  - id: gap-72
+    severity: low
+    category: missing-source-code
+    entity: src/eShopLegacyMVC/Properties/AssemblyInfo.cs
+    entityType: module
+    sourceFile: src/eShopLegacyMVC/Properties/AssemblyInfo.cs
+    description: Source file "src/eShopLegacyMVC/Properties/AssemblyInfo.cs" has no extracted functions or classes. It may
+      contain important logic that was missed.
+    impact: Any functionality in this file will be absent from the reconstructed app.
+    remediation: Review "src/eShopLegacyMVC/Properties/AssemblyInfo.cs" to determine if it contains important logic that
+      should be in the spec.
+    confidence: 0.4

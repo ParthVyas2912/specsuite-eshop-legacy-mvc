@@ -1,0 +1,4 @@
+        public IEnumerable<CatalogBrand> GetCatalogBrands()
+        {
+            return db.CatalogBrands;
+        }

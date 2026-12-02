@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "projectRoot": "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop",
+  "createdAt": "2026-12-02T21:10:34.040Z",
+  "lastUpdatedAt": "2026-12-02T21:11:59.570Z",
+  "entries": {
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/.specforgeignore": {
+      "hash": "b29a01b581c44d956384104b33a629ecfd7539ef11a84b63d3cea68d98a8c34d",
+      "size": 351,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "unknown"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/eShopLegacy.Utilities/Properties/AssemblyInfo.cs": {
+      "hash": "864951f53222affbd7ea22f71685349af6949fc5e08363eda8d3983b5260fdd0",
+      "size": 1413,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/eShopLegacy.Utilities/Serializing.cs": {
+      "hash": "5834131d440f5330182574bbe0ba3f46ee53fac4f3e82eb5592a0cd15f8fdafd",
+      "size": 688,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/eShopLegacy.Utilities/eShopLegacy.Utilities.csproj": {
+      "hash": "080a33eb1075c1db8aaaac824356957b63c6fda96e42fccd64566f02993ed710",
+      "size": 2181,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/eShopLegacyMVC.sln": {
+      "hash": "b9e72d735976232003bf3be56770bf23c31ad64fa484e3a79f7a00501dc8eb00",
+      "size": 1634,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "sln"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/App_Start/BundleConfig.cs": {
+      "hash": "fe058887de9cb2e8da91fc56fbfbc706224ade067d51d1a2789413c05c919ec2",
+      "size": 1319,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/App_Start/FilterConfig.cs": {
+      "hash": "a752fc6003dde5d6182e765aa6e06449ea9e521b65f8b14b948cef2290629a26",
+      "size": 269,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/App_Start/RouteConfig.cs": {
+      "hash": "aa2470d679f5e6db76160cb1b9bed27a69092dd06959ebc0c2fa8a12db9eb9c5",
+      "size": 546,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/App_Start/WebApiConfig.cs": {
+      "hash": "6c100018dc5838deaec0ae299d2d2e5fb0de8394fd1f8b9894901a04e80d880f",
+      "size": 466,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/ApplicationInsights.config": {
+      "hash": "ef60a5ea0ea99504ebd000baf7834826caa57cb799f47195930e5ac6266f48c1",
+      "size": 8649,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/Site.css": {
+      "hash": "5c97beade784fda94ab785361df3a1db14754e7f1182c358362aa6772d7e06ec",
+      "size": 3683,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/base.css": {
+      "hash": "92b142d83796253b1317a6f8551946810f20fcaa90cd6d3b17e50796fd90af15",
+      "size": 912,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/bootstrap-grid.css": {
+      "hash": "7026b32c8b5a33e673e54133bbd1cdce581685796f9270b38dd138e4b05e4e7b",
+      "size": 64548,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/bootstrap-reboot.css": {
+      "hash": "65af136a8018835073994f517bb162cba1e1dda7388ecc0f13530a793b3de5bc",
+      "size": 4897,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/bootstrap.css": {
+      "hash": "35fbb6dc3891aacaf1ffa07abec2344fdbc454aab533a2a03bcf93577eb7837b",
+      "size": 192348,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Content/custom.css": {
+      "hash": "5faee0cc0bf4c55694b1772dcadb9dd726454cad4cb4ebf52e75e8b63a05eaae",
+      "size": 493,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "css"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Controllers/Api/CatalogController.cs": {
+      "hash": "b41a9bc5ba4f069159dae4bf16edcf38448e77e667520b0dd033c7485a01d503",
+      "size": 284,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Controllers/CatalogController.cs": {
+      "hash": "26da7ec9916c3750c259593e8f6971a7b36aa17689005e73528b25a26567c1a5",
+      "size": 6455,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Controllers/PicController.cs": {
+      "hash": "b112af250bd4bb83430d4e01c52d423fa9c552756afa75b0776d950603217a08",
+      "size": 2711,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Controllers/WebApi/BrandsController.cs": {
+      "hash": "cf682d06cdd3d76a97ce36a4faff6ff05df7d0b0c3d1f205162db9b18bfee691",
+      "size": 1477,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Controllers/WebApi/FilesController.cs": {
+      "hash": "a3deaa2b31f094801f302694248f5ff488a203cd5efebb1e1f3a511f7ad4fc79",
+      "size": 1140,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Global.asax": {
+      "hash": "cbbd7acec8101a4a2b620bb36477958835c541e6fa4332466f59ec5dafc953bc",
+      "size": 105,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "unknown"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Global.asax.cs": {
+      "hash": "a931b45c03fa2ee9c75c0f4495fafb6d588a3e2e21da2d3f49d6b8fb91d8f93f",
+      "size": 3690,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/CatalogBrand.cs": {
+      "hash": "b7f344efe95f0cfca7f49921ba8f417f471c4bbaec5636f1fc9052f96a12baa2",
+      "size": 244,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/CatalogDBContext.cs": {
+      "hash": "f99cabe243a35595125d8298e3c7ca827f108b87605186a9251ee19e1cf8be94",
+      "size": 2581,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/CatalogItem.cs": {
+      "hash": "66a7740b24fb1d3e93fa91ccea9096915238e906683a34cb8c8fd9301cb5962f",
+      "size": 2110,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/CatalogItemHiLoGenerator.cs": {
+      "hash": "b339697b6d2d64aa983764f65b8203034ea37697cca68da4ec23d4112f04d25d",
+      "size": 996,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/CatalogType.cs": {
+      "hash": "422072e85b89d63337018d9bdcc0c513e6dfde2d18b8027324c0f340b17c45d0",
+      "size": 242,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/Infrastructure/CatalogDBInitializer.cs": {
+      "hash": "e25ba9a59638b6a7aa914747724761299ee1e43f74df43ae0b768813ae1c0c22",
+      "size": 14527,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/Infrastructure/PreconfiguredData.cs": {
+      "hash": "fb4c52e8343a755144cb16d9d02ec1dfa7f199e16578590868ffec192b8b62f2",
+      "size": 3800,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_brand_hilo.Sequence.sql": {
+      "hash": "e537454d09683097a52924b748fdaf0d71b2db94cb3c471ae98fac8c0c175116",
+      "size": 307,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "sql"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_hilo.Sequence.sql": {
+      "hash": "c03f1dc1e8ea70a0a3e5ba59e79709483897c054625b03111e481bae3183c0e1",
+      "size": 296,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "sql"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Models/Infrastructure/dbo.catalog_type_hilo.Sequence.sql": {
+      "hash": "502977c3257ab2987ef55dce271cd19a6c8e96695ae045b9bd772da6629b7336",
+      "size": 305,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "sql"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Modules/ApplicationModule.cs": {
+      "hash": "3d0390276890342082541ad2fa05a77f31fec8f1d5437275e5c591ca2cda91b1",
+      "size": 1142,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Properties/AssemblyInfo.cs": {
+      "hash": "c10af9331d7661a19f916fe80eef4923062c46b9176828f11cb589ea541aaea2",
+      "size": 1431,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Services/CatalogService.cs": {
+      "hash": "7a6ba36e864746083012e82aaae6d060f44b584cfb5f34861c98482d15fc0887",
+      "size": 2193,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Services/CatalogServiceMock.cs": {
+      "hash": "a07382a70d1038c96ec2d6e5773df979087eb418829d2292a1efe8ae67b366a7",
+      "size": 2629,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Services/ICatalogService.cs": {
+      "hash": "a4d13dd7eaa40cac7297f1be37998e51cbf728d54dc7d7a1c258bef8986d42f9",
+      "size": 635,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Setup/CatalogBrands.csv": {
+      "hash": "1cce16f7f46ded028c2ea8889fc538fa20eed78c7d86406f72315e0131683008",
+      "size": 96,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "unknown"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Setup/CatalogItems.csv": {
+      "hash": "24f1a044a03804db985c9080e881a263d00885a3b25d972a1d7f957e11831425",
+      "size": 1001,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "unknown"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Setup/CatalogTypes.csv": {
+      "hash": "a38f93493aeb6fd927086f60b1f7b4b897f90238dd7e565cd8932d23d4ae7916",
+      "size": 84,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "unknown"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/ViewModel/PaginatedItemsViewModel.cs": {
+      "hash": "7858f6597d6ea3e7265ca2d0e6b72d4a2c62bda2d171550d35ca14699056c473",
+      "size": 776,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "csharp"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/CatalogTable.cshtml": {
+      "hash": "d05412d6ec0168906578c9250dcbd33ad9a67f58ad2e097c7c59041d61fcc276",
+      "size": 2804,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/Create.cshtml": {
+      "hash": "22048db49b5f30fbbe37235ed124159d3a226001dd8fbab02d98a7eab66b41f9",
+      "size": 4827,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/Delete.cshtml": {
+      "hash": "d3ce49bdb798cb1ce16bef6901262ead37a804381bf63c1994b4587b47de4c27",
+      "size": 2639,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/Details.cshtml": {
+      "hash": "9c627a18ba9dc1c66df0ec99fe02318d102ce3a8c7cef8e84133c13bf4cfa09a",
+      "size": 2381,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/Edit.cshtml": {
+      "hash": "d1ce64bb1d8b5617f57558bba9a836e083879dd48b65fadc4bdc237e75a54c35",
+      "size": 5576,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Catalog/Index.cshtml": {
+      "hash": "0183b922e5275d002b6c62cad26237888625cbd2f0982698c2fb1cf9baf23e27",
+      "size": 1927,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Shared/Error.cshtml": {
+      "hash": "07a2af8fdcb4d1e06e65d098b31f030fecbf7dff3ca65982be51ff18773fbad2",
+      "size": 264,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Shared/_Layout.cshtml": {
+      "hash": "bf794e66c47f94a2709b7f662e76c6c481fcf2afaca1fdf71831facbd6893f72",
+      "size": 1675,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/Web.config": {
+      "hash": "44023f383c410dc5e5bb65a2a56f4611c0665acc34040f271ebe1ba5aa5de77e",
+      "size": 1892,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Views/_ViewStart.cshtml": {
+      "hash": "232b371a151c4372213dfa07ddb2ca12f1de11e9bd81a9dbbf2970bcf78acd35",
+      "size": 54,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "razor"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Web.Debug.config": {
+      "hash": "f45e628e42b23afc1876d4df14ed62a3ae453c8d80bf859c1913b0bc3d983600",
+      "size": 1242,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Web.Release.config": {
+      "hash": "1a1f80e3a637927b445ac846148312485db25794b990fcc8e91b9777d96c1e23",
+      "size": 1302,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/Web.config": {
+      "hash": "c77f499d6bb20008893b8977ebdd30513022db90ee4988cc95c9f9a2719697cb",
+      "size": 7616,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/eShopLegacyMVC.csproj": {
+      "hash": "50008c99a6d4b6f23529d416d7a8789874a2319c1c015c55ee7225313915e7c3",
+      "size": 31068,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/log4Net.xml": {
+      "hash": "0cd5da3e01374c53914d4e4c7c62b162efe5cbdb30102f0f10548c0a168d68ba",
+      "size": 611,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    },
+    "/data/specsuite/workshop-runs/src/eshop-legacy-mvc-workshop/src/eShopLegacyMVC/packages.config": {
+      "hash": "9f936ab259219161047d5d831364c5dfc4c1df9bfe22bd519ef6579382429c62",
+      "size": 3738,
+      "lastAnalyzed": "2026-12-02T21:11:59.570Z",
+      "language": "xml"
+    }
+  }
+}

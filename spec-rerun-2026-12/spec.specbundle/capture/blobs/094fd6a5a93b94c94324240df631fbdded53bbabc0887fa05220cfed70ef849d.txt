@@ -1,0 +1,4 @@
+        public FilesController(ICatalogService service)
+        {
+            _service = service;
+        }

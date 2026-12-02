@@ -1,0 +1,5 @@
+        private void ExecuteScript(CatalogDBContext context, string scriptFile)
+        {
+            var scriptFilePath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, scriptFile);
+            context.Database.ExecuteSqlCommand(File.ReadAllText(scriptFilePath));
+        }

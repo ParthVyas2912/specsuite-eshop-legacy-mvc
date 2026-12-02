@@ -1,0 +1,4 @@
+        public IEnumerable<CatalogType> GetCatalogTypes()
+        {
+            return db.CatalogTypes;
+        }

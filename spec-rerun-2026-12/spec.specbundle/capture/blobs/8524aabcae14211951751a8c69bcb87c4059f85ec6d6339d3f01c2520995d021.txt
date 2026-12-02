@@ -1,0 +1,14 @@
+        static CatalogBrand CreateCatalogBrand(string brand)
+        {
+            brand = brand.Trim('"').Trim();
+
+            if (String.IsNullOrEmpty(brand))
+            {
+                throw new Exception("catalog Brand Name is empty");
+            }
+
+            return new CatalogBrand
+            {
+                Brand = brand,
+            };
+        }

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "policyHash": "820e5a1f0e421126428d71b54de91785061586ca898d905835cdfa59bcf36d40",
+  "structuralHash": "0fc4fe51282dfc1231f2031bac573353f38869a86fb68f886092f11e37119daa",
+  "semanticHash": "1790e96fc96c30596b5c53bbeb48b92918ce81db4ec20d30991c7fa51559a421",
+  "llmStats": {
+    "totalCalls": 133,
+    "totalTokens": 536422
+  }
+}

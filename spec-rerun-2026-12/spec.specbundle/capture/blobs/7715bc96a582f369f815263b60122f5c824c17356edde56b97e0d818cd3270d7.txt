@@ -1,0 +1,16 @@
+        public ActionResult Details(int? id)
+        {
+            _log.Info($"Now loading... /Catalog/Details?id={id}");
+            if (id == null)
+            {
+                return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
+            }
+            CatalogItem catalogItem = service.FindCatalogItem(id.Value);
+            if (catalogItem == null)
+            {
+                return HttpNotFound();
+            }
+            AddUriPlaceHolder(catalogItem);
+
+            return View(catalogItem);
+        }

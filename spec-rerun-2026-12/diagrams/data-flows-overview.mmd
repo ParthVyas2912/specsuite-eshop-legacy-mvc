@@ -1,0 +1,87 @@
+graph TD
+  subgraph "GET /api"
+    F0_S1["The controller class is declared with..."]
+    F0_S2["The Index action is declared and mark..."]
+    F0_S1 --> F0_S2
+    F0_S3["When invoked, Index() constructs an a..."]
+    F0_S2 --> F0_S3
+    F0_S4["The action passes the anonymous objec..."]
+    F0_S3 --> F0_S4
+    F0_S5["The returned ActionResult is processe..."]
+    F0_S4 --> F0_S5
+  end
+  subgraph "POST /"
+    F1_S1["Request data is bound into a CatalogI..."]
+    F1_S2["The action logs the incoming item name."]
+    F1_S1 --> F1_S2
+    F1_S3["The action checks ModelState.IsValid ..."]
+    F1_S2 --> F1_S3
+    F1_S4["Valid branch: the controller passes t..."]
+    F1_S3 --> F1_S4
+    F1_S5["After invoking service.CreateCatalogI..."]
+    F1_S4 --> F1_S5
+    F1_S6["Invalid branch: the controller fetche..."]
+    F1_S5 --> F1_S6
+    F1_S7["Invalid branch: the controller fetche..."]
+    F1_S6 --> F1_S7
+    F1_S8["Invalid branch: the controller return..."]
+    F1_S7 --> F1_S8
+  end
+  subgraph "POST /"
+    F2_S1["ASP.NET MVC binds request data into a..."]
+    F2_S2["The action logs the incoming catalog ..."]
+    F2_S1 --> F2_S2
+    F2_S3["The action checks ModelState.IsValid."]
+    F2_S2 --> F2_S3
+    F2_S4["If ModelState is valid, the bound Cat..."]
+    F2_S3 --> F2_S4
+    F2_S5["After the create service call, the ac..."]
+    F2_S4 --> F2_S5
+    F2_S6["If ModelState is invalid, the action ..."]
+    F2_S5 --> F2_S6
+    F2_S7["If ModelState is invalid, the action ..."]
+    F2_S6 --> F2_S7
+    F2_S8["If ModelState is invalid, the action ..."]
+    F2_S7 --> F2_S8
+  end
+  subgraph "POST /"
+    F3_S1["ASP.NET MVC invokes the POST Create a..."]
+    F3_S2["Logs the incoming operation using the..."]
+    F3_S1 --> F3_S2
+    F3_S3["Checks ModelState.IsValid to decide w..."]
+    F3_S2 --> F3_S3
+    F3_S4["If ModelState is valid, passes the bo..."]
+    F3_S3 --> F3_S4
+    F3_S5["On successful valid path, returns a r..."]
+    F3_S4 --> F3_S5
+    F3_S6["If ModelState is invalid, fetches cat..."]
+    F3_S5 --> F3_S6
+    F3_S7["If ModelState is invalid, fetches cat..."]
+    F3_S6 --> F3_S7
+    F3_S8["If ModelState is invalid, returns the..."]
+    F3_S7 --> F3_S8
+  end
+  subgraph "GET /items/:catalogItemId/pic"
+    F4_S1["ASP.NET MVC dispatches a GET request ..."]
+    F4_S2["The action writes an informational lo..."]
+    F4_S1 --> F4_S2
+    F4_S3["The action validates that catalogItem..."]
+    F4_S2 --> F4_S3
+    F4_S4["The action passes catalogItemId to th..."]
+    F4_S3 --> F4_S4
+    F4_S5["If the returned CatalogItem is not nu..."]
+    F4_S4 --> F4_S5
+    F4_S6["The helper maps a file extension stri..."]
+    F4_S5 --> F4_S6
+    F4_S7["If ICatalogService.FindCatalogItem re..."]
+    F4_S6 --> F4_S7
+  end
+  subgraph "DELETE /"
+    F5_S1["The Web API framework invokes the con..."]
+    F5_S2["The action calls the injected catalog..."]
+    F5_S1 --> F5_S2
+    F5_S3["If no matching brand is found, the me..."]
+    F5_S2 --> F5_S3
+    F5_S4["If a matching brand is found, no dele..."]
+    F5_S3 --> F5_S4
+  end

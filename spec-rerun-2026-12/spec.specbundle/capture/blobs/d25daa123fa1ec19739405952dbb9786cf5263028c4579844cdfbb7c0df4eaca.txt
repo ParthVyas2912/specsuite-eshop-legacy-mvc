@@ -1,0 +1,8 @@
+        public PaginatedItemsViewModel(int pageIndex, int pageSize, long count, IEnumerable<TEntity> data)
+        {
+            ActualPage = pageIndex;
+            ItemsPerPage = pageSize;
+            TotalItems = count;
+            TotalPages = (int)Math.Ceiling(((decimal)count / pageSize));
+            Data = data;
+        }

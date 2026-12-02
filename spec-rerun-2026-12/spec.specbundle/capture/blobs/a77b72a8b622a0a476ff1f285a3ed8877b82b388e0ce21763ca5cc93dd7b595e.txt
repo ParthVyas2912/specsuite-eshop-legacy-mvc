@@ -1,0 +1,16 @@
+        private void AddCatalogItemPictures()
+        {
+            if (!useCustomizationData)
+            {
+                return;
+            }
+            var contentRootPath = HostingEnvironment.ApplicationPhysicalPath;
+            DirectoryInfo picturePath = new DirectoryInfo(Path.Combine(contentRootPath, "Pics"));
+            foreach (FileInfo file in picturePath.GetFiles())
+            {
+                file.Delete();
+            }
+            
+            string zipFileCatalogItemPictures = Path.Combine(contentRootPath, "Setup", "CatalogItems.zip");
+            ZipFile.ExtractToDirectory(zipFileCatalogItemPictures, picturePath.ToString());
+        }

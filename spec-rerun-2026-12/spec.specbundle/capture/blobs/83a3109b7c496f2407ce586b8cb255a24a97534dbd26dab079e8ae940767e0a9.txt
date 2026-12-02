@@ -1,0 +1,15 @@
+        private void AddCatalogItems(CatalogDBContext context)
+        {
+            var preconfiguredItems = useCustomizationData
+                ? GetCatalogItemsFromFile(context)
+                : PreconfiguredData.GetPreconfiguredCatalogItems();
+
+            foreach (var item in preconfiguredItems)
+            {
+                var sequenceId = indexGenerator.GetNextSequenceValue(context);
+                item.Id = sequenceId;
+                context.CatalogItems.Add(item);
+            }
+
+            context.SaveChanges();
+        }

@@ -1,0 +1,1128 @@
+{
+  "version": 2,
+  "authority": "source-analysis-not-runtime-proof",
+  "identityHash": "2659afa6e8887645d3b814800c2e6c223832fcf9977b1552cab19306cd03e6f1",
+  "sourceIdentity": "c313a9052ad117c9de37922ff716286aa3fc06504b9c7ad4212257bff2759a8c",
+  "stage": "cross-feature",
+  "sequence": 1,
+  "inputTokens": 128000,
+  "sourceIds": [
+    "#/features/feature-059a003c1bbb6ea74497df51@85a749282847401b86ed915c36df78f42d2f3738ed5f6d44fa587e53c94b140a",
+    "#/activities/activity-059a003c1bbb6ea74497df51@85b52aae61c98cb2b7c16dbac67c33009e18c30c3941da0777b81fdc46638546",
+    "#/activities/activity-059a003c1bbb6ea74497df51/trigger@40dc3c528c26d7c6eaed37c7242cbc5848808d9d8bcc81befdfcb68d32e72a4c",
+    "#/activities/activity-059a003c1bbb6ea74497df51/effects/0@81b0731836dc74ccff6951eaaebd462b818fb146e063e7ef34592bf4eccb0bb4",
+    "#/activities/activity-059a003c1bbb6ea74497df51/effects/1@3eb1aa7267512bf25d87affdf3a3896549f0a8fe0602711ea5c4d481848123cf",
+    "#/activities/activity-059a003c1bbb6ea74497df51/effects/2@9d695b148e0e7152b59a8c7993206689c8ec251a80dc633fdfa2573223b34f8f",
+    "#/activities/activity-059a003c1bbb6ea74497df51/effects/3@23420cc437cb93eb23d44360ecc51968bf71296ad6ff2b9a5bcca6b49f50ab55",
+    "#/features/feature-1f839a8e23d202d9f1e0d1c8@0fecc04df9938ae9f726e32cf84475b519cf12b703b260039cd790220262676a",
+    "#/activities/activity-1f839a8e23d202d9f1e0d1c8@b031111c419c1844075a2e6713e45cc27ec269d4092fb90c385ae01847309be8",
+    "#/activities/activity-1f839a8e23d202d9f1e0d1c8/trigger@240495afd91a67675c1a9563164f5d1a4dae18f25bd1e1a47d0352a12f6123d1",
+    "#/features/feature-2587f1d567923c6182a7a4ee@2517c7a66306e8d466f891bd88eb19fc26d3f7df7d7f82f9b1f13aa4b79198ed",
+    "#/activities/activity-2587f1d567923c6182a7a4ee@c288d9a5ef00a0fade455a256ec3e83768961a80a6a5383e1522bfb606317479",
+    "#/activities/activity-2587f1d567923c6182a7a4ee/trigger@b4c5fe8d5f0450b579387b2559213e11a5bf21841e903caaac918162f1fe835e",
+    "#/activities/activity-2587f1d567923c6182a7a4ee/effects/0@259ba2c92524347ea83d18b17ea2665baa2d089f20d04e94e45eee99417cf526",
+    "#/activities/activity-2587f1d567923c6182a7a4ee/effects/1@df35aed989b1b54f8522f063f6e1750a09bed22bf821b1aa071343e89182cc7e",
+    "#/activities/activity-2587f1d567923c6182a7a4ee/effects/2@f56afa78a06f131eb1c068fba3f535e86f006bff842181ac4a77395bc94c41f1",
+    "#/activities/activity-2587f1d567923c6182a7a4ee/effects/3@8aa675a0a0447742e526a29f7a9ec50a8de9507d0153bd39cd158a73fac5afde",
+    "#/features/feature-2cf8319636f4c790958c4617@de32dcc2e1c73dd6157122fe4f9dca616c9e64ce2e16ebb8504f25e6543591f8",
+    "#/activities/activity-2cf8319636f4c790958c4617@3cd845c6eed0d94a73abb29156120bde3657c6ac746c3ed34b2401efa74bdfb8",
+    "#/activities/activity-2cf8319636f4c790958c4617/trigger@1a44d0d6b8fa1d4d5e2a0b38276d8d6336da0741cb970e73d37e1f4e909d8986",
+    "#/features/feature-36084a4b84b15657e6438484@86a978a864795c6fb3fdacd77bf1af6fd0503c04b68e922909975b49cc1b5842",
+    "#/activities/activity-36084a4b84b15657e6438484@afae11e24fb7bd83726a3bcf2faaff2ac3a3f1badd3c71a936a1e242e90ab1f5",
+    "#/activities/activity-36084a4b84b15657e6438484/trigger@7b478a4274524e5b8e3a5fcc8ed473a0dfbe6986d0d2d6399f9073cffc2e5196",
+    "#/activities/activity-36084a4b84b15657e6438484/outcomes/0@250bd3d0fa61cd3420f388db2f93965b467a16a546b0b8e1a9b1bc72aebe70c9",
+    "#/activities/activity-36084a4b84b15657e6438484/effects/0@6c99cb83a91594b4f465b1f8377bb0a984583ff683bdd51aad2166f2636f3436",
+    "#/features/feature-371a14c2b4d17651f7d7016e@2566869f8a538aed1222ec52a57faa181847a01fe5f86b2f761fb1833938b216",
+    "#/activities/activity-371a14c2b4d17651f7d7016e@a2ba558392ac7301885ebf692668796e6bbd447d9527b22615c897e06b772315",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/trigger@8b1b9a2d42d396165f8071919b747b9edace6e4faf28604a2dfa8df2e5252609",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/preconditions/0@ce6e5c3ebd00ad4f6c134254890f5fff8e441779b57abd669a503448f1ce0eec",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/preconditions/1@9a8024442a699ae60af34a714ed6e9f4c2276fa775272cad66f84b3e6240aa2f",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/inputs/0@81001e14ebdefbeb1575d6ef93dc9d9af1e1b143936ac79e5702dd1bae9fb50d",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/outcomes/0@9ab7c1c2934b7776cbda5376063d29ba744a81e4d248432adbe7c221fcf069d2",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/0@b1d9d327044d69c366b6d55f294fbe5c965d75de3b00c1acace1b8029876291d",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/1@a3d80afe2863f2bd1cfdddc780051ecaf36a19c66a951edcf49b91516cb6076c",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/2@029c757b0309a305860a644efa3e0120528ce3d70a50d9c56cfb569f890b5057",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/3@5d54174c3b6374f1f5b66ca779d49f36d51846f92c5139316acd6ebe0b008f3e",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/4@57b1e1121ab38d6e2fee7f828cbd77b62531adba457badcb4be50e41abbc6cb2",
+    "#/activities/activity-371a14c2b4d17651f7d7016e/effects/5@cb1c89583230ab6ac46976c362408a5f8dbeadcdb9aa5117047cb139bfb952ce",
+    "#/features/feature-3783d6d40048fc6f05e1cc66@6cb4e879a394cd1b08d1fb09f4f3a9f469bc200ad43503a29788ce0775de83a7",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66@62f60da53f9a78543db7cdcf0862171c55bc766a5c9ea73a32d1f22839ebfd32",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66/trigger@bb1da64ce47310955a455cc0e993f067c3f5f9606f863c8f045eb1a5bc15b639",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66/effects/0@69a6dcd21b781e0c1acd9689569c6dd1717c12e8c03ab90287feda4d383db1f9",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66/effects/1@9e36d9ce7b42a17c8044e9e4c1edfcaa883363416f5632079ca677401863429e",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66/effects/2@e1ac382cc4d37740af8fd4d0386043fa81a73ff625709d1e0b08cf2c64ff118a",
+    "#/activities/activity-3783d6d40048fc6f05e1cc66/effects/3@d365f10414e4bfe690ae67cfc9594185f7ee0abf8da3aa690dd6858ee333b10b",
+    "#/features/feature-3defb601c4bd3c2778c195cc@5ddd8e6ecc22ede0def33f55059d8f11582052b42c6bfb3c0e4ea5534e5e48ec",
+    "#/activities/activity-3defb601c4bd3c2778c195cc@2f8cab58e7e7d943f8a318b5f584a699b21ee50b31d5545fbf939f130bd1be2a",
+    "#/activities/activity-3defb601c4bd3c2778c195cc/trigger@c0235fecdee442ab882cedac73246e66a0592d9375b2c49f48947193c58426f3",
+    "#/features/feature-512e95906076f0bf0315b038@228810af15712c129d187e76f7881e5242ca20317f2fa367050c1ecc7c5fde16",
+    "#/activities/activity-512e95906076f0bf0315b038@f5a5e88db4f182414f015e5811e155542e839f60c9f5a7ad1f82a37497421458",
+    "#/activities/activity-512e95906076f0bf0315b038/trigger@7743a75f3b4a2eb1fed5f823c8391763569132a18fa8012d8e298d3059e547e6",
+    "#/activities/activity-512e95906076f0bf0315b038/effects/0@c460e82e2898d13616fa178c3d86d38e03899845bdf482945bc48bb341493f7d",
+    "#/activities/activity-512e95906076f0bf0315b038/effects/1@3378b112ec30e8b46fed96caa9f47b38e69685485accdbb0cea03d123ebe60ac",
+    "#/activities/activity-512e95906076f0bf0315b038/effects/2@021e80c89ec4be0f1c2b9312a0a4a776f8538291092d13d926385ac0ccba4854",
+    "#/activities/activity-512e95906076f0bf0315b038/effects/3@da253f4825831244f14b0086c2067f34d85faff176605137eb85ff6cbbfb5d33",
+    "#/features/feature-5a71dcb0a55e6f064c02667b@4c3f429f4b8b92ccc5fe70713cf3ca86b3f453021944a97823e8c2b746c63910",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b@ca7f46c9858136b09999711dda8206c1cd8f8edf255bdbbe9391e489ed6a43c6",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b/trigger@d31ad7ad4029a11914aa1f5daddee72d0fa335fc897eeea88711dcb5f76d2a95",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b/effects/0@0e781e71ef28b2b5bee970389706b2531c43aef25e112a6aa30b4ef2b0bb13d8",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b/effects/1@35d1f3b8f35618d24d9e84b322e688bc2854de8b07f363b8a4ecdfd4eb9f0446",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b/effects/2@74ddf4ff4f26d8307fda9b7a2d128d03eca01e54eced19d5040842384157d7cc",
+    "#/activities/activity-5a71dcb0a55e6f064c02667b/effects/3@d36ba7b918821d5dc0ba587c560efea998f6c38f75fedbbf5ef277c885803713",
+    "#/features/feature-5d331132748642fe3e4e49ed@177f03937180cab952bfdb26e6b33c708df3493528184339a68582882a9eb5f1",
+    "#/activities/activity-5d331132748642fe3e4e49ed@06db5d68f075ee0338c27aca8daadaf5dc2b098e8f350427b73730ae0539a36e",
+    "#/activities/activity-5d331132748642fe3e4e49ed/trigger@81f23fed349b2b449e5b58a2915ccbbf5a18db5b173d5488b5dc5514145164ca",
+    "#/activities/activity-5d331132748642fe3e4e49ed/effects/0@2caf9155a32a00255fd2834e4c8e0cb2a9c7f95681fa4ab76a3dc6cfe22df78b",
+    "#/activities/activity-5d331132748642fe3e4e49ed/effects/1@6aa40cb178e05136195b7324c7268de4cc9c73fed22f37cf46a95eb01b92b84a",
+    "#/activities/activity-5d331132748642fe3e4e49ed/effects/2@7f92fa43eb800f9a0c589d21cd8c8e26d633ef9d92c458b3b5d9875131eea7ed",
+    "#/activities/activity-5d331132748642fe3e4e49ed/effects/3@b1ce7b1608fe65efb74372f8e5e49260be244ac4234dd20b3d5ddad8ec6c388e",
+    "#/activities/activity-5d331132748642fe3e4e49ed/effects/4@04cfed3bcdc267ab7ba7b15432169676d15c86a86610916a9662d477c87327a5",
+    "#/features/feature-63d3dee68a6aa2b6a8b02235@581da1fe32085304b9ec32a7ac01ba5c2f7a17d559bd9137760eb0032f23ac1c",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235@df229ada9e350cebb74ede9b50ef77da1e8e11c2d36e1052366deb51b3ad26b8",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235/trigger@0cb6ecfe3fe776f34dc71d04e719daefc06f802d7b39af4013f1b6751ceb58b0",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235/effects/0@1025b320d78a54a775c268dd0d341ac5238b23905c2c5f9bd4bd7bebdd5e59ee",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235/effects/1@6a4672b2387f3e8aeaa9517ce54d3fb0dbbbd38bc9962fde0d87a887dc350a36",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235/effects/2@d80eb19149bfe710b6d860e27ada0762b8bc0a067fa8fa300b1b4f59aed7729e",
+    "#/activities/activity-63d3dee68a6aa2b6a8b02235/effects/3@aa25a54e7b0e2edacbe2681da4f62fc6f4895726ccc3debffc4a4aa1fee04f93",
+    "#/features/feature-719a520af1e48ec0ec6c251f@df891860c99e841b4ac150c99003648d9a2f25feabfbd257891d2c5b18ad6629",
+    "#/activities/activity-719a520af1e48ec0ec6c251f@9619c64943054b3f817dbfbb7544a4eb1eb497b8b7e55e394a6182046c5a4336",
+    "#/activities/activity-719a520af1e48ec0ec6c251f/trigger@55e44cfc56cc95bfe35c4e4497d6c218c99609cde1b2518d962ac7923dd7188a",
+    "#/activities/activity-719a520af1e48ec0ec6c251f/effects/0@5bd78d16f3152461acd6c1b75e7a0a56215c96cbdc3bad8881effff0d96fd02e",
+    "#/activities/activity-719a520af1e48ec0ec6c251f/effects/1@ee28b5ded701a3c60b3444be60c441d887b8359c07fb366f19bfae8532e4d58c",
+    "#/activities/activity-719a520af1e48ec0ec6c251f/effects/2@f0753fe19f4d71ae4be586317c01a7c312e47b44e97c68560cb6709f917a87d0",
+    "#/activities/activity-719a520af1e48ec0ec6c251f/effects/3@e0915ea9f4ea73e9ad1cd324a65c7da1af426f6f91aa20f4b8d596b97f95f04e",
+    "#/features/feature-7717a76a2b6e3bd160441e0d@2afbf87d5cf2c2cb463f1b30f12da9af6abc5abe8ea514998ef62d61ffadcfc5",
+    "#/activities/activity-7717a76a2b6e3bd160441e0d@d86d313c3ce7667f96d701edd1aa3cc62e5683c81b74d4321673e0fea4901794",
+    "#/activities/activity-7717a76a2b6e3bd160441e0d/trigger@8216ff647e9a2db6f3873e9d5396da824f86d398e0c9e9ed01d6b9e54390f202",
+    "#/features/feature-7aba7d741bfe30601884b8b3@5895753279cda4169e55780eda7ff7d9228eb95740a1b5000a381398ecaa8567",
+    "#/activities/activity-7aba7d741bfe30601884b8b3@8bdf7a9769bf43d8674286715dc6e6f459aa1c3f1cc634e8598dc0a3a0a89012",
+    "#/activities/activity-7aba7d741bfe30601884b8b3/trigger@1533eca0e4e291171b365d2fc46386e3c4aec3798a576ff313f65008df4523c2",
+    "#/features/feature-7ddb5255ffa1d4f3de5a7793@2fdf9dce9ac1709b238b2015556c37e01997f422921d9fd7ba2aa96639ff10c8",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793@1cd500cbf1be7308ffe4f8e935dc82850e080d1f39d677554258783ae73edeb2",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/trigger@a4db18787e438f93b9c920d3039d5f39ed16de56350be9e115fea4d1e5f3b4be",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/0@ec033200175b4910fa43734a41e67e226e5874acd0387693597b94a4a8c26e2e",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/1@9a931e43c28392a6d05d6fccbc63e50eb5121ec526d6d2abcb030949fb2ccd88",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/2@a40a79c9b36d2d7b75e0848b7d3fb370fa92e5afe502917e36fdeb6abc7de679",
+    "#/activities/activity-7ddb5255ffa1d4f3de5a7793/effects/3@a49b6e01390ef0eda09b9def422e77beab6cdd96c99159f54e2d640765d33a50",
+    "#/features/feature-879726d634a04a31e49b988f@7ed39b123538ec1baf9823449d7bb6137f10f1f5a10cea7a387f8b660a922307",
+    "#/activities/activity-879726d634a04a31e49b988f@4f37e044a9a88b3a1ba670d1dc9391e3ad09e7f0d0a22261aad50c04d17802ff",
+    "#/activities/activity-879726d634a04a31e49b988f/trigger@71d7a71827e66fa59e449043d41cc330c3230b0aa6cc622ba6c3a57bb96a88e2",
+    "#/features/feature-87ba0a68b36fc140f456fdd6@f4fc60894b0e730ca2f0fdcef5d8804321818225c8249b439aff03b7fdda30ed",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6@973fe156eecae55a55e93545ff3312589454be03def376caca3655287356f297",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6/trigger@c9f2b7fe2dd1bc47663e5fcb3f2f69ba5839593a362e0d829337a5cbeb45d212",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6/effects/0@c9fd0ed5bb632ee0baef2034c1810f1806b68317dc175460fce9937e27597f51",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6/effects/1@5c217c59ec6593c5dec54efa6a91e1fc6821cf46643bef7f10e7b1a12b31a7ac",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6/effects/2@bc32fc4f665cd66c9573bc954dcf200255fdd2566ffedfb39126f5670aff3279",
+    "#/activities/activity-87ba0a68b36fc140f456fdd6/effects/3@3891490e4d36f385377f1ea8d47fafb2ff3e4aac8cd4ead1accbdb0e83fd92a4",
+    "#/features/feature-8dc5f116d892a882993c7d12@4e8110cf723dd153c309261b44c3c04f87caf6aa1fed4a33ab154424b0ff6405",
+    "#/activities/activity-8dc5f116d892a882993c7d12@3fbe959d5b81c853cb86ce3ba7f99720b90c68b6cf7fcd4f1f9edc19905f8a0f",
+    "#/activities/activity-8dc5f116d892a882993c7d12/trigger@cdff9b613c0137cb29c9c72eaa1717e9a45a4ce6ea1d4784a8f7f803d6744887",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/0@5c4e83022c6cdc33684c1c0f187565daeaffe9093187a003ad84aa3111f6e852",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/1@70d09b4c829576313460f8c34fcd16aa089f0ccaa33f8fab5d497ad0e5f729d0",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/2@ebe63172ccff85cfd8a44f2cb8686eb3f23203a6f47e95f624ee888428068bbb",
+    "#/activities/activity-8dc5f116d892a882993c7d12/effects/3@ad70b29fadccffee91a69dae45d23ddc08d5525f4a632c09faff3471149b0cc2",
+    "#/features/feature-924f3d2b301d283f5c550d4b@77fb81833a9fb9cff09039341abbe5258cd2981ce0a7a15bab7260ded7e18932",
+    "#/activities/activity-924f3d2b301d283f5c550d4b@fa94d9525aea4ff838ef40dd0007d90367aa109942441e0457f488a5c4e49d75",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/trigger@66ef8b6872440008df166662ff7b6046e3777d3a25b998226f206286b5988d69",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/0@17a733a01bc18da9d42bd2c192d77418e513726bb4706c2edf88206a07291025",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/1@65e8fc3112deecb9fed004e5a1fab3547ca956bf267694905252578ef7999d99",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/2@eb4a088a76f1c7ab5bc13bb8185bbba87b105c15025104be9799912e27d4c4fe",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/3@05998531adb324fe8dea3dff5f28471a207fe32e439bb9462611fc5e90715e4f",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/4@7a465f6d1210e81d8899ccec53932c1d58b02ffb8c0b47950bf6c86bc4ddd337",
+    "#/activities/activity-924f3d2b301d283f5c550d4b/effects/5@76a38fc3cbfa780942b143287ebc8acf115e79de3dd99ddb8f332a17e400e8ee",
+    "#/features/feature-9b6392446e319f41d68ba3d8@e249ed61a022cae787afe70a430633b9b5e659294ad81bcc86265b99036d263f",
+    "#/activities/activity-9b6392446e319f41d68ba3d8@8db23d2432cb89cbe838be11f916a4a54e272703118180d0d81015e6b078726f",
+    "#/activities/activity-9b6392446e319f41d68ba3d8/trigger@17f751ad1b65419c010fbca970ac633754b2b64a2ff0858d3a3e5874a8be5a56",
+    "#/activities/activity-9b6392446e319f41d68ba3d8/effects/0@47797e072ab16ba62d5e21ee672f997c3e06bb8156a3a34a7401dda5bd32e49d",
+    "#/activities/activity-9b6392446e319f41d68ba3d8/effects/1@22e16f9189ca5766942ae66f6b575cf3436f121a33be6e98e734e18941db77d2",
+    "#/activities/activity-9b6392446e319f41d68ba3d8/effects/2@21bec13cdc739774c1095d8052d9871d2aefedb46e92fb5973a975a9038346a8",
+    "#/activities/activity-9b6392446e319f41d68ba3d8/effects/3@6311d019aef618c1cd1f6889d9b4aaf650d40c3e93bd0d115633016cf29b2ffc",
+    "#/features/feature-a0c49618fb7d69e9f9b9ad60@524fc622caa0109a3ae981e0cd342b3cfdf1ce0cebd947b1497d49aa8b192f76",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60@47c37e05dc71c49e6d35d4b5a2d11f82e0f5aa0f7cad0522fd99ed16d59d9cba",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/trigger@7c8dd37cf3f50d120eced0b2639a61ea4a260efd3463caa9ddf6dee2ab542a09",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/0@6406db164bfe68c7b6545e892ba04f82289528c85d838d3fb7f969226dc4f463",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/1@ff98257463c9c2b78c7cf7f7e3300cc6739b4eb7497f78da50be08e0d7891d76",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/2@2608180c385af909016f33c0e782409c588c54cebee2af6899a24794d8235849",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/3@d173150e3ee53507ee9c3d1bf748675da8cf89e12a59a3422bcba9d3f6d01550",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/4@9089d5792f0d827c58df9c3d43624cd9ea1cd2ecb0a042513fd4c6bde2cb0259",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/5@2b643ea7e6a7e4015da3cf8f05d5cda5005fbac796404fa3645c287e3b1ec4e6",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/6@c231b984b7a30259c4fe76b95fa44954db0e27f09a135d877f2d087da1d4211f",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/7@f86dcebb25bdeb8f7a80c48a65faef6d592633d2f92729bcc35532a67f92b799",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/8@460dd70d59efa5d9d0aa6cf6b78a1bcee15162626c0cab3e2c94ae3123003b8c",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/9@21e4a2ef36a1062fccdd4bc3a0e866c897d6664e558ba9dcc5ea66f54ded241c",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/10@8c94ae46973b32573d893e9aba3bfb426ca44def4e0af2cab97ade3afdb84ae9",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/11@e4a51f242322e1c7f5b6d2f5156fbfdc31f11382b1f29b75d5b8d20a70d644a3",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/12@f9ca2fcf07d1eedddb973030251d003ff3165660357bd60325d0ab8b6bf4f8a8",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/13@56a9fc5c495bbd4e6293ed0248148ea1dc4f3017645b7286193e79c4386e3820",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/14@41b7744f02ee99b7e211fa6a5ea2fd1712997db930a984b1edaf6112e5d2f247",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/15@2000cc1c24704cd221ab3eb1efa2f5183dbb409db956a0b7f9eb679d29d80bde",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/preconditions/16@802fcabecb4e2c6b1fbb3252462b62f1fc6479d5d819db0998077e9227f349cc",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/inputs/0@7634e88150fd57030100493f9f265ec1cdf38982a440721be48a2d152bc077f1",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/outcomes/0@8d83f4a8d5ee77b315ee7edb99f5c4ab510606e245a11f2a83f7a2ff189d91ad",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/0@4e729c5ce3602db57829d9bf1ec6dcafb8f7adc1a8bdadd833f39930a11f9cd8",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/1@1238bae01b542d5e44a578548a4b4bf8a0be9848efbe8a2373d5441a9cdbab98",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/2@13bc912fcdccb0bfcd06b839ec16f7444931d4e2f5cc7d010436330a8ac63dab",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/3@142e8bbfe53218059d3d6a1c815411415476cdf387a9f9740ee5c2bc7c61a4f6",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/4@c48b7f8d184534065ee5c832874ca4d62fa6dfe3e82d54ab9511485e1d407daa",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/5@ba14f1bc0f8c007bb464da9277ceb5fe019b73975a7abe223e06c2877d242528",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/effects/6@cc102f1cdd9993ac621f8756904ef2360e67b9c06c5b1e4ec9f285d752fe01be",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/failures/0@8be532cb4d0555ad0c1cf7c6f7b7497ca90bb6905e499a23244e18c65fd7318e",
+    "#/activities/activity-a0c49618fb7d69e9f9b9ad60/failures/1@c5a89e0610c009932f23428990bee7b0c6801b9540f5da1c4c38877fd93b30fe",
+    "#/features/feature-a598c7b9e2417b401cc32509@f96bbc413ca888ab544f856be55693a962b0b1c97f55e40c32acf2795a9f8881",
+    "#/activities/activity-a598c7b9e2417b401cc32509@6cc612a90610985bf4de4debf6f0bd925dfbfcd490a4ec143809fcd2794781ac",
+    "#/activities/activity-a598c7b9e2417b401cc32509/trigger@e094deff79608ee021d32dfaa8c9b5659d2962407429288f4821088e7faafce7",
+    "#/activities/activity-a598c7b9e2417b401cc32509/effects/0@3aa2611b7b4271ad98dc9971dd7b75098f279aabab49f5ff3b5934354cd12621",
+    "#/activities/activity-a598c7b9e2417b401cc32509/effects/1@8111a58b06c3344c1cb9887ed4d15afd987a63780f8ccacca525c1035958efca",
+    "#/activities/activity-a598c7b9e2417b401cc32509/effects/2@877a9409926da252739ab22b9b983ff89b9db0ea4e53fde8c5d7deeabdfcfbb1",
+    "#/activities/activity-a598c7b9e2417b401cc32509/effects/3@27ba1d97ab8d37452df82b0dc11665d4afb7f7bbcb7a724e4473498bcf91db5f",
+    "#/features/feature-b0f463e1f2ce32264692d330@63658b209e77999d02aaee8f4480b74221b549e1fcc0f4a27f544012750c9031",
+    "#/activities/activity-b0f463e1f2ce32264692d330@bf218fd6b768136aaaac76cc1fbe23e36088f720b99665ac1846dbb9ffe25e88",
+    "#/activities/activity-b0f463e1f2ce32264692d330/trigger@f964966975b6b4d92a4257762cef487537f1b3d4ec515dd152f8c4b87f9bb0ae",
+    "#/activities/activity-b0f463e1f2ce32264692d330/effects/0@468b3122a868ca4dbfcef184fd163e366afa5e96f0e9a437c46cd17a4649056c",
+    "#/activities/activity-b0f463e1f2ce32264692d330/effects/1@abe92e2607d0301b57090376e9d823716fdc871178dada5d0cd3f8f4da3e24ef",
+    "#/activities/activity-b0f463e1f2ce32264692d330/effects/2@853dbd7f5b1f0a40820a41b5c018b4bf789c16914122953fe5b3458ad6e3cd54",
+    "#/activities/activity-b0f463e1f2ce32264692d330/effects/3@43a8cc8448ed460dbd08141bfed58b2b5512c3a50ea4f52f0577c67b14e54d27",
+    "#/features/feature-b15235fc08b4c475321da54d@e09468ec52e1bd6e23f613307e32ace9f989fdad548794876846dd4c15bbd5c7",
+    "#/activities/activity-b15235fc08b4c475321da54d@abdbfccd88e5bbac816282b5e6eff8af6c43ee451aa382cb130b2c47179e1d7d",
+    "#/activities/activity-b15235fc08b4c475321da54d/trigger@c7bb974b447aa03fb8bc370eb19d65a03143bf921e632eca43e8711d6bc237ac",
+    "#/activities/activity-b15235fc08b4c475321da54d/preconditions/0@7e4495279919d7e427ba022300529a98cbcea249005cab31551dbd45e0459082",
+    "#/activities/activity-b15235fc08b4c475321da54d/outcomes/0@8f834bd9968b6b71b8e2c89d33dcff4dae1a36a3217dbea797fee7082907cdc1",
+    "#/activities/activity-b15235fc08b4c475321da54d/effects/0@c634701a9536abcd247084224c47176eac608e350d8b02fa33cfe23d759e428c",
+    "#/activities/activity-b15235fc08b4c475321da54d/effects/1@2ebb8fbd89eda81907c3f9e09a4864d39a1fdb2fa9395156d820986063812314",
+    "#/activities/activity-b15235fc08b4c475321da54d/failures/0@a8559f0b9eadbaf92c6c9164fedf2dd9c4956f08065e21712ac770142e0c08f6",
+    "#/activities/activity-b15235fc08b4c475321da54d/failures/1@334747accee6b0faa010cd063292d8ea53cd80f2900e0fa77feb718c79a197ac",
+    "#/activities/activity-b15235fc08b4c475321da54d/failures/2@39c0ddd829c9a369a08972dbc17c2c9e57a29eef1fa4834ae22890eb2e5b63d8",
+    "#/features/feature-b40a4948345aa7d81190cb4f@f7501e52936e7d221d6907bee4745818d3881728a3525b138f9810dd53f1f9fd",
+    "#/activities/activity-b40a4948345aa7d81190cb4f@8171e8b3d28e1ed0cbc76e6a8ec41036c9480538a070df69d5678f7b5ac7178d",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/trigger@c555581b27f327c6e98066b5a71e7d8b0a4887d0173f7bb6ca666c0a626e6686",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/0@8ce0d3720615350e5cb3deadc1f3918d227f168af1b1a4739a86e2f70c872ea2",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/1@9948ad3c2e2836847b135c61cb333640c43a41fdfdc56f87566fb8f58616fde1",
+    "#/activities/activity-b40a4948345aa7d81190cb4f/effects/2@f730707641885171820309e214b17e00fcb3966f65a60ea605468d83086532f4",
+    "#/features/feature-b41ad0aa22c5e6541e6ad729@a3b9c7933947b701b25a4c400b401a60c604579e3a1d0158fa2e7cc8d791b4a6",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729@80689d76b62a20f81ddf922b3db86d24be516a9f9b009d625707f99d747028b4",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/trigger@3dfc6d5267ba1174e0408f2737f45ea4e401637271cc233699a7cfc49c3586d9",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/preconditions/0@8e29a4e4c996ff8a29f6c9462fc30ceb1e67302ec0b7f0afbdfb505f54f4e221",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/preconditions/1@4390692e9125c0b5620e3c16107b51c3c109451af5e32e78f6f7919e93540631",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/preconditions/2@9c80da80ddce912d92dfd614a01008574a8b56a87f998b2603edc4f94e7c5315",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/inputs/0@2b681b58b4e03ac88923354bedef2a394ef1a5f0815c52c39be997fb85099035",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/outcomes/0@87e766a634c7359f5a419218f03b27e876db0e28947a7eba18f933e70a5abf06",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/effects/0@4fa1d93742be40396661c44e0bbc27955fa734d5bf58b7dad591dda1722e5c49",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/effects/1@d0c33245ad804c5ee3f7dc978b4bf4c012bbdd5cc831072d8061b010ba792371",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/effects/2@60c0995de220a8c3d642b6a255addd0635bac0e294cddaf6865d1c2cf82643e1",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/effects/3@01671f121c0e162534b7d74147cf30309216f5dca4c257d1b781bb66995fa669",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/0@560909365c7ae3b5008be632d768c782803279e5fc83530b61f0a15eb152c4c1",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/1@78d44c3d6f870b679c4231dfa9b3452028d18112ce72b6ae5dc51e766239a6d1",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/2@056ea33c480ff99fd98efaf0cd5547ee43ffd4620c52ea9fea82337a8d779e13",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/3@4b1e11d94259ac843c7274a357aa11ef68f1c15912ec3854fd9ee7cbd739db06",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/4@c93f6355afed1a0903ad60e5956656ef1d903d247144fa2c75f9ce5e396a03ac",
+    "#/activities/activity-b41ad0aa22c5e6541e6ad729/failures/5@924cff228df881e48c7241fda6bad261bd14a9619c6369a0a1c845355e0506b1",
+    "#/features/feature-c033a837c1a7effd7b2d6452@7ca57ea8b2db9f2ba1c723fc6cc55d202832527a7a3673b3042624efc7779c5e",
+    "#/activities/activity-c033a837c1a7effd7b2d6452@2cd82be6d8c3d9743c9ca60556eba769775d00bbc03628f151f5088fab19dc22",
+    "#/activities/activity-c033a837c1a7effd7b2d6452/trigger@a48fa4160ff5d2fd5f9db01fc8ffd8ca93af86cfc5a0e5f0c52643cf45e9b6e0",
+    "#/activities/activity-c033a837c1a7effd7b2d6452/effects/0@c8a0c3739d90b43b57206e4fcd55cd1f485f4314861a12599a9fee7fb270b250",
+    "#/activities/activity-c033a837c1a7effd7b2d6452/effects/1@304c9966e0bbd7801461e2bd611a73cfb4da1762608a282c86585b768ad4538d",
+    "#/activities/activity-c033a837c1a7effd7b2d6452/effects/2@7f6359f1099b5c5e5a86a9fb8fb81ad4a56dafd5cd60eeb85f076350647f1bd1",
+    "#/activities/activity-c033a837c1a7effd7b2d6452/effects/3@13fcbba3b6f829d53d03f56ff7c41d857b3977aab8f9be58834d26c8f1353702",
+    "#/features/feature-c154f46f2304d36b8362a2dc@dff490f7b6de8ea9f81caa8669208f5a4f104f398090136ba12d39ad6e3aaf50",
+    "#/activities/activity-c154f46f2304d36b8362a2dc@c9171c8991abdaa0ac578c1976db393119fa4cb22794dbad9905221024211ebc",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/trigger@646e4c47aaefdba9ff093d82f2bdddb0db461a7c10371954687c9b31e8b913d0",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/0@4b7c79876efee451c1b4eb6bd6f8e71358d978af2cf33c464434b7e07bf914d2",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/1@88dabcf11ece3eb24aa9e29fc1f4cd866d74c658f416208301ffb4473f210f89",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/2@be5de71b3e5a771f6c1f8e389efe270710cd219b6df7452d9e19ffdc52042ffd",
+    "#/activities/activity-c154f46f2304d36b8362a2dc/effects/3@b409af7e7c15eae45ba7748c3a0a4d847f284312581a01fbab0aaca0b85eb0de",
+    "#/features/feature-ca7cdc02e2e6074ff36eeecc@779a1a62e7e8ce0f2a991d8263522ea62712ea60cca8c541878976625e181d33",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc@58c9852084b9896799ddc8e20ec586ae91b6c998d1714fa9f2be753d862b36e9",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc/trigger@08990ce2be4d307d8f5d3b67e61832d486e213211a35095f669229165bb2321c",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc/effects/0@ee3deb032fd3c47ce44005b05791aef4f27f805c7086b5e7e516d897a217fa73",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc/effects/1@7148031e60ed1013bc5bd2e7bd2a8d54cd6a44aedcfb0c9a2db01cd74fc6b12c",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc/effects/2@dc65f20274264c3b71883c9ac09a465b3a80b6f3e3b2223477f756116622753e",
+    "#/activities/activity-ca7cdc02e2e6074ff36eeecc/effects/3@4483906889b6ac941e0bcf648a6798800180374be3ccb8372a14e8d87786bae4",
+    "#/features/feature-d27af49affb6da362f645e44@fc6bf18063186412793b2bcee78f79eb4021407fd44d7cf514323faaf05a4984",
+    "#/activities/activity-d27af49affb6da362f645e44@d0fc3838fadf2b7c31ad77f4b303c0bef4fbb60c937e927e90b72da2c8b165e4",
+    "#/activities/activity-d27af49affb6da362f645e44/trigger@97f2759d1e6025a0e2c0705aad7cdbba969702a222c31b500b251c69e1209cb5",
+    "#/activities/activity-d27af49affb6da362f645e44/effects/0@78f19c16b5718c8e8cda97afa795563b17cc24be34e007cc6ea845ba50119be9",
+    "#/activities/activity-d27af49affb6da362f645e44/effects/1@febe5953ec3f16c82034c4f66232876eedb5d8bc0217d2fa6371baba562d1579",
+    "#/activities/activity-d27af49affb6da362f645e44/effects/2@4bbb51b9f1ddfb8b10a746619ee89621fd5453c29b15313225e3d9d13bb34617",
+    "#/activities/activity-d27af49affb6da362f645e44/effects/3@4dedf60564e009c874138e37c9c8332bbc3596801fdd02df1a2b30f15ec56d2f",
+    "#/features/feature-db3fbff5426cb025eef6ff64@22e4743730ec771235b1b04a18aea02864d7cacd16c632e212ad123500da1eb2",
+    "#/activities/activity-db3fbff5426cb025eef6ff64@94149b48cff5e62d08bce7495972696bde418ed5fc0e3071647333d45a2b351d",
+    "#/activities/activity-db3fbff5426cb025eef6ff64/trigger@b6c55be41e56150a3dcc25a2793f081ce658f6c1d9c838d40fb36d4803458e35",
+    "#/features/feature-e1842791348a6a16c8a4631e@6b061dc7ac75c20fd132e6ff88c3e943019c4c4a0c732e71c210e4f2e114434d",
+    "#/activities/activity-e1842791348a6a16c8a4631e@18827bed96ee874ed2cd3d507f843ee66897f88849077e473c1446f05b5e3608",
+    "#/activities/activity-e1842791348a6a16c8a4631e/trigger@eaa210244c8571dcde99b3e0cf0b5e7ce27e6641a0fa06612e867863c04c1a3d",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/0@98cffb5ada179a10a3dc2fa6d77b33b53d66db92ded2eec44bcaafe608808af3",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/1@ae8aaa1fb955f379b9a7cd930a97c002d8069015c7ba6edb42493af05055b1b8",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/2@2322f2153506b95237f761174cebc406f089e05d97c1951433e7c8b59597af9f",
+    "#/activities/activity-e1842791348a6a16c8a4631e/effects/3@05229a18e117880341b04d3f1decb563094e90266d14d5aed0f6ba1b9a0c73b3",
+    "#/features/feature-e9a75d3afa77f4a151914082@052e00835e1fb52073391b47769c3d1266bd4666aaf9a9eb52bd53f4612d09ca",
+    "#/activities/activity-e9a75d3afa77f4a151914082@379007869a6b41f3be2380f00b1059d12aae270ebb38145c3777749d97e912c8",
+    "#/activities/activity-e9a75d3afa77f4a151914082/trigger@15c9b1fe59b97afa787b7c9c642474735195f8e6f830ea7476c3b05e539c6e69",
+    "#/features/feature-ea45ba6a703576df9a7acbf5@4c61b44450bfb96d116850bd4dfdcec5aa49232854b0fe48920cfc8ce75361fd",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5@68473342a7e18025ac9193b9bb6083730321c32773bddcb55597be9bfcfca923",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/trigger@39b98ec59d9f7c94d54933f92a7ec7505c678f842f6bd635d351ade093b0ec01",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/0@4714b617f82bcd2ebc598f92f26df16dd190273feda7a645c222fde545391e6c",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/1@f43cbd680e37f15b298d53f1fb9d5d8474cbb60bc664dd5b6cfbec2b7d9bb324",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/2@69913c82e59fd42299b9b835d1959caf38e3e3574c4f35a0016f258aafabfb10",
+    "#/activities/activity-ea45ba6a703576df9a7acbf5/effects/3@d63a9332b7d769fe46beed40fc8f2bc90cb40e367d11d76fc80c711e7fcbd3d0",
+    "#/features/feature-ea7137065c32f90c47f3eb04@cfb889026a290a14fafce141760a0f3cd2a804219b73c27087ded8faa9de293d",
+    "#/activities/activity-ea7137065c32f90c47f3eb04@180eb4864ec89b0b23d153e9a6b9d040e009a8c24d53539ebd52bd61df8a99a0",
+    "#/activities/activity-ea7137065c32f90c47f3eb04/trigger@51c83bb1f0a73995eab7cfba9c767a1c83d3a8a7ce7e34e4ddaf547ab9d6483f",
+    "#/features/feature-ec56c3d96ca529a329f06376@17db46efe3185a135d97d52c84cbe9cb63d1cc6fe2935b0f4489dfe67e53ccbb",
+    "#/activities/activity-ec56c3d96ca529a329f06376@7e1cbc346a033c938450f501b814c59e73d191bd0c660e07726bdab3cac55073",
+    "#/activities/activity-ec56c3d96ca529a329f06376/trigger@581c23ef4eba56ea6a9e6e507f5895243833a719077068555ed1780c9c5dc15c",
+    "#/activities/activity-ec56c3d96ca529a329f06376/effects/0@8a854e48d0728fb8f3b42ab58e010a770ad6f2cc12a45240170b22dbc442092c",
+    "#/activities/activity-ec56c3d96ca529a329f06376/effects/1@a0b92d0cee4564b6f2d22e6c7809261d73ce98c6b2d015f1cc98e00440473795",
+    "#/activities/activity-ec56c3d96ca529a329f06376/effects/2@a720dbefe3a4e671d166509b4feb1af439a03e7085c912b010910d55043375f8",
+    "#/activities/activity-ec56c3d96ca529a329f06376/effects/3@0c568e68b19a00554cc0611782165c791b412ba0ba3d934f6db25bcae4b7cc1e",
+    "#/features/feature-fbd17131ef99f16afd3238d3@80ff904013fdb8228fd033b4f8192e30d7e3838f8fd2c64e5bb9a8e6aa894bf9",
+    "#/activities/activity-fbd17131ef99f16afd3238d3@7360ce3a242f8c5f0a1652dc25f7a4d52644f2a666d02ab7494eac117cfd5911",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/trigger@ee4f9e9b1bf6401cf5affba1e31d2548c5d263b94ca650bfb868d91170546755",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/0@70441240e3eccdec8c24cc26ebc160a3b58859d1e511dc995c7df950f1eb6460",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/1@50e70d45baac138f79c0ed07bec07c42a8ee297e79b1e63b58e54f5abadcf662",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/2@4226eb0bafdffb8fc79310a11b44f099c663330db7b7ca25df9021bbd9614f5b",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/3@232ecceb6abb7d3e95f0e9e004a07c09cf2fded74c35079cfe0dc94f1dc850b8",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/4@ece8fb53141b5694b4515a26dc46760734617b46ed8de419c05da9369dc6f6d8",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/preconditions/5@681b1da73ae0ef03f51f811df8f5e389a908d0a724b399dca9bfa152af1bc7cf",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/inputs/0@33faee3fe612b82e83c0fae046810e9ea49dcfd22c1f7de51f87345263ac135c",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/outcomes/0@e87c56216f243cb9b9d853eec72bf93714038c6c91bfd9ce957907ac3652f8b1",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/0@b05bf7943ba1f94c45e54b38969d1c65ca16c68ee000be0b902469457b6cc93f",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/1@51f1509cf73353f93a13c974d75b0b03668cc56bad608b28cd2e8decdafcffda",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/2@f28fea337de2c264856bacf86fddbe284825a9a1d4e10f5bec1da49ac82b23ac",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/3@d538e1e70a33539aba22c87199e837123220738886e5552dbf1ce45e95b426ac",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/4@776d4060c67870fa96ac85825dfeb088df14885fe47b9f568d973e5836357c0f",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/5@1eef4aae7643df9f38e52de17a66f01e64c539faa17e370741bbcc2e35639329",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/effects/6@260abbe986a697ad78e8a41eaab4bbc52f0619a4fb49e4fd0f0a9ff3a7ff9c0f",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/0@6d25ba6e2b8f17316902fc63413cef954965366cf3cee9dc52a830e177c01e9a",
+    "#/activities/activity-fbd17131ef99f16afd3238d3/failures/1@7cb6ae814f8bfb7c808f15c1211a4402b6b014b22fd2b5d2cfd088b739e6c3e4"
+  ],
+  "priorIds": [],
+  "phase": "source",
+  "requestHash": "1cd67ea1d336e9a0eed0a814e749d10026afd9284a622437c1deb09f08456b8b",
+  "outputHash": "c0ee762a3b506a43cd7d5690f0979157c83d874c1549fa0291bbdae8ce15975b",
+  "output": {
+    "journeys": [
+      {
+        "title": "Open a catalog item from the list, inspect its details, and continue to edit it",
+        "goal": {
+          "text": "From the catalog list, inspect a selected catalog item in the Details view and then navigate to the Edit action for that same catalog item.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/1",
+            "#/components/pages/Details/dataFetching/0",
+            "#/components/pages/Details/interactions/0"
+          ]
+        },
+        "actor": null,
+        "featureIds": [
+          "feature-c154f46f2304d36b8362a2dc",
+          "feature-7aba7d741bfe30601884b8b3",
+          "feature-2587f1d567923c6182a7a4ee"
+        ],
+        "transitions": [
+          {
+            "text": "Choosing Details for a selected catalog item leads to the Details action request, after which the details view is prepared on the server before render.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1",
+              "#/components/pages/CatalogTable/interactions/1/steps/1",
+              "#/components/pages/Details/dataFetching/0"
+            ],
+            "from": "activity-c154f46f2304d36b8362a2dc",
+            "to": "activity-7aba7d741bfe30601884b8b3",
+            "kind": "sequence"
+          },
+          {
+            "text": "Once the details page is rendered, an Edit link is available there; the supplied facts support both activities on the details surface, but do not prove every render exposes the link under all conditions beyond the declared interaction.",
+            "refs": [
+              "#/components/pages/Details/dataFetching/0",
+              "#/components/pages/Details/interactions/0",
+              "#/components/pages/Details/interactions/0/trigger"
+            ],
+            "from": "activity-7aba7d741bfe30601884b8b3",
+            "to": "activity-2587f1d567923c6182a7a4ee",
+            "kind": "association"
+          }
+        ],
+        "questions": [
+          {
+            "text": "What observable catalog item fields are shown in the Details view before the user chooses Edit?",
+            "refs": [
+              "#/components/pages/Details/dataFetching/0",
+              "#/components/pages/Details/interactions/0"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Create a catalog item and return to the catalog index",
+        "goal": {
+          "text": "Start from the catalog index, open the create form for a new catalog item, submit the posted catalog item for server-side processing, and observe redirection to the Index action if creation succeeds.",
+          "refs": [
+            "#/components/pages/Catalog/interactions/0",
+            "#/components/pages/Create/interactions/4",
+            "#/routes/api/endpoints/1/responses/302"
+          ]
+        },
+        "actor": null,
+        "featureIds": [
+          "feature-c033a837c1a7effd7b2d6452",
+          "feature-924f3d2b301d283f5c550d4b",
+          "feature-fbd17131ef99f16afd3238d3"
+        ],
+        "transitions": [
+          {
+            "text": "Navigating to the Create action from the catalog index can lead to the create page where the catalog item form is submitted back to the current MVC endpoint.",
+            "refs": [
+              "#/components/pages/Catalog/interactions/0/steps/1",
+              "#/components/pages/Catalog/interactions/0/steps/2",
+              "#/components/pages/Create/interactions/4",
+              "#/components/pages/Create/interactions/4/steps/2"
+            ],
+            "from": "activity-c033a837c1a7effd7b2d6452",
+            "to": "activity-924f3d2b301d283f5c550d4b",
+            "kind": "sequence"
+          },
+          {
+            "text": "The create form submission hands posted form values, including the anti-forgery token, to the POST / handler that accepts a bound catalogItem request body.",
+            "refs": [
+              "#/components/pages/Create/interactions/4/steps/1",
+              "#/components/pages/Create/interactions/4/steps/2",
+              "#/routes/api/endpoints/1",
+              "#/routes/api/endpoints/1/requestBody"
+            ],
+            "from": "activity-924f3d2b301d283f5c550d4b",
+            "to": "activity-fbd17131ef99f16afd3238d3",
+            "kind": "handoff"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity shows the observable page state after the POST / handler redirects to the Index action, so the returned catalog index can be confirmed in this journey?",
+            "refs": [
+              "#/routes/api/endpoints/1/responses/302",
+              "#/components/pages/Catalog/interactions/0"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Open a catalog item from the list, edit it, submit the changes, and return to Index on successful save",
+        "goal": {
+          "text": "From the catalog list, open the edit page for a selected catalog item, inspect the current catalog item values and brand/type options, submit edited catalog item data, and reach the Index redirect outcome if the server accepts the update.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/0",
+            "#/components/pages/Edit/interactions/0",
+            "#/components/pages/Edit/interactions/6",
+            "#/routes/api/endpoints/2/responses/302"
+          ]
+        },
+        "actor": null,
+        "featureIds": [
+          "feature-7ddb5255ffa1d4f3de5a7793",
+          "feature-8dc5f116d892a882993c7d12",
+          "feature-5d331132748642fe3e4e49ed",
+          "feature-a0c49618fb7d69e9f9b9ad60"
+        ],
+        "transitions": [
+          {
+            "text": "Navigating to the Edit action for a selected catalog item can lead to the edit page where the current catalog item values and available brand/type dropdown options are shown.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/0/steps/1",
+              "#/components/pages/Edit/interactions/0"
+            ],
+            "from": "activity-7ddb5255ffa1d4f3de5a7793",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "sequence"
+          },
+          {
+            "text": "After the edit page is rendered with the catalog item editors and save button, the user can submit the form to post edited catalog item data.",
+            "refs": [
+              "#/components/pages/Edit/interactions/0/steps/2",
+              "#/components/pages/Edit/interactions/6"
+            ],
+            "from": "activity-8dc5f116d892a882993c7d12",
+            "to": "activity-5d331132748642fe3e4e49ed",
+            "kind": "sequence"
+          },
+          {
+            "text": "The browser POST from the edit form hands the edited catalog item data, including the hidden Id and anti-forgery token, to the POST / handler for model binding and validation.",
+            "refs": [
+              "#/components/pages/Edit/interactions/6/steps/0",
+              "#/routes/api/endpoints/2/handler"
+            ],
+            "from": "activity-5d331132748642fe3e4e49ed",
+            "to": "activity-a0c49618fb7d69e9f9b9ad60",
+            "kind": "handoff"
+          },
+          {
+            "text": "If ModelState is invalid, the supplied facts say the server may return the view again with validation messages, which associates the POST handling back to the edit page rather than the redirect outcome.",
+            "refs": [
+              "#/components/pages/Edit/interactions/6/steps/3",
+              "#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/validationRules/1"
+            ],
+            "from": "activity-a0c49618fb7d69e9f9b9ad60",
+            "to": "activity-8dc5f116d892a882993c7d12",
+            "kind": "recovery"
+          }
+        ],
+        "questions": [
+          {
+            "text": "Which supplied activity, if any, shows the observable page reached after the declared 302 redirect to the Index action?",
+            "refs": [
+              "#/routes/api/endpoints/2/responses/302",
+              "#/routes/api/endpoints/2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Open a catalog item from the list, inspect its details, and return to the catalog list",
+        "goal": {
+          "text": "From the catalog list, inspect a selected catalog item in the Details view and then navigate back to the catalog index/list page.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/1",
+            "#/components/pages/Details/dataFetching/0",
+            "#/components/pages/Details/interactions/1"
+          ]
+        },
+        "actor": null,
+        "featureIds": [
+          "feature-c154f46f2304d36b8362a2dc",
+          "feature-7aba7d741bfe30601884b8b3",
+          "feature-a598c7b9e2417b401cc32509"
+        ],
+        "transitions": [
+          {
+            "text": "Choosing Details for a selected catalog item leads to a request for the Details route, followed by server-side work before the Details view renders.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/1/steps/1",
+              "#/components/pages/CatalogTable/interactions/1/steps/2",
+              "#/components/pages/Details/dataFetching/0"
+            ],
+            "from": "activity-c154f46f2304d36b8362a2dc",
+            "to": "activity-7aba7d741bfe30601884b8b3",
+            "kind": "sequence"
+          },
+          {
+            "text": "The server-side Details view preparation and the Back to List navigation are both supplied for the Details page, so returning to the catalog list is a supported contextual follow-up, though the exact rendered state between them is not described here.",
+            "refs": [
+              "#/components/pages/Details/dataFetching/0",
+              "#/components/pages/Details/interactions/1",
+              "#/components/pages/Details/interactions/1/trigger"
+            ],
+            "from": "activity-7aba7d741bfe30601884b8b3",
+            "to": "activity-a598c7b9e2417b401cc32509",
+            "kind": "association"
+          }
+        ],
+        "questions": [
+          {
+            "text": "What observable completion on the index/list page confirms that the catalog list page has loaded after using Back to List?",
+            "refs": [
+              "#/components/pages/Details/interactions/1",
+              "#/components/pages/Details/interactions/1/steps/1",
+              "#/components/pages/Details/interactions/1/steps/2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Open delete confirmation for a catalog item, submit deletion, and return to Index on redirect",
+        "goal": {
+          "text": "From the catalog list, navigate to the Delete action for a selected catalog item, submit deletion of the current resource, and reach the Index action if the POST delete handler completes with its declared redirect.",
+          "refs": [
+            "#/components/pages/CatalogTable/interactions/2",
+            "#/components/pages/Delete/interactions/1",
+            "#/routes/api/endpoints/3/responses/302"
+          ]
+        },
+        "actor": null,
+        "featureIds": [
+          "feature-ea45ba6a703576df9a7acbf5",
+          "feature-e1842791348a6a16c8a4631e",
+          "feature-371a14c2b4d17651f7d7016e"
+        ],
+        "transitions": [
+          {
+            "text": "Following the Delete link for a selected catalog item leaves the current view and can lead to the Delete page where the current resource's delete form is available for submission.",
+            "refs": [
+              "#/components/pages/CatalogTable/interactions/2/steps/2",
+              "#/components/pages/Delete/interactions/1"
+            ],
+            "from": "activity-ea45ba6a703576df9a7acbf5",
+            "to": "activity-e1842791348a6a16c8a4631e",
+            "kind": "sequence"
+          },
+          {
+            "text": "Submitting the delete form to the current route can hand off the catalog item identifier in the POST body to the POST / handler for delete processing.",
+            "refs": [
+              "#/components/pages/Delete/interactions/1/steps/1",
+              "#/routes/api/endpoints/3/requestBody"
+            ],
+            "from": "activity-e1842791348a6a16c8a4631e",
+            "to": "activity-371a14c2b4d17651f7d7016e",
+            "kind": "handoff"
+          }
+        ],
+        "questions": [
+          {
+            "text": "What activity in the supplied scope shows the observable page reached after the declared HTTP 302 redirect to the Index action?",
+            "refs": [
+              "#/routes/api/endpoints/3/responses/302",
+              "#/routes/api/endpoints/3"
+            ]
+          }
+        ]
+      }
+    ],
+    "rejectedProposals": [
+      {
+        "outputHash": "4de0c099670f2885ad31062e6d6ab060121ad337aa22f7a46260bc41d8fc2e60",
+        "reason": "Capability citation #/components/pages/Layout/interactions/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/Catalog/interactions/0, #/components/pages/Create/interactions/4, #/routes/api/endpoints/1, #/components/pages/Catalog/interactions/0/trigger",
+        "proposal": {
+          "title": "Create a catalog item and return to the catalog index",
+          "goal": {
+            "text": "Start from the catalog index, open the create form for a new catalog item, submit the posted catalog item to server-side creation, and then observe navigation back to the Index action if creation succeeds and redirects.",
+            "refs": [
+              "r3",
+              "r69",
+              "r230"
+            ]
+          },
+          "actor": null,
+          "featureIds": [
+            "f28",
+            "f20",
+            "f38"
+          ],
+          "transitions": [
+            {
+              "from": "a28",
+              "to": "a20",
+              "kind": "sequence",
+              "text": "Navigating from the catalog index to the Create action can lead to the create form where values are posted back to the current MVC endpoint for server-side processing.",
+              "refs": [
+                "r3",
+                "r6",
+                "r69",
+                "r73"
+              ]
+            },
+            {
+              "from": "a20",
+              "to": "a38",
+              "kind": "handoff",
+              "text": "The browser form submission hands the posted catalog item values and anti-forgery token to the POST / handler that accepts a bound catalogItem request body.",
+              "refs": [
+                "r69",
+                "r72",
+                "r73",
+                "r229"
+              ]
+            },
+            {
+              "from": "a38",
+              "to": "a10",
+              "kind": "state",
+              "text": "If server-side creation proceeds and the POST / handler returns its declared redirect, the observable completion is navigation to the catalog index page.",
+              "refs": [
+                "r230",
+                "r153",
+                "r156"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "text": "Which rendered page or activity shows the created catalog item in the index after the redirect, rather than only showing navigation to Index?",
+              "refs": [
+                "r230",
+                "r1"
+              ]
+            }
+          ]
+        },
+        "repaired": true,
+        "replacementHashes": [
+          "ee1cf4fac11e8cc0531414d81ce3913b9b1acdf995114097baa98bc8e148de3c"
+        ]
+      },
+      {
+        "outputHash": "350e22028624256fccb12ab6a7118969ab8b0f93687410cdf36e154e27f43319",
+        "reason": "Capability citation #/components/pages/Edit/interactions/5 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/0, #/components/pages/Edit/interactions/0, #/components/pages/Edit/interactions/6, #/routes/api/endpoints/2",
+        "proposal": {
+          "title": "Open a catalog item from the list, edit it, submit the changes, and return to Index on successful save",
+          "goal": {
+            "text": "From the catalog list, open the edit page for a selected catalog item, inspect the current catalog item values and brand/type options, submit edited catalog item data, and return to the Index action if the server accepts the update and redirects.",
+            "refs": [
+              "r23",
+              "r106",
+              "r142",
+              "r236"
+            ]
+          },
+          "actor": null,
+          "featureIds": [
+            "f16",
+            "f19",
+            "f11",
+            "f22"
+          ],
+          "transitions": [
+            {
+              "from": "a16",
+              "to": "a19",
+              "kind": "sequence",
+              "text": "Navigating to the Edit action for a selected catalog item can lead to the edit page where the current catalog item values and available brand/type dropdown options are shown.",
+              "refs": [
+                "r23",
+                "r26",
+                "r106",
+                "r107"
+              ]
+            },
+            {
+              "from": "a19",
+              "to": "a11",
+              "kind": "sequence",
+              "text": "After the edit page is shown with the current catalog item values, the user can submit the form to post the edited catalog item data back to the current MVC endpoint.",
+              "refs": [
+                "r106",
+                "r110",
+                "r142",
+                "r144"
+              ]
+            },
+            {
+              "from": "a11",
+              "to": "a22",
+              "kind": "handoff",
+              "text": "The browser POST from the edit form hands the edited catalog item, including Id and anti-forgery token, to the POST / handler that model-binds catalogItem and validates ModelState before updating.",
+              "refs": [
+                "r142",
+                "r144",
+                "r145",
+                "r232"
+              ]
+            },
+            {
+              "from": "a22",
+              "to": "a30",
+              "kind": "state",
+              "text": "If the edit POST succeeds and returns its declared redirect to Index, the observable completion is browser navigation to the Index action; if validation fails, the supplied facts instead say the view may be returned with errors.",
+              "refs": [
+                "r236",
+                "r136",
+                "r147",
+                "r204"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "text": "Which activity in this packet shows the saved catalog item back on the index after the redirect, rather than only the redirect/navigation itself?",
+              "refs": [
+                "r236",
+                "r1"
+              ]
+            }
+          ]
+        },
+        "repaired": true,
+        "replacementHashes": [
+          "b86c3238c49e2a7c868caa5b48b7dd2907c76b030060dedf0d2b28aa4b071c70"
+        ]
+      },
+      {
+        "outputHash": "33e8bf79b01756a4df7374e881402917f56d38741b07cbcfd40685350868a180",
+        "reason": "Capability citation #/components/pages/Catalog/dataFetching/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/1, #/components/pages/Details/dataFetching/0, #/components/pages/Details/interactions/1, #/components/pages/CatalogTable/interactions/1/trigger",
+        "proposal": {
+          "title": "Open a catalog item from the list, inspect its details, and return to the catalog list",
+          "goal": {
+            "text": "From the catalog list, inspect a selected catalog item in the Details view and then navigate back to the catalog index/list page.",
+            "refs": [
+              "r29",
+              "r88",
+              "r96"
+            ]
+          },
+          "actor": null,
+          "featureIds": [
+            "f29",
+            "f15",
+            "f23"
+          ],
+          "transitions": [
+            {
+              "from": "a29",
+              "to": "a15",
+              "kind": "sequence",
+              "text": "Choosing Details for a selected catalog item leads to server-side preparation of the Details view before render.",
+              "refs": [
+                "r29",
+                "r32",
+                "r88"
+              ]
+            },
+            {
+              "from": "a15",
+              "to": "a23",
+              "kind": "association",
+              "text": "The details page preparation and the Back to List interaction are both supplied for the Details page, supporting a contextual connection even though the exact rendered content between them is not described here.",
+              "refs": [
+                "r88",
+                "r96",
+                "r101"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "text": "What observable completion on the index/list page confirms the same catalog list context after using Back to List?",
+              "refs": [
+                "r96",
+                "r1"
+              ]
+            }
+          ]
+        },
+        "repaired": true,
+        "replacementHashes": [
+          "ead72dfe60f8864df7d29ed453cbf350ea3a7f4c60b840c845cbb68c7eca8818"
+        ]
+      },
+      {
+        "outputHash": "f1ebf85945a070eaab7e56dcd0a3a7a919b7231d2c520db31c5c9cec691f16f6",
+        "reason": "Capability citation #/components/pages/Layout/interactions/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/2, #/components/pages/Delete/interactions/1, #/routes/api/endpoints/3, #/components/pages/CatalogTable/interactions/2/trigger",
+        "proposal": {
+          "title": "Open delete confirmation for a catalog item, submit deletion, and return to Index on redirect",
+          "goal": {
+            "text": "From the catalog list, navigate to delete confirmation for a selected catalog item, submit deletion of the current resource, and observe redirect to the Index action if the delete handler completes successfully.",
+            "refs": [
+              "r35",
+              "r82",
+              "r242"
+            ]
+          },
+          "actor": null,
+          "featureIds": [
+            "f35",
+            "f33",
+            "f6"
+          ],
+          "transitions": [
+            {
+              "from": "a35",
+              "to": "a33",
+              "kind": "sequence",
+              "text": "Navigating to the Delete action for a selected catalog item can lead to the delete confirmation page where the delete form for the current resource is submitted.",
+              "refs": [
+                "r35",
+                "r38",
+                "r82",
+                "r85"
+              ]
+            },
+            {
+              "from": "a33",
+              "to": "a6",
+              "kind": "handoff",
+              "text": "Submitting the delete confirmation form hands the current resource identifier and anti-forgery-backed form submission to the POST / delete handler, which looks up and removes the catalog item before redirecting.",
+              "refs": [
+                "r82",
+                "r86",
+                "r241",
+                "r175"
+              ]
+            },
+            {
+              "from": "a6",
+              "to": "a10",
+              "kind": "state",
+              "text": "If the delete handler completes and returns its declared redirect to Index, the observable completion is navigation to the catalog index page.",
+              "refs": [
+                "r242",
+                "r153",
+                "r156"
+              ]
+            }
+          ],
+          "questions": [
+            {
+              "text": "Which activity in this packet shows the delete confirmation page contents before submission, beyond the submit and cancel interactions?",
+              "refs": [
+                "r35",
+                "r82"
+              ]
+            }
+          ]
+        },
+        "repaired": true,
+        "replacementHashes": [
+          "6231da65650a67381110e82f04039ec07533a85df0a330fe3d9b3f64ca2d1a29"
+        ]
+      }
+    ],
+    "repairAttempts": [
+      {
+        "status": "returned",
+        "prompt": "{\"stage\":\"capabilities\",\"features\":{\"f28\":{\"title\":\"navigates to the Create action for creating a new catalog item\",\"activityIds\":[\"a28\"],\"refs\":[\"r3\"]},\"f20\":{\"title\":\"The form posts its values, including the anti-forgery token, back to the current MVC endpoint for server-side processing.\",\"activityIds\":[\"a20\"],\"refs\":[\"r69\"]},\"f38\":{\"title\":\"POST /\",\"activityIds\":[\"a38\"],\"refs\":[\"r225\"]}},\"capabilities\":{},\"activities\":{\"a28\":{\"title\":\"navigates to the Create action for creating a new catalog item\",\"surface\":\"browser\",\"refs\":[\"r3\"],\"trigger\":{\"text\":\"click on the \\\"Create New\\\" link\",\"refs\":[\"r8\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: navigates to the Create action for creating a new catalog item\",\"refs\":[\"r4\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): User activates the anchor rendered by Html.ActionLink with text \\\"Create New\\\"\",\"refs\":[\"r5\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser performs standard navigation to the MVC route for action \\\"Create\\\"\",\"refs\":[\"r6\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): The current catalog index page is replaced by the create page response\",\"refs\":[\"r7\"],\"basis\":\"declared\"}],\"failures\":[]},\"a20\":{\"title\":\"The form posts its values, including the anti-forgery token, back to the current MVC endpoint for server-side processing.\",\"surface\":\"browser\",\"refs\":[\"r69\"],\"trigger\":{\"text\":\"user clicks the [ Create ] submit button or submits the form via Enter\",\"refs\":[\"r76\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: The form posts its values, including the anti-forgery token, back to the current MVC endpoint for server-side processing.\",\"refs\":[\"r70\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser gathers all successful form control values from rendered inputs and dropdowns\",\"refs\":[\"r71\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Hidden anti-forgery token field is included in the POST payload\",\"refs\":[\"r72\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Request is sent to the current route targeted by Html.BeginForm()\",\"refs\":[\"r73\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Server-side model binding and validation occur outside this view\",\"refs\":[\"r74\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): If the server redisplays the view with ModelState errors, the validation summary and per-field messages render those errors on the next response\",\"refs\":[\"r75\"],\"basis\":\"declared\"}],\"failures\":[]},\"a38\":{\"title\":\"POST /\",\"surface\":\"http\",\"refs\":[\"r225\"],\"trigger\":{\"text\":\"POST /\",\"refs\":[\"r219\",\"r227\",\"r228\"],\"basis\":\"declared\"},\"preconditions\":[{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: POST action\",\"refs\":[\"r164\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: anti-forgery required\",\"refs\":[\"r165\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: Bind Include applied\",\"refs\":[\"r166\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: ModelState checked\",\"refs\":[\"r167\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable validation rule (not an unconditional public outcome): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"Bind(Include = \\\\\\\"Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder\\\\\\\")\\\",\\\"field\\\":\\\"catalogItem\\\",\\\"rule\\\":\\\"Only included fields are model-bound\\\"}\",\"refs\":[\"r171\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable validation rule (not an unconditional public outcome): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"ModelState.IsValid\\\",\\\"field\\\":\\\"ModelState\\\",\\\"rule\\\":\\\"Creation proceeds only when model state is valid\\\"}\",\"refs\":[\"r172\",\"r226\"],\"basis\":\"inferred\"}],\"inputs\":[{\"text\":\"Request body: {\\\"fields\\\":{\\\"catalogItem\\\":{\\\"description\\\":\\\"Bound posted catalog item\\\",\\\"type\\\":\\\"unknown\\\"}},\\\"type\\\":\\\"object\\\"}\",\"refs\":[\"r229\"],\"basis\":\"declared\"}],\"outcomes\":[{\"text\":\"HTTP 302: {\\\"description\\\":\\\"Redirects to the Index action.\\\"}\",\"refs\":[\"r230\"],\"basis\":\"declared\"}],\"effects\":[{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Logs processing message with item name\\\",\\\"type\\\":\\\"logging\\\"}\",\"refs\":[\"r168\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Creates catalog item via service\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r169\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Sets ViewBag select lists\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r170\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"/Catalog/Create?catalogItemName={catalogItem.Name}\\\",\\\"method\\\":\\\"Info\\\",\\\"params\\\":[\\\"catalogItem.Name\\\"],\\\"responseShape\\\":\\\"void\\\",\\\"service\\\":\\\"_log\\\"}\",\"refs\":[\"r160\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"CreateCatalogItem\\\",\\\"params\\\":[\\\"catalogItem\\\"],\\\"responseShape\\\":\\\"unknown\\\",\\\"service\\\":\\\"service\\\"}\",\"refs\":[\"r161\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"GetCatalogBrands\\\",\\\"params\\\":[],\\\"responseShape\\\":\\\"collection for SelectList\\\",\\\"service\\\":\\\"service\\\"}\",\"refs\":[\"r162\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"GetCatalogTypes\\\",\\\"params\\\":[],\\\"responseShape\\\":\\\"collection for SelectList\\\",\\\"service\\\":\\\"service\\\"}\",\"refs\":[\"r163\",\"r226\"],\"basis\":\"inferred\"}],\"failures\":[{\"text\":\"Callable validation failure (conditional context, not a public status guarantee): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"Bind(Include = \\\\\\\"Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder\\\\\\\")\\\",\\\"field\\\":\\\"catalogItem\\\",\\\"rule\\\":\\\"Only included fields are model-bound\\\"}\",\"refs\":[\"r171\",\"r226\"],\"basis\":\"inferred\"},{\"text\":\"Callable validation failure (conditional context, not a public status guarantee): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"ModelState.IsValid\\\",\\\"field\\\":\\\"ModelState\\\",\\\"rule\\\":\\\"Creation proceeds only when model state is valid\\\"}\",\"refs\":[\"r172\",\"r226\"],\"basis\":\"inferred\"}]}},\"previousProposals\":[],\"coverage\":{\"interpretation\":\"Repair-only supplied scope. Other source/carry units remain in the original immutable window; they are unavailable here, not absent behavior.\",\"activities\":{\"a28\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a20\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":6,\"supplied\":6,\"complete\":6},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a38\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":6,\"supplied\":6,\"complete\":6},\"inputs\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"outcomes\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"effects\":{\"expected\":7,\"supplied\":7,\"complete\":7},\"failures\":{\"expected\":2,\"supplied\":2,\"complete\":2}}}},\"features\":{\"f28\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f20\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f38\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true}},\"capabilities\":{}},\"instruction\":\"Continue from previous validated output and source facts. Connect new features with earlier activities where supported; retain unresolved cross-window relationships. Proposals remain inferred, not runtime proof.\",\"referenceHints\":{\"r3\":\"#/components/pages/Catalog/interactions/0\",\"r4\":\"#/components/pages/Catalog/interactions/0/action\",\"r5\":\"#/components/pages/Catalog/interactions/0/steps/0\",\"r6\":\"#/components/pages/Catalog/interactions/0/steps/1\",\"r7\":\"#/components/pages/Catalog/interactions/0/steps/2\",\"r8\":\"#/components/pages/Catalog/interactions/0/trigger\",\"r69\":\"#/components/pages/Create/interactions/4\",\"r70\":\"#/components/pages/Create/interactions/4/action\",\"r71\":\"#/components/pages/Create/interactions/4/steps/0\",\"r72\":\"#/components/pages/Create/interactions/4/steps/1\",\"r73\":\"#/components/pages/Create/interactions/4/steps/2\",\"r74\":\"#/components/pages/Create/interactions/4/steps/3\",\"r75\":\"#/components/pages/Create/interactions/4/steps/4\",\"r76\":\"#/components/pages/Create/interactions/4/trigger\",\"r160\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/0\",\"r161\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/1\",\"r162\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/2\",\"r163\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/externalCalls/3\",\"r164\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/0\",\"r165\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/1\",\"r166\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/2\",\"r167\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/preconditions/3\",\"r168\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sideEffects/0\",\"r169\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sideEffects/1\",\"r170\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/sideEffects/2\",\"r171\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/validationRules/0\",\"r172\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Create__L60_1/validationRules/1\",\"r219\":\"#/routes/api/basePath\",\"r225\":\"#/routes/api/endpoints/1\",\"r226\":\"#/routes/api/endpoints/1/handler\",\"r227\":\"#/routes/api/endpoints/1/method\",\"r228\":\"#/routes/api/endpoints/1/path\",\"r229\":\"#/routes/api/endpoints/1/requestBody\",\"r230\":\"#/routes/api/endpoints/1/responses/302\"},\"identityPolicy\":\"Select supplied a/f/c/r handles only. The engine resolves identities and evidence. Never write source pointers, labels or new handles in identity/reference fields.\",\"repair\":{\"proposal\":{\"title\":\"Create a catalog item and return to the catalog index\",\"goal\":{\"text\":\"Start from the catalog index, open the create form for a new catalog item, submit the posted catalog item to server-side creation, and then observe navigation back to the Index action if creation succeeds and redirects.\",\"refs\":[\"r3\",\"r69\",\"r230\"]},\"actor\":null,\"featureIds\":[\"f28\",\"f20\",\"f38\"],\"transitions\":[{\"from\":\"a28\",\"to\":\"a20\",\"kind\":\"sequence\",\"text\":\"Navigating from the catalog index to the Create action can lead to the create form where values are posted back to the current MVC endpoint for server-side processing.\",\"refs\":[\"r3\",\"r6\",\"r69\",\"r73\"]},{\"from\":\"a20\",\"to\":\"a38\",\"kind\":\"handoff\",\"text\":\"The browser form submission hands the posted catalog item values and anti-forgery token to the POST / handler that accepts a bound catalogItem request body.\",\"refs\":[\"r69\",\"r72\",\"r73\",\"r229\"]},{\"from\":\"a38\",\"to\":\"a10\",\"kind\":\"state\",\"text\":\"If server-side creation proceeds and the POST / handler returns its declared redirect, the observable completion is navigation to the catalog index page.\",\"refs\":[\"r230\",\"r153\",\"r156\"]}],\"questions\":[{\"text\":\"Which rendered page or activity shows the created catalog item in the index after the redirect, rather than only showing navigation to Index?\",\"refs\":[\"r230\",\"r1\"]}]},\"validationError\":\"Capability citation #/components/pages/Layout/interactions/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/Catalog/interactions/0, #/components/pages/Create/interactions/4, #/routes/api/endpoints/1, #/components/pages/Catalog/interactions/0/trigger\",\"instruction\":\"Repair only this rejected candidate using supplied selections. Do not rewrite valid siblings or invent facts. Return {journeys:[...]} with corrected candidate(s); an empty array does not resolve the rejected candidate.\"}}",
+        "requestHash": "c2c4e444432fdd12c310dd01c434505f6e9efd13a589de8b92b50369dad4eb5b",
+        "outputHash": "91a703869415ca407cd614f07ed280b46f7c8bcaefa1f0f6ba1cecf42adf604c",
+        "response": {
+          "journeys": [
+            {
+              "title": "Create a catalog item and return to the catalog index",
+              "goal": {
+                "text": "Start from the catalog index, open the create form for a new catalog item, submit the posted catalog item for server-side processing, and observe redirection to the Index action if creation succeeds.",
+                "refs": [
+                  "r3",
+                  "r69",
+                  "r230"
+                ]
+              },
+              "actor": null,
+              "featureIds": [
+                "f28",
+                "f20",
+                "f38"
+              ],
+              "transitions": [
+                {
+                  "from": "a28",
+                  "to": "a20",
+                  "kind": "sequence",
+                  "text": "Navigating to the Create action from the catalog index can lead to the create page where the catalog item form is submitted back to the current MVC endpoint.",
+                  "refs": [
+                    "r6",
+                    "r7",
+                    "r69",
+                    "r73"
+                  ]
+                },
+                {
+                  "from": "a20",
+                  "to": "a38",
+                  "kind": "handoff",
+                  "text": "The create form submission hands posted form values, including the anti-forgery token, to the POST / handler that accepts a bound catalogItem request body.",
+                  "refs": [
+                    "r72",
+                    "r73",
+                    "r225",
+                    "r229"
+                  ]
+                }
+              ],
+              "questions": [
+                {
+                  "text": "Which supplied activity shows the observable page state after the POST / handler redirects to the Index action, so the returned catalog index can be confirmed in this journey?",
+                  "refs": [
+                    "r230",
+                    "r3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "status": "returned",
+        "prompt": "{\"stage\":\"capabilities\",\"features\":{\"f16\":{\"title\":\"Navigates to the Edit action for the selected catalog item\",\"activityIds\":[\"a16\"],\"refs\":[\"r23\"]},\"f19\":{\"title\":\"The user sees the edit page populated with the current catalog item values and available brand/type dropdown options\",\"activityIds\":[\"a19\"],\"refs\":[\"r106\"]},\"f11\":{\"title\":\"The form posts the edited catalog item data back to the current MVC endpoint\",\"activityIds\":[\"a11\"],\"refs\":[\"r142\"]},\"f22\":{\"title\":\"POST /\",\"activityIds\":[\"a22\"],\"refs\":[\"r231\"]}},\"capabilities\":{},\"activities\":{\"a16\":{\"title\":\"Navigates to the Edit action for the selected catalog item\",\"surface\":\"browser\",\"refs\":[\"r23\"],\"trigger\":{\"text\":\"click on Edit link in a row\",\"refs\":[\"r28\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: Navigates to the Edit action for the selected catalog item\",\"refs\":[\"r24\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): User activates the anchor generated by Html.ActionLink with label \\\"Edit\\\"\",\"refs\":[\"r25\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser follows the generated URL for action \\\"Edit\\\" with route parameter id=item.Id\",\"refs\":[\"r26\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Navigation leaves the current view and requests the target MVC route\",\"refs\":[\"r27\"],\"basis\":\"declared\"}],\"failures\":[]},\"a19\":{\"title\":\"The user sees the edit page populated with the current catalog item values and available brand/type dropdown options\",\"surface\":\"browser\",\"refs\":[\"r106\"],\"trigger\":{\"text\":\"page load / initial server render\",\"refs\":[\"r111\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: The user sees the edit page populated with the current catalog item values and available brand/type dropdown options\",\"refs\":[\"r107\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Server provides a CatalogItem model instance to the view\",\"refs\":[\"r108\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Server also provides select-list data for CatalogBrandId and CatalogTypeId through ViewData/ViewBag expected by Html.DropDownList\",\"refs\":[\"r109\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Razor renders the image, hidden Id, text/numeric editors, readonly PictureFileName, validation containers, cancel link, and save button\",\"refs\":[\"r110\"],\"basis\":\"declared\"}],\"failures\":[]},\"a11\":{\"title\":\"The form posts the edited catalog item data back to the current MVC endpoint\",\"surface\":\"browser\",\"refs\":[\"r142\"],\"trigger\":{\"text\":\"user clicks \\\"[ Save ]\\\" or submits the form\",\"refs\":[\"r148\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: The form posts the edited catalog item data back to the current MVC endpoint\",\"refs\":[\"r143\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser collects form field values including the hidden Id and antiforgery token\",\"refs\":[\"r144\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser sends an HTTP POST request to the current route target defined by Html.BeginForm() defaults\",\"refs\":[\"r145\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Server-side model binding and validation occur outside this view\",\"refs\":[\"r146\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): If the server returns the view again with ModelState errors, validation summary and property messages render them; otherwise navigation/redirect behavior is determined by the controller, not this file\",\"refs\":[\"r147\"],\"basis\":\"declared\"}],\"failures\":[]},\"a22\":{\"title\":\"POST /\",\"surface\":\"http\",\"refs\":[\"r231\"],\"trigger\":{\"text\":\"POST /\",\"refs\":[\"r219\",\"r233\",\"r234\"],\"basis\":\"declared\"},\"preconditions\":[{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: POST action\",\"refs\":[\"r185\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: anti-forgery validated\",\"refs\":[\"r186\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: model-bound\",\"refs\":[\"r192\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: Bind Include restricts fields\",\"refs\":[\"r193\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes Id\",\"refs\":[\"r194\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes Name\",\"refs\":[\"r195\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes Description\",\"refs\":[\"r196\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes Price\",\"refs\":[\"r197\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes PictureFileName\",\"refs\":[\"r198\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes CatalogTypeId\",\"refs\":[\"r199\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes CatalogBrandId\",\"refs\":[\"r187\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes AvailableStock\",\"refs\":[\"r188\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes RestockThreshold\",\"refs\":[\"r189\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes MaxStockThreshold\",\"refs\":[\"r190\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): catalogItem: includes OnReorder\",\"refs\":[\"r191\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable validation rule (not an unconditional public outcome): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"Bind(Include = \\\\\\\"Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder\\\\\\\")\\\",\\\"field\\\":\\\"catalogItem\\\",\\\"rule\\\":\\\"only bound included properties are accepted\\\"}\",\"refs\":[\"r203\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable validation rule (not an unconditional public outcome): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"ModelState.IsValid\\\",\\\"field\\\":\\\"ModelState\\\",\\\"rule\\\":\\\"update only on valid model state\\\"}\",\"refs\":[\"r204\",\"r232\"],\"basis\":\"inferred\"}],\"inputs\":[{\"text\":\"Request body: {\\\"fields\\\":{\\\"catalogItem\\\":{\\\"description\\\":\\\"Posted catalog item model\\\",\\\"type\\\":\\\"unknown\\\"}},\\\"type\\\":\\\"object\\\"}\",\"refs\":[\"r235\"],\"basis\":\"declared\"}],\"outcomes\":[{\"text\":\"HTTP 302: {\\\"description\\\":\\\"Redirects to the Index action.\\\"}\",\"refs\":[\"r236\"],\"basis\":\"declared\"}],\"effects\":[{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Logs edit processing with item id\\\",\\\"type\\\":\\\"logging\\\"}\",\"refs\":[\"r200\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Updates catalog item through service\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r201\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Sets ViewBag select-list data\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r202\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"/Catalog/Edit?id={catalogItem.Id}\\\",\\\"method\\\":\\\"Info\\\",\\\"params\\\":[\\\"catalogItem.Id\\\"],\\\"responseShape\\\":\\\"none\\\",\\\"service\\\":\\\"log4net\\\"}\",\"refs\":[\"r181\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"UpdateCatalogItem\\\",\\\"params\\\":[\\\"catalogItem\\\"],\\\"responseShape\\\":\\\"not used\\\",\\\"service\\\":\\\"ICatalogService\\\"}\",\"refs\":[\"r182\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"GetCatalogBrands\\\",\\\"params\\\":[],\\\"responseShape\\\":\\\"collection for SelectList\\\",\\\"service\\\":\\\"ICatalogService\\\"}\",\"refs\":[\"r183\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"GetCatalogTypes\\\",\\\"params\\\":[],\\\"responseShape\\\":\\\"collection for SelectList\\\",\\\"service\\\":\\\"ICatalogService\\\"}\",\"refs\":[\"r184\",\"r232\"],\"basis\":\"inferred\"}],\"failures\":[{\"text\":\"Callable validation failure (conditional context, not a public status guarantee): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"Bind(Include = \\\\\\\"Id,Name,Description,Price,PictureFileName,CatalogTypeId,CatalogBrandId,AvailableStock,RestockThreshold,MaxStockThreshold,OnReorder\\\\\\\")\\\",\\\"field\\\":\\\"catalogItem\\\",\\\"rule\\\":\\\"only bound included properties are accepted\\\"}\",\"refs\":[\"r203\",\"r232\"],\"basis\":\"inferred\"},{\"text\":\"Callable validation failure (conditional context, not a public status guarantee): {\\\"errorType\\\":\\\"ModelStateError\\\",\\\"expression\\\":\\\"ModelState.IsValid\\\",\\\"field\\\":\\\"ModelState\\\",\\\"rule\\\":\\\"update only on valid model state\\\"}\",\"refs\":[\"r204\",\"r232\"],\"basis\":\"inferred\"}]}},\"previousProposals\":[],\"coverage\":{\"interpretation\":\"Repair-only supplied scope. Other source/carry units remain in the original immutable window; they are unavailable here, not absent behavior.\",\"activities\":{\"a16\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a19\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a11\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":5,\"supplied\":5,\"complete\":5},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a22\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":17,\"supplied\":17,\"complete\":17},\"inputs\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"outcomes\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"effects\":{\"expected\":7,\"supplied\":7,\"complete\":7},\"failures\":{\"expected\":2,\"supplied\":2,\"complete\":2}}}},\"features\":{\"f16\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f19\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f11\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f22\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true}},\"capabilities\":{}},\"instruction\":\"Continue from previous validated output and source facts. Connect new features with earlier activities where supported; retain unresolved cross-window relationships. Proposals remain inferred, not runtime proof.\",\"referenceHints\":{\"r23\":\"#/components/pages/CatalogTable/interactions/0\",\"r24\":\"#/components/pages/CatalogTable/interactions/0/action\",\"r25\":\"#/components/pages/CatalogTable/interactions/0/steps/0\",\"r26\":\"#/components/pages/CatalogTable/interactions/0/steps/1\",\"r27\":\"#/components/pages/CatalogTable/interactions/0/steps/2\",\"r28\":\"#/components/pages/CatalogTable/interactions/0/trigger\",\"r106\":\"#/components/pages/Edit/interactions/0\",\"r107\":\"#/components/pages/Edit/interactions/0/action\",\"r108\":\"#/components/pages/Edit/interactions/0/steps/0\",\"r109\":\"#/components/pages/Edit/interactions/0/steps/1\",\"r110\":\"#/components/pages/Edit/interactions/0/steps/2\",\"r111\":\"#/components/pages/Edit/interactions/0/trigger\",\"r142\":\"#/components/pages/Edit/interactions/6\",\"r143\":\"#/components/pages/Edit/interactions/6/action\",\"r144\":\"#/components/pages/Edit/interactions/6/steps/0\",\"r145\":\"#/components/pages/Edit/interactions/6/steps/1\",\"r146\":\"#/components/pages/Edit/interactions/6/steps/2\",\"r147\":\"#/components/pages/Edit/interactions/6/steps/3\",\"r148\":\"#/components/pages/Edit/interactions/6/trigger\",\"r181\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/0\",\"r182\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/1\",\"r183\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/2\",\"r184\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/externalCalls/3\",\"r185\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/0\",\"r186\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/1\",\"r187\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/10\",\"r188\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/11\",\"r189\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/12\",\"r190\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/13\",\"r191\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/14\",\"r192\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/2\",\"r193\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/3\",\"r194\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/4\",\"r195\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/5\",\"r196\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/6\",\"r197\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/7\",\"r198\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/8\",\"r199\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/preconditions/9\",\"r200\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sideEffects/0\",\"r201\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sideEffects/1\",\"r202\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/sideEffects/2\",\"r203\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/validationRules/0\",\"r204\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.Edit__L98_1/validationRules/1\",\"r219\":\"#/routes/api/basePath\",\"r231\":\"#/routes/api/endpoints/2\",\"r232\":\"#/routes/api/endpoints/2/handler\",\"r233\":\"#/routes/api/endpoints/2/method\",\"r234\":\"#/routes/api/endpoints/2/path\",\"r235\":\"#/routes/api/endpoints/2/requestBody\",\"r236\":\"#/routes/api/endpoints/2/responses/302\"},\"identityPolicy\":\"Select supplied a/f/c/r handles only. The engine resolves identities and evidence. Never write source pointers, labels or new handles in identity/reference fields.\",\"repair\":{\"proposal\":{\"title\":\"Open a catalog item from the list, edit it, submit the changes, and return to Index on successful save\",\"goal\":{\"text\":\"From the catalog list, open the edit page for a selected catalog item, inspect the current catalog item values and brand/type options, submit edited catalog item data, and return to the Index action if the server accepts the update and redirects.\",\"refs\":[\"r23\",\"r106\",\"r142\",\"r236\"]},\"actor\":null,\"featureIds\":[\"f16\",\"f19\",\"f11\",\"f22\"],\"transitions\":[{\"from\":\"a16\",\"to\":\"a19\",\"kind\":\"sequence\",\"text\":\"Navigating to the Edit action for a selected catalog item can lead to the edit page where the current catalog item values and available brand/type dropdown options are shown.\",\"refs\":[\"r23\",\"r26\",\"r106\",\"r107\"]},{\"from\":\"a19\",\"to\":\"a11\",\"kind\":\"sequence\",\"text\":\"After the edit page is shown with the current catalog item values, the user can submit the form to post the edited catalog item data back to the current MVC endpoint.\",\"refs\":[\"r106\",\"r110\",\"r142\",\"r144\"]},{\"from\":\"a11\",\"to\":\"a22\",\"kind\":\"handoff\",\"text\":\"The browser POST from the edit form hands the edited catalog item, including Id and anti-forgery token, to the POST / handler that model-binds catalogItem and validates ModelState before updating.\",\"refs\":[\"r142\",\"r144\",\"r145\",\"r232\"]},{\"from\":\"a22\",\"to\":\"a30\",\"kind\":\"state\",\"text\":\"If the edit POST succeeds and returns its declared redirect to Index, the observable completion is browser navigation to the Index action; if validation fails, the supplied facts instead say the view may be returned with errors.\",\"refs\":[\"r236\",\"r136\",\"r147\",\"r204\"]}],\"questions\":[{\"text\":\"Which activity in this packet shows the saved catalog item back on the index after the redirect, rather than only the redirect/navigation itself?\",\"refs\":[\"r236\",\"r1\"]}]},\"validationError\":\"Capability citation #/components/pages/Edit/interactions/5 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/0, #/components/pages/Edit/interactions/0, #/components/pages/Edit/interactions/6, #/routes/api/endpoints/2\",\"instruction\":\"Repair only this rejected candidate using supplied selections. Do not rewrite valid siblings or invent facts. Return {journeys:[...]} with corrected candidate(s); an empty array does not resolve the rejected candidate.\"}}",
+        "requestHash": "7a36be0394a5387370cf58e4e2c79b61bf6b9c6eb30dbb1894702aec929be539",
+        "outputHash": "07f109995d665c20e8a1247f715bfae09f2849a060617e9bec6973adb3f720c2",
+        "response": {
+          "journeys": [
+            {
+              "title": "Open a catalog item from the list, edit it, submit the changes, and return to Index on successful save",
+              "goal": {
+                "text": "From the catalog list, open the edit page for a selected catalog item, inspect the current catalog item values and brand/type options, submit edited catalog item data, and reach the Index redirect outcome if the server accepts the update.",
+                "refs": [
+                  "r23",
+                  "r106",
+                  "r142",
+                  "r236"
+                ]
+              },
+              "actor": null,
+              "featureIds": [
+                "f16",
+                "f19",
+                "f11",
+                "f22"
+              ],
+              "transitions": [
+                {
+                  "from": "a16",
+                  "to": "a19",
+                  "kind": "sequence",
+                  "text": "Navigating to the Edit action for a selected catalog item can lead to the edit page where the current catalog item values and available brand/type dropdown options are shown.",
+                  "refs": [
+                    "r26",
+                    "r106"
+                  ]
+                },
+                {
+                  "from": "a19",
+                  "to": "a11",
+                  "kind": "sequence",
+                  "text": "After the edit page is rendered with the catalog item editors and save button, the user can submit the form to post edited catalog item data.",
+                  "refs": [
+                    "r110",
+                    "r142"
+                  ]
+                },
+                {
+                  "from": "a11",
+                  "to": "a22",
+                  "kind": "handoff",
+                  "text": "The browser POST from the edit form hands the edited catalog item data, including the hidden Id and anti-forgery token, to the POST / handler for model binding and validation.",
+                  "refs": [
+                    "r144",
+                    "r232"
+                  ]
+                },
+                {
+                  "from": "a22",
+                  "to": "a19",
+                  "kind": "recovery",
+                  "text": "If ModelState is invalid, the supplied facts say the server may return the view again with validation messages, which associates the POST handling back to the edit page rather than the redirect outcome.",
+                  "refs": [
+                    "r147",
+                    "r204"
+                  ]
+                }
+              ],
+              "questions": [
+                {
+                  "text": "Which supplied activity, if any, shows the observable page reached after the declared 302 redirect to the Index action?",
+                  "refs": [
+                    "r236",
+                    "r231"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "status": "returned",
+        "prompt": "{\"stage\":\"capabilities\",\"features\":{\"f29\":{\"title\":\"Navigates to the Details action for the selected catalog item\",\"activityIds\":[\"a29\"],\"refs\":[\"r29\"]},\"f15\":{\"title\":\"Details: before view render on the server\",\"activityIds\":[\"a15\"],\"refs\":[\"r88\"]},\"f23\":{\"title\":\"navigates to the catalog index/list page\",\"activityIds\":[\"a23\"],\"refs\":[\"r96\"]}},\"capabilities\":{},\"activities\":{\"a29\":{\"title\":\"Navigates to the Details action for the selected catalog item\",\"surface\":\"browser\",\"refs\":[\"r29\"],\"trigger\":{\"text\":\"click on Details link in a row\",\"refs\":[\"r34\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: Navigates to the Details action for the selected catalog item\",\"refs\":[\"r30\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): User activates the anchor generated by Html.ActionLink with label \\\"Details\\\"\",\"refs\":[\"r31\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser follows the generated URL for action \\\"Details\\\" with route parameter id=item.Id\",\"refs\":[\"r32\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Navigation leaves the current view and requests the target MVC route\",\"refs\":[\"r33\"],\"basis\":\"declared\"}],\"failures\":[]},\"a15\":{\"title\":\"Details: before view render on the server\",\"surface\":\"browser\",\"refs\":[\"r88\"],\"trigger\":{\"text\":\"before view render on the server\",\"refs\":[\"r89\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[],\"failures\":[]},\"a23\":{\"title\":\"navigates to the catalog index/list page\",\"surface\":\"browser\",\"refs\":[\"r96\"],\"trigger\":{\"text\":\"click on the \\\"Back to List\\\" link\",\"refs\":[\"r101\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: navigates to the catalog index/list page\",\"refs\":[\"r97\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): The user activates the anchor generated by Html.ActionLink\",\"refs\":[\"r98\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): The browser performs a standard navigation to the MVC route for action Index\",\"refs\":[\"r99\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): The current details page unloads and the list page request is handled by the server\",\"refs\":[\"r100\"],\"basis\":\"declared\"}],\"failures\":[]}},\"previousProposals\":[],\"coverage\":{\"interpretation\":\"Repair-only supplied scope. Other source/carry units remain in the original immutable window; they are unavailable here, not absent behavior.\",\"activities\":{\"a29\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a15\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a23\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}}},\"features\":{\"f29\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f15\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f23\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true}},\"capabilities\":{}},\"instruction\":\"Continue from previous validated output and source facts. Connect new features with earlier activities where supported; retain unresolved cross-window relationships. Proposals remain inferred, not runtime proof.\",\"referenceHints\":{\"r29\":\"#/components/pages/CatalogTable/interactions/1\",\"r30\":\"#/components/pages/CatalogTable/interactions/1/action\",\"r31\":\"#/components/pages/CatalogTable/interactions/1/steps/0\",\"r32\":\"#/components/pages/CatalogTable/interactions/1/steps/1\",\"r33\":\"#/components/pages/CatalogTable/interactions/1/steps/2\",\"r34\":\"#/components/pages/CatalogTable/interactions/1/trigger\",\"r88\":\"#/components/pages/Details/dataFetching/0\",\"r89\":\"#/components/pages/Details/dataFetching/0/when\",\"r96\":\"#/components/pages/Details/interactions/1\",\"r97\":\"#/components/pages/Details/interactions/1/action\",\"r98\":\"#/components/pages/Details/interactions/1/steps/0\",\"r99\":\"#/components/pages/Details/interactions/1/steps/1\",\"r100\":\"#/components/pages/Details/interactions/1/steps/2\",\"r101\":\"#/components/pages/Details/interactions/1/trigger\"},\"identityPolicy\":\"Select supplied a/f/c/r handles only. The engine resolves identities and evidence. Never write source pointers, labels or new handles in identity/reference fields.\",\"repair\":{\"proposal\":{\"title\":\"Open a catalog item from the list, inspect its details, and return to the catalog list\",\"goal\":{\"text\":\"From the catalog list, inspect a selected catalog item in the Details view and then navigate back to the catalog index/list page.\",\"refs\":[\"r29\",\"r88\",\"r96\"]},\"actor\":null,\"featureIds\":[\"f29\",\"f15\",\"f23\"],\"transitions\":[{\"from\":\"a29\",\"to\":\"a15\",\"kind\":\"sequence\",\"text\":\"Choosing Details for a selected catalog item leads to server-side preparation of the Details view before render.\",\"refs\":[\"r29\",\"r32\",\"r88\"]},{\"from\":\"a15\",\"to\":\"a23\",\"kind\":\"association\",\"text\":\"The details page preparation and the Back to List interaction are both supplied for the Details page, supporting a contextual connection even though the exact rendered content between them is not described here.\",\"refs\":[\"r88\",\"r96\",\"r101\"]}],\"questions\":[{\"text\":\"What observable completion on the index/list page confirms the same catalog list context after using Back to List?\",\"refs\":[\"r96\",\"r1\"]}]},\"validationError\":\"Capability citation #/components/pages/Catalog/dataFetching/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/1, #/components/pages/Details/dataFetching/0, #/components/pages/Details/interactions/1, #/components/pages/CatalogTable/interactions/1/trigger\",\"instruction\":\"Repair only this rejected candidate using supplied selections. Do not rewrite valid siblings or invent facts. Return {journeys:[...]} with corrected candidate(s); an empty array does not resolve the rejected candidate.\"}}",
+        "requestHash": "82e929b85d7f0e26d81cae277a486d780b24d915c459795923b54c3768aefe70",
+        "outputHash": "7e3b759e4efff7df4f130b0c32430bd4304e775b9eec2beba96513585089824a",
+        "response": {
+          "journeys": [
+            {
+              "title": "Open a catalog item from the list, inspect its details, and return to the catalog list",
+              "goal": {
+                "text": "From the catalog list, inspect a selected catalog item in the Details view and then navigate back to the catalog index/list page.",
+                "refs": [
+                  "r29",
+                  "r88",
+                  "r96"
+                ]
+              },
+              "actor": null,
+              "featureIds": [
+                "f29",
+                "f15",
+                "f23"
+              ],
+              "transitions": [
+                {
+                  "from": "a29",
+                  "to": "a15",
+                  "kind": "sequence",
+                  "text": "Choosing Details for a selected catalog item leads to a request for the Details route, followed by server-side work before the Details view renders.",
+                  "refs": [
+                    "r32",
+                    "r33",
+                    "r88"
+                  ]
+                },
+                {
+                  "from": "a15",
+                  "to": "a23",
+                  "kind": "association",
+                  "text": "The server-side Details view preparation and the Back to List navigation are both supplied for the Details page, so returning to the catalog list is a supported contextual follow-up, though the exact rendered state between them is not described here.",
+                  "refs": [
+                    "r88",
+                    "r96",
+                    "r101"
+                  ]
+                }
+              ],
+              "questions": [
+                {
+                  "text": "What observable completion on the index/list page confirms that the catalog list page has loaded after using Back to List?",
+                  "refs": [
+                    "r96",
+                    "r99",
+                    "r100"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "status": "returned",
+        "prompt": "{\"stage\":\"capabilities\",\"features\":{\"f35\":{\"title\":\"Navigates to the Delete action for the selected catalog item\",\"activityIds\":[\"a35\"],\"refs\":[\"r35\"]},\"f33\":{\"title\":\"Submits the delete form for the current resource to the current route\",\"activityIds\":[\"a33\"],\"refs\":[\"r82\"]},\"f6\":{\"title\":\"POST /\",\"activityIds\":[\"a6\"],\"refs\":[\"r237\"]}},\"capabilities\":{},\"activities\":{\"a35\":{\"title\":\"Navigates to the Delete action for the selected catalog item\",\"surface\":\"browser\",\"refs\":[\"r35\"],\"trigger\":{\"text\":\"click on Delete link in a row\",\"refs\":[\"r40\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: Navigates to the Delete action for the selected catalog item\",\"refs\":[\"r36\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): User activates the anchor generated by Html.ActionLink with label \\\"Delete\\\"\",\"refs\":[\"r37\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser follows the generated URL for action \\\"Delete\\\" with route parameter id=item.Id\",\"refs\":[\"r38\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Navigation leaves the current view and requests the target MVC route\",\"refs\":[\"r39\"],\"basis\":\"declared\"}],\"failures\":[]},\"a33\":{\"title\":\"Submits the delete form for the current resource to the current route\",\"surface\":\"browser\",\"refs\":[\"r82\"],\"trigger\":{\"text\":\"click on the \\\"[ Delete ]\\\" button or submit the form via keyboard\",\"refs\":[\"r87\"],\"basis\":\"declared\"},\"preconditions\":[],\"inputs\":[],\"outcomes\":[],\"effects\":[{\"text\":\"Declared interaction action: Submits the delete form for the current resource to the current route\",\"refs\":[\"r83\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): User activates the submit button inside the form\",\"refs\":[\"r84\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Browser submits the form generated by `Html.BeginForm()` to the current action/controller route\",\"refs\":[\"r85\"],\"basis\":\"declared\"},{\"text\":\"Declared interaction detail (order unverified): Submitted form payload includes the anti-forgery token field rendered by `Html.AntiForgeryToken()`\",\"refs\":[\"r86\"],\"basis\":\"declared\"}],\"failures\":[]},\"a6\":{\"title\":\"POST /\",\"surface\":\"http\",\"refs\":[\"r237\"],\"trigger\":{\"text\":\"POST /\",\"refs\":[\"r219\",\"r239\",\"r240\"],\"basis\":\"declared\"},\"preconditions\":[{\"text\":\"Connected callable precondition (not an unconditional public outcome): id: non-null value type\",\"refs\":[\"r176\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable precondition (not an unconditional public outcome): id: no local validation\",\"refs\":[\"r177\",\"r238\"],\"basis\":\"inferred\"}],\"inputs\":[{\"text\":\"Request body: {\\\"fields\\\":{\\\"id\\\":{\\\"description\\\":\\\"Catalog item identifier\\\",\\\"type\\\":\\\"unknown\\\"}},\\\"type\\\":\\\"object\\\"}\",\"refs\":[\"r241\"],\"basis\":\"declared\"}],\"outcomes\":[{\"text\":\"HTTP 302: {\\\"description\\\":\\\"Redirects to the Index action.\\\"}\",\"refs\":[\"r242\"],\"basis\":\"declared\"}],\"effects\":[{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Logs delete processing with id\\\",\\\"type\\\":\\\"logging\\\"}\",\"refs\":[\"r178\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Requests catalog item lookup\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r179\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable side effect (not an unconditional public outcome): {\\\"description\\\":\\\"Requests catalog item removal\\\",\\\"type\\\":\\\"other\\\"}\",\"refs\":[\"r180\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"/Catalog/DeleteConfirmed?id={id}\\\",\\\"method\\\":\\\"Info\\\",\\\"params\\\":[\\\"id\\\"],\\\"responseShape\\\":\\\"none\\\",\\\"service\\\":\\\"_log\\\"}\",\"refs\":[\"r173\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"FindCatalogItem\\\",\\\"params\\\":[\\\"id\\\"],\\\"responseShape\\\":\\\"CatalogItem\\\",\\\"service\\\":\\\"service\\\"}\",\"refs\":[\"r174\",\"r238\"],\"basis\":\"inferred\"},{\"text\":\"Connected callable external call (not an unconditional public outcome): {\\\"endpoint\\\":\\\"\\\",\\\"method\\\":\\\"RemoveCatalogItem\\\",\\\"params\\\":[\\\"catalogItem\\\"],\\\"responseShape\\\":\\\"unknown\\\",\\\"service\\\":\\\"service\\\"}\",\"refs\":[\"r175\",\"r238\"],\"basis\":\"inferred\"}],\"failures\":[]}},\"previousProposals\":[],\"coverage\":{\"interpretation\":\"Repair-only supplied scope. Other source/carry units remain in the original immutable window; they are unavailable here, not absent behavior.\",\"activities\":{\"a35\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a33\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"inputs\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"outcomes\":{\"expected\":0,\"supplied\":0,\"complete\":0},\"effects\":{\"expected\":4,\"supplied\":4,\"complete\":4},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}},\"a6\":{\"headerSupplied\":true,\"complete\":true,\"fields\":{\"trigger\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"preconditions\":{\"expected\":2,\"supplied\":2,\"complete\":2},\"inputs\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"outcomes\":{\"expected\":1,\"supplied\":1,\"complete\":1},\"effects\":{\"expected\":6,\"supplied\":6,\"complete\":6},\"failures\":{\"expected\":0,\"supplied\":0,\"complete\":0}}}},\"features\":{\"f35\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f33\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true},\"f6\":{\"headerSupplied\":true,\"expectedActivities\":1,\"suppliedActivities\":1,\"complete\":true}},\"capabilities\":{}},\"instruction\":\"Continue from previous validated output and source facts. Connect new features with earlier activities where supported; retain unresolved cross-window relationships. Proposals remain inferred, not runtime proof.\",\"referenceHints\":{\"r35\":\"#/components/pages/CatalogTable/interactions/2\",\"r36\":\"#/components/pages/CatalogTable/interactions/2/action\",\"r37\":\"#/components/pages/CatalogTable/interactions/2/steps/0\",\"r38\":\"#/components/pages/CatalogTable/interactions/2/steps/1\",\"r39\":\"#/components/pages/CatalogTable/interactions/2/steps/2\",\"r40\":\"#/components/pages/CatalogTable/interactions/2/trigger\",\"r82\":\"#/components/pages/Delete/interactions/1\",\"r83\":\"#/components/pages/Delete/interactions/1/action\",\"r84\":\"#/components/pages/Delete/interactions/1/steps/0\",\"r85\":\"#/components/pages/Delete/interactions/1/steps/1\",\"r86\":\"#/components/pages/Delete/interactions/1/steps/2\",\"r87\":\"#/components/pages/Delete/interactions/1/trigger\",\"r173\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/externalCalls/0\",\"r174\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/externalCalls/1\",\"r175\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/externalCalls/2\",\"r176\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/preconditions/0\",\"r177\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/preconditions/1\",\"r178\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/sideEffects/0\",\"r179\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/sideEffects/1\",\"r180\":\"#/modules/controllers~1catalogcontroller/functions/eShopLegacyMVC.Controllers.CatalogController.DeleteConfirmed/sideEffects/2\",\"r219\":\"#/routes/api/basePath\",\"r237\":\"#/routes/api/endpoints/3\",\"r238\":\"#/routes/api/endpoints/3/handler\",\"r239\":\"#/routes/api/endpoints/3/method\",\"r240\":\"#/routes/api/endpoints/3/path\",\"r241\":\"#/routes/api/endpoints/3/requestBody\",\"r242\":\"#/routes/api/endpoints/3/responses/302\"},\"identityPolicy\":\"Select supplied a/f/c/r handles only. The engine resolves identities and evidence. Never write source pointers, labels or new handles in identity/reference fields.\",\"repair\":{\"proposal\":{\"title\":\"Open delete confirmation for a catalog item, submit deletion, and return to Index on redirect\",\"goal\":{\"text\":\"From the catalog list, navigate to delete confirmation for a selected catalog item, submit deletion of the current resource, and observe redirect to the Index action if the delete handler completes successfully.\",\"refs\":[\"r35\",\"r82\",\"r242\"]},\"actor\":null,\"featureIds\":[\"f35\",\"f33\",\"f6\"],\"transitions\":[{\"from\":\"a35\",\"to\":\"a33\",\"kind\":\"sequence\",\"text\":\"Navigating to the Delete action for a selected catalog item can lead to the delete confirmation page where the delete form for the current resource is submitted.\",\"refs\":[\"r35\",\"r38\",\"r82\",\"r85\"]},{\"from\":\"a33\",\"to\":\"a6\",\"kind\":\"handoff\",\"text\":\"Submitting the delete confirmation form hands the current resource identifier and anti-forgery-backed form submission to the POST / delete handler, which looks up and removes the catalog item before redirecting.\",\"refs\":[\"r82\",\"r86\",\"r241\",\"r175\"]},{\"from\":\"a6\",\"to\":\"a10\",\"kind\":\"state\",\"text\":\"If the delete handler completes and returns its declared redirect to Index, the observable completion is navigation to the catalog index page.\",\"refs\":[\"r242\",\"r153\",\"r156\"]}],\"questions\":[{\"text\":\"Which activity in this packet shows the delete confirmation page contents before submission, beyond the submit and cancel interactions?\",\"refs\":[\"r35\",\"r82\"]}]},\"validationError\":\"Capability citation #/components/pages/Layout/interactions/0 is outside its selected featureIds. Cite refs belonging to those features, or explicitly include the relevant in-packet feature. Valid examples: #/components/pages/CatalogTable/interactions/2, #/components/pages/Delete/interactions/1, #/routes/api/endpoints/3, #/components/pages/CatalogTable/interactions/2/trigger\",\"instruction\":\"Repair only this rejected candidate using supplied selections. Do not rewrite valid siblings or invent facts. Return {journeys:[...]} with corrected candidate(s); an empty array does not resolve the rejected candidate.\"}}",
+        "requestHash": "772315b6a82c74f4ef37fd4f312bd5ba17ccb23e69da78b85f205230fd8cc157",
+        "outputHash": "f17d456686ae763008cdbd47cb7b6af064774a603f890cf45be7b1fbbe4432ce",
+        "response": {
+          "journeys": [
+            {
+              "title": "Open delete confirmation for a catalog item, submit deletion, and return to Index on redirect",
+              "goal": {
+                "text": "From the catalog list, navigate to the Delete action for a selected catalog item, submit deletion of the current resource, and reach the Index action if the POST delete handler completes with its declared redirect.",
+                "refs": [
+                  "r35",
+                  "r82",
+                  "r242"
+                ]
+              },
+              "actor": null,
+              "featureIds": [
+                "f35",
+                "f33",
+                "f6"
+              ],
+              "transitions": [
+                {
+                  "from": "a35",
+                  "to": "a33",
+                  "kind": "sequence",
+                  "text": "Following the Delete link for a selected catalog item leaves the current view and can lead to the Delete page where the current resource's delete form is available for submission.",
+                  "refs": [
+                    "r39",
+                    "r82"
+                  ]
+                },
+                {
+                  "from": "a33",
+                  "to": "a6",
+                  "kind": "handoff",
+                  "text": "Submitting the delete form to the current route can hand off the catalog item identifier in the POST body to the POST / handler for delete processing.",
+                  "refs": [
+                    "r85",
+                    "r241"
+                  ]
+                }
+              ],
+              "questions": [
+                {
+                  "text": "What activity in the supplied scope shows the observable page reached after the declared HTTP 302 redirect to the Index action?",
+                  "refs": [
+                    "r242",
+                    "r237"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

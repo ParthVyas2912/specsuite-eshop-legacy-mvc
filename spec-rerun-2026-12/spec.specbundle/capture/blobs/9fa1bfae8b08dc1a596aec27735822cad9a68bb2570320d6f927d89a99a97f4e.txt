@@ -1,0 +1,4 @@
+        public CatalogController(ICatalogService service)
+        {
+            this.service = service;
+        }

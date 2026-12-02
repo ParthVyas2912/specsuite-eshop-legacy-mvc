@@ -1,0 +1,31 @@
+{
+  "dotnet-aspnet": {
+    "profileId": "dotnet-aspnet",
+    "languageOrPlatform": "dotnet",
+    "version": "1.0",
+    "constructs": [
+      {
+        "entityUri": "spec://app/classes/class/BrandDTO",
+        "constructKind": "dotnet-attributes",
+        "summary": "Attributes on BrandDTO: Serializable, [Serializable]",
+        "details": {
+          "decorators": [
+            "Serializable",
+            "[Serializable]"
+          ]
+        }
+      },
+      {
+        "entityUri": "spec://app/classes/class/CatalogController2",
+        "constructKind": "dotnet-attributes",
+        "summary": "Attributes on CatalogController2: Route, [Route(\"api\")]",
+        "details": {
+          "decorators": [
+            "Route",
+            "[Route(\"api\")]"
+          ]
+        }
+      }
+    ]
+  }
+}
