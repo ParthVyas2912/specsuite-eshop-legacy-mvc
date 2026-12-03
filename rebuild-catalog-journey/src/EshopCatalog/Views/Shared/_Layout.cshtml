@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - Catalog manager (MVC)</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="navbar navbar-light navbar-static-top">
+        <div class="esh-header-brand">
+            <a asp-controller="Catalog" asp-action="Index">
+                <img src="~/images/brand.svg" alt="Catalog manager" />
+            </a>
+        </div>
+    </header>
+    <section class="esh-app-hero">
+        <div class="container esh-header">
+            <h1 class="esh-header-title">Catalog manager <span>(MVC)</span></h1>
+        </div>
+    </section>
+
+    @RenderBody()
+
+    <footer class="esh-app-footer">
+        <div class="container">
+            <article class="row">
+                <section class="col-sm-6 footer-brand-column">
+                    <img class="esh-app-footer-brand" src="~/images/brand-dark.svg" alt="Catalog manager dark brand" />
+                </section>
+                <section class="col-sm-6 footer-text-column">
+                    <img class="esh-app-footer-text hidden-xs" src="~/images/main-footer-text.svg" width="335" height="26" alt="footer text image" />
+                    <br />
+                    <small>@Environment.MachineName, @DateTimeOffset.UtcNow.ToString("u")</small>
+                </section>
+            </article>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
